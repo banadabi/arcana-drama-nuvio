@@ -20,10 +20,10 @@ https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/catalog/manif
 
 ## Katalog
 
-Bamcle, GreatDrama, MuseDrama, MyDrama ve NetShort raflarında 60 dizi ve 1.135 bölüm kaydı var. Katalog bir anlık görüntüdür. Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Yayıncılar bölgeye ve tarihe göre erişimi değiştirebilir. Başka kataloglardaki aynı adlı diziler otomatik eşleştirilmez.
+Bamcle, GreatDrama, MuseDrama, MyDrama, NetShort ve FullDrama raflarında 66 dizi ve 1.425 bölüm kaydı var. Katalog bir anlık görüntüdür. Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Yayıncılar bölgeye ve tarihe göre erişimi değiştirebilir. Başka kataloglardaki aynı adlı diziler otomatik eşleştirilmez.
 
 ## Geliştirme
 
-Node.js 22 veya üstü ile `node tools/build.mjs` kataloğu hazırlar. `node --test tests/*.cjs` bağlantıları, bölüm kimliklerini ve erişim filtrelerini denetler. Değişiklikleri yayımlamadan önce canlı oynatmayı kontrol edin.
+Node.js 22 veya üstü ile `node tools/build.mjs` kataloğu hazırlar. `node --test tests/*.cjs` bağlantıları, bölüm kimliklerini ve erişim filtrelerini denetler. Yayından sonra `node tools/verify.mjs --playback` GitHub dosyalarını karşılaştırır ve her raftan ilk bölümün MP4 veya HLS yanıtını kontrol eder. Cihazda görüntü ve süre ilerlemesi ayrıca doğrulanır.
 
 Kaynak eşlemeleri [ArcanaDrama sağlayıcılarından](https://github.com/banadabi/arcanadrama-addons) uyarlanmıştır. Kod [GPL-3.0](LICENSE) kapsamındadır. Dizi ve görsellerin hakları yayıncılarına aittir.

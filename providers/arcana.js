@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -30,6 +30,56 @@ function seriesEndpoint(source) {
   return "https://firestore.googleapis.com/v1/projects/"+FIREBASE[source]+"/databases/(default)/documents/series";
 }
 function str(fields, key) { return (fields[key] && fields[key].stringValue) || ""; }
+const FULL = "https://fulldrama.xyz";
+function fullUrl(value) {
+  if (typeof value!=="string" || !value || /[\\\s]/.test(value)) throw new Error("Invalid publisher URL");
+  const absolute=value.startsWith("/") && !value.startsWith("//") ? FULL+value : value;
+  if (!absolute.startsWith(FULL+"/")) throw new Error("Unexpected publisher origin");
+  return absolute;
+}
+async function fullList() {
+  const shows=await json(FULL+"/api/series?page=1");
+  const items=[];
+  for(const show of shows) {
+    if (show.type!=="series" || show.is_premium!==0 || !validKey(show.slug)) continue;
+    const html=await (await request(FULL+"/dizi/"+show.slug)).text();
+    const rows=[],seen=new Set();
+    const pattern=/<a\b[^>]*href="([^"]+)"[^>]*class="dp-ecard"[^>]*>/g;
+    let link;
+    while ((link=pattern.exec(html))) {
+      const route=link[1].replace(/&amp;/g,"&");
+      const m=/^(?:https:\/\/fulldrama\.xyz)?\/izle\/([a-z0-9_-]+)\?s=([1-9]\d{0,3})&e=([1-9]\d{0,3})$/.exec(route);
+      if (!m || m[1]!==show.slug || seen.has(m[2]+":"+m[3])) continue;
+      seen.add(m[2]+":"+m[3]);
+      rows.push({s:Number(m[2]),e:Number(m[3])});
+    }
+    if (!seen.has("1:1")) continue;
+    const poster=show.poster?.startsWith("/") ? FULL+show.poster : show.poster;
+    items.push({key:show.slug,title:show.title,poster,rows:rows.sort((a,b)=>a.s-b.s || a.e-b.e)});
+    if (items.length===12) break;
+    await new Promise(resolve=>setTimeout(resolve,350));
+  }
+  return items;
+}
+async function fullEpisode(key,s,e) {
+  const episode=await json(FULL+"/api/episode?slug="+key+"&s="+s+"&e="+e);
+  if (!episode.success || episode.error || episode.status==="processing") return null;
+  const embed=fullUrl(episode.playerUrl);
+  const form=/^(https:\/\/fulldrama\.xyz\/(?:[a-zA-Z0-9_-]+\/)*)embed\.php\?([^#]+)$/.exec(embed);
+  if (!form) return null;
+  const value=form[2].split("&").find(p=>p.startsWith("token="));
+  if (!value || value.length<7) return null;
+  const page=await (await request(embed)).text();
+  if (!page.includes("ajax_token.php")) return null;
+  const player=await json(form[1]+"ajax_token.php?"+value);
+  if (!player.success) return null;
+  const ref=/^(https:\/\/fulldrama\.xyz(?:\/[a-zA-Z0-9_-]+)*)\/secure-view\/([a-zA-Z0-9_.-]+)$/.exec(fullUrl(player.streamUrl));
+  if (!ref) return null;
+  const media=await json(ref[1]+"/ajax/resolve_stream.php?token="+encodeURIComponent(ref[2]));
+  if (!media.success || !publicMedia(media.url,["hwztakavideoto.dramaboxdb.com","txvideo.netshort.com","cdn.fulldrama.xyz"])) return null;
+  return {s,e,url:media.url,subs:[]};
+}
+
 const NET = "https://netshort.com/tr";
 function netModel(html,key) {
   const id=key.split("-").pop();
@@ -91,6 +141,7 @@ async function netList() {
 }
 
 async function discover(source) {
+  if (source==="full") return fullList();
   if (source==="net") return netList();
   if (source === "bamcle") {
     const home = await json(BAM+"/home");
@@ -158,7 +209,7 @@ async function episodes(source,key) {
   return firestoreRows(await json(seriesEndpoint(source)+"/"+key+"/episodes?pageSize=300"),source);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isInteger(n) && n>=1 && n<=10000)) return null;
@@ -170,7 +221,7 @@ async function getStreams(id, mediaType, season, episode) {
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
     if (req.source==="net" && req.s!==1) return [];
-    const row=req.source==="net" ? (await netPage(req.key,req.e))?.episode : (await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
+    const row=req.source==="full" ? await fullEpisode(req.key,req.s,req.e) : req.source==="net" ? (await netPage(req.key,req.e))?.episode : (await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
     if (!row) return [];
     const headers={};
     let url=row.url;

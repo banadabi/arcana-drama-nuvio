@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import provider from "../providers/arcana.js";
 const {NAME,LABELS,discover,episodes,validKey}=provider;
 const root="https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/";
-const version="1.1.0";
+const version="1.2.0";
 const repository={id:"arcanaDramaNuvio",name:NAME,description:"Kısa diziler için bölüm kaynakları. Arcana Drama Nuvio kataloğu ile kullanın.",version,author:"ArcanaDrama",
   scrapers:[{id:"arcanaDramaNuvio",name:NAME,description:"Kısa dizi bölümleri",version,author:"ArcanaDrama",filename:root+"providers/arcana.js",supportedTypes:["series","tv"],formats:["mp4","hls"],enabled:true}]};
 const addon={id:"org.banadabi.arcanadramanuvio",name:NAME,version,description:"Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
@@ -17,12 +17,22 @@ const active=new Set();
 const results=await Promise.all(Object.entries(LABELS).map(async ([source,label])=>{
   const id="adn-"+source;
   const metas=[];
+  if (process.argv.includes("--only-new")) {
+    try {
+      const old=JSON.parse(await fs.readFile(output+"/catalog/series/"+id+".json","utf8"));
+      if (old.metas?.length) {
+        for (const card of old.metas) active.add(card.id);
+        return {type:"series",id,name:"(Arcana Drama) "+label};
+      }
+    } catch (err) { if (err.code!=="ENOENT") throw err; }
+  }
   const listed=await discover(source);
   for (const item of listed) {
     if (!validKey(item.key)|| !item.title || active.has(id+"-"+item.key)) continue;
     const uid=id+"-"+item.key;
     const rows=item.rows || await episodes(source,item.key);
     if (!rows.length || rows[0].e!==1) continue;
+    if (source==="full" && !(await provider.getStreams(uid,"series",1,1)).length) continue;
     const card={id:uid,type:"series",name:item.title.trim(),genres:[label],posterShape:"poster"};
     if (/^https:\/\/[a-z0-9.-]+\/[^?#\s]+$/i.test(item.poster||"")) card.poster=item.poster;
     const videos=rows.map(r=>({id:uid+":"+r.s+":"+r.e,season:r.s,episode:r.e,number:r.e,

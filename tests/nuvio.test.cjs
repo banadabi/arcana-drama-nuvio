@@ -67,3 +67,18 @@ test('NetShort accepts only the requested series and episode, including Turkish 
     assert.deepEqual(await js.getStreams(id,'series',1,2),[]);
   } finally {global.fetch=original;}
 });
+test('FullDrama stops at a login requirement or an unrelated player origin',async()=>{
+  const original=global.fetch;
+  try {
+    for(const detail of [{success:false,error:'login_required'},{success:true,playerUrl:'https://other.invalid/embed.php'}]){
+      let count=0;
+      global.fetch=async url=>{
+        count++;
+        assert.ok(url.startsWith('https://fulldrama.xyz/api/episode?'));
+        return {ok:true,json:async()=>detail};
+      };
+      assert.deepEqual(await js.getStreams('adn-full-sample','tv',1,1),[]);
+      assert.equal(count,1);
+    }
+  } finally {global.fetch=original;}
+});
