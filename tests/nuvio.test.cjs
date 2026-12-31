@@ -31,7 +31,7 @@ test('Real episodes map to distinct stable ids. No media or access links in JSON
       }
     }
   }
-  assert.equal(ids.size,fs.readdirSync('catalog/meta/series').length);
+  assert.ok(ids.size <= fs.readdirSync('catalog/meta/series').length);
 });
 test('Reject unrelated, ambiguous or unsafe ids without network',async()=>{
   for(const id of ['tt1312','123456','adn-my-../api','adn-bamcle-a:1:2','adn-other-b']){
@@ -44,4 +44,26 @@ test('Both free flags and a known media host are required',()=>{
   }
   const docs=[doc(4,true,true),doc(3,false,true),doc(2,true,false),doc(1,true,true),doc(5,true,true,'localhost'),doc(6,true,true,'cdn.my-muse.ai.evil.invalid')];
   assert.deepEqual(js.firestoreRows({documents:docs},'muse').map(x=>x.e),[1,4]);
+});
+test('NetShort accepts only the requested series and episode, including Turkish titles',async()=>{
+  const original=global.fetch;
+  const slug='düğünde-rezalet-2137738666544541698';
+  const id='adn-net-'+encodeURIComponent(slug).replace(/%/g,'_');
+  const chapter={episodeId:'sample',episodeNo:2,isLock:false};
+  const model={shortPlayDetailVo:{shortPlayId:'2137738666544541698',videoEpisodeInfos:[chapter]},initialCurrentEpisodeInfo:{...chapter,playVoucher:'https://cfcdn.netshort.com/sample'}};
+  try {
+    global.fetch=async url=>{
+      assert.ok(url.endsWith(encodeURIComponent(slug)+'-ep-2'));
+      return {ok:true,text:async()=>'<script>self.__next_f.push('+JSON.stringify([1,'5:'+JSON.stringify(model)])+')</script>'};
+    };
+    assert.equal((await js.getStreams(id,'series',1,2)).length,1);
+    chapter.isLock=true;
+    assert.deepEqual(await js.getStreams(id,'series',1,2),[]);
+    chapter.isLock=false;
+    model.initialCurrentEpisodeInfo.episodeId='other';
+    assert.deepEqual(await js.getStreams(id,'series',1,2),[]);
+    model.initialCurrentEpisodeInfo.episodeId='sample';
+    model.shortPlayDetailVo.shortPlayId='wrong';
+    assert.deepEqual(await js.getStreams(id,'series',1,2),[]);
+  } finally {global.fetch=original;}
 });

@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -30,7 +30,68 @@ function seriesEndpoint(source) {
   return "https://firestore.googleapis.com/v1/projects/"+FIREBASE[source]+"/databases/(default)/documents/series";
 }
 function str(fields, key) { return (fields[key] && fields[key].stringValue) || ""; }
+const NET = "https://netshort.com/tr";
+function netModel(html,key) {
+  const id=key.split("-").pop();
+  function pick(node,depth) {
+    if (!node || typeof node!=="object" || depth>22) return null;
+    if (String(node.shortPlayDetailVo?.shortPlayId)===id && node.initialCurrentEpisodeInfo) return node;
+    for (const child of Object.values(node)) {
+      const found=pick(child,depth+1);
+      if (found) return found;
+    }
+    return null;
+  }
+  const chunks=/<script[^>]*>self\.__next_f\.push\((.*?)\)<\/script>/gs;
+  let match;
+  while ((match=chunks.exec(html))!==null) {
+    if (!match[1].includes("videoEpisodeInfos")) continue;
+    try {
+      const payload=JSON.parse(match[1])[1];
+      const result=pick(JSON.parse(payload.slice(payload.indexOf(":")+1)),0);
+      if (result) return result;
+    } catch (_) { /* Ignore unrelated non-JSON render chunks. */ }
+  }
+  return null;
+}
+async function netPage(key,e) {
+  if (!validKey(key) || !/-[0-9]{10,25}$/.test(key)) return null;
+  // Nuvio identifiers are ASCII. Decode only canonical Turkish slug characters.
+  let slug;
+  try { slug=decodeURIComponent(key.replace(/_/g,"%")); } catch (_) { return null; }
+  if (!/^[a-zA-Z0-9çğıöşüÇĞİÖŞÜ-]+$/.test(slug)) return null;
+  const url=NET+"/episode/"+encodeURIComponent(slug)+(e===1?"":"-ep-"+e);
+  const model=netModel(await (await request(url)).text(),key);
+  if (!model) return null;
+  const info=model.shortPlayDetailVo, item=model.initialCurrentEpisodeInfo;
+  const open=(info.videoEpisodeInfos||[]).filter(c=>c.isLock===false && Number.isInteger(c.episodeNo) && c.episodeNo>0);
+  const ep=open.find(c=>c.episodeNo===e);
+  if (!ep || item.episodeNo!==e || item.isLock!==false || !ep.episodeId || ep.episodeId!==item.episodeId) return null;
+  const hosts=["cfcdn.netshort.com","txvideo.netshort.com"];
+  if (!publicMedia(item.playVoucher,hosts)) return null;
+  const subs=(item.subtitleList||[]).filter(t=>publicMedia(t.url,hosts) && typeof t.subtitleLanguage==="string")
+    .map(t=>({url:t.url,lang:t.subtitleLanguage}));
+  return {title:info.shortPlayName,poster:info.shortPlayCover,open,episode:{s:1,e,url:item.playVoucher,subs}};
+}
+async function netList() {
+  const html=await (await request(NET+"/drama/all-plots")).text();
+  const ids=new Set(), pattern=/href="\/tr\/episode\/([A-Za-z0-9çğıöşüÇĞİÖŞÜ-]+-\d{10,25})"/g;
+  let link;
+  while ((link=pattern.exec(html))) ids.add(encodeURIComponent(link[1]).replace(/%/g,"_"));
+  const items=[];
+  for (const key of ids) {
+    const detail=await netPage(key,1);
+    if (!detail) continue;
+    const numbers=[...new Set(detail.open.map(c=>c.episodeNo))].sort((a,b)=>a-b);
+    items.push({key,title:detail.title,poster:detail.poster,rows:numbers.map(e=>({s:1,e}))});
+    if (items.length===12) break;
+    await new Promise(resolve=>setTimeout(resolve,300));
+  }
+  return items;
+}
+
 async function discover(source) {
+  if (source==="net") return netList();
   if (source === "bamcle") {
     const home = await json(BAM+"/home");
     return [...home.top10, ...home.popular].filter(x => x.type === "series").map(x => ({key:x.slug,title:x.title,poster:x.poster_vertical}));
@@ -69,6 +130,10 @@ function firestoreRows(data, source) {
 
 async function episodes(source,key) {
   if (!validKey(key)) return [];
+  if (source==="net") {
+    const page=await netPage(key,1);
+    return page?[page.episode]:[];
+  }
   if (source==="bamcle") {
     const c=(await json(BAM+"/content/slug/"+key)).content;
     if (!c || (c.slug && c.slug!==key)) return [];
@@ -93,7 +158,7 @@ async function episodes(source,key) {
   return firestoreRows(await json(seriesEndpoint(source)+"/"+key+"/episodes?pageSize=300"),source);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isInteger(n) && n>=1 && n<=10000)) return null;
@@ -104,7 +169,8 @@ async function getStreams(id, mediaType, season, episode) {
   const req=parseId(id,season,episode);
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
-    const row=(await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
+    if (req.source==="net" && req.s!==1) return [];
+    const row=req.source==="net" ? (await netPage(req.key,req.e))?.episode : (await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
     if (!row) return [];
     const headers={};
     let url=row.url;
@@ -118,9 +184,10 @@ async function getStreams(id, mediaType, season, episode) {
         else if (!res.ok) return [];
       }
     }
+    if (req.source==="net") headers.Referer="https://netshort.com/";
     if (req.source==="great") headers.Referer=GREAT+"/";
     return [{name:NAME,title:LABELS[req.source]+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,
       subtitles:(row.subs||[]).map(t=>({url:t.url,lang:t.lang,language:t.lang}))}];
   } catch (_) { return []; }
 }
-module.exports={getStreams,episodes,discover,validKey,parseId,firestoreRows,LABELS,NAME};
+module.exports={getStreams,netModel,episodes,discover,validKey,parseId,firestoreRows,LABELS,NAME};
