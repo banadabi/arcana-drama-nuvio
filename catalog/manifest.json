@@ -1,0 +1,38 @@
+{
+  "id": "org.banadabi.arcanadramanuvio",
+  "name": "Arcana Drama Nuvio",
+  "version": "1.0.0",
+  "description": "Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "adn-"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "adn-bamcle",
+      "name": "(Arcana Drama) Bamcle"
+    },
+    {
+      "type": "series",
+      "id": "adn-great",
+      "name": "(Arcana Drama) GreatDrama"
+    },
+    {
+      "type": "series",
+      "id": "adn-muse",
+      "name": "(Arcana Drama) MuseDrama"
+    },
+    {
+      "type": "series",
+      "id": "adn-my",
+      "name": "(Arcana Drama) MyDrama"
+    }
+  ]
+}
