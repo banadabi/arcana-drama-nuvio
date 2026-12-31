@@ -82,3 +82,68 @@ test('FullDrama stops at a login requirement or an unrelated player origin',asyn
     }
   } finally {global.fetch=original;}
 });
+test('Vakti binds the guest form to its episode and never sends it to the media host',async()=>{
+  const original=global.fetch;
+  const base='https://dramavakti.com/dizi/example/bolum-2';
+  const requests=[];
+  let path='/dizi/example/bolum-2/playback';
+  try {
+    global.fetch=async(url,options)=>{
+      requests.push(url);
+      assert.equal(options.redirect,'manual');
+      if (url===base) return new Response('<main data-slug="example"><section data-episode="2"><video data-refresh-path="'+path+'"></video></section></main>',{headers:{'set-cookie':'guest=sample; Path=/; Secure'}});
+      assert.equal(url,base+'/playback');
+      assert.equal(options.method,'POST');
+      assert.equal(options.headers.Cookie,'guest=sample');
+      return Response.json({url:'https://shows1.dramavakti.com/example.m3u8'});
+    };
+    const result=await js.getStreams('adn-vakti-example','tv',1,2);
+    assert.equal(result.length,1);
+    assert.deepEqual(result[0].headers,{});
+    path='https://other.invalid/playback';
+    assert.deepEqual(await js.getStreams('adn-vakti-example','tv',1,2),[]);
+    assert.deepEqual(requests,[base,base+'/playback',base]);
+  } finally {global.fetch=original;}
+});
+test('MiniDiziİzle checks the selected series, episode and edition',async()=>{
+  const original=global.fetch;
+  let edition='dublaj';
+  try {
+    global.fetch=async url=>{
+      if (url.endsWith('/icerik/test/')) return new Response('<a class="mdz-bolum__link" href="https://minidiziizle.com/bolum/test-9/"><span class="mdz-bolum__no">9</span></a>');
+      if (url.endsWith('/bolum/test-9/')) return new Response('<div class="mdz-oynatici mdz-oynatici--tembel" data-bolum="27" data-yapim="42" data-jeton="sample">');
+      return Response.json({id:27,dil:edition,tur:'hls',video_url:'https://api.mybigdramapool.com/sample'});
+    };
+    const id='adn-mini-42_dublaj_test';
+    assert.equal((await js.getStreams(id,'series',1,9)).length,1);
+    assert.deepEqual(await js.getStreams(id,'series',1,8),[]);
+    assert.deepEqual(await js.getStreams('adn-mini-43_dublaj_test','series',1,9),[]);
+    edition='altyazi';
+    assert.deepEqual(await js.getStreams(id,'series',1,9),[]);
+  } finally {global.fetch=original;}
+});
+test('AnyShort only requests playback for a matching free, published episode',async()=>{
+  const original=global.fetch;
+  const ep={episode_id:912,episode_no:1,locked:true,has_streams:true};
+  let plays=0;
+  try {
+    global.fetch=async url=>{
+      assert.ok(url.startsWith('https://anyshort.net/v1/'));
+      if(url.endsWith('/auth/session')) return Response.json({data:{access_token:'fixture'}});
+      if(url.includes('/titles/'))return Response.json({data:[ep],page:{offset:0,has_more:false}});
+      if(url.includes('/play?')){
+        plays++;
+        return Response.json({data:{access:'free',title_id:71,episode_id:912,episode_no:1,streams:[{codec:'h264',protocol:'mp4',url:'https://media1.anyshort.net/example'}]}});
+      }
+      return Response.json({data:[]});
+    };
+    const id='adn-any-71';
+    assert.deepEqual(await js.getStreams(id,'tv',1,1),[]);
+    assert.equal(plays,0);
+    ep.locked=false;
+    const rows=await js.getStreams(id,'tv',1,1);
+    assert.equal(rows.length,1);
+    assert.deepEqual(rows[0].headers,{});
+    assert.deepEqual(await js.getStreams('adn-any-72','tv',1,1),[]);
+  } finally {global.fetch=original;}
+});

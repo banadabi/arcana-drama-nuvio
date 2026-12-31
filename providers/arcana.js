@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -18,7 +18,7 @@ async function request(url, options) {
   return response;
 }
 
-async function json(url) { return (await request(url)).json(); }
+async function json(url, options) { return (await request(url, options)).json(); }
 function goodState(html) {
   const start = "window.__INITIAL_STATE__=";
   const idx = html.indexOf(start);
@@ -30,6 +30,151 @@ function seriesEndpoint(source) {
   return "https://firestore.googleapis.com/v1/projects/"+FIREBASE[source]+"/databases/(default)/documents/series";
 }
 function str(fields, key) { return (fields[key] && fields[key].stringValue) || ""; }
+const VAKTI = "https://dramavakti.com";
+const MINI = "https://minidiziizle.com";
+const ANY = "https://anyshort.net/v1";
+const attr=(html,name)=>new RegExp('(?:^|\\s)'+name+'="([^"]*)"').exec(html||"")?.[1] || "";
+function cleanText(value) {
+  return value.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&quot;/g,'"')
+    .replace(/&#(?:39|8217);/g,"’").replace(/\s+/g," ").trim();
+}
+function numbers(values) {
+  return [...new Set(values)].filter(n=>Number.isInteger(n) && n>0 && n<=10000)
+    .sort((a,b)=>a-b).map(e=>({s:1,e}));
+}
+function textTracks(items,hosts) {
+  return (items || []).filter(t=>publicMedia(t.url,hosts)).map(t=>({lang:t.lang || "und",url:t.url}));
+}
+async function siteList(site) {
+  const mini=site==="mini";
+  const origin=mini?MINI:VAKTI, root=mini?"/icerik/":"/dizi/";
+  const home=await (await request(origin+"/")).text();
+  const links=mini ? /href="https:\/\/minidiziizle\.com\/icerik\/([a-z0-9-]+)\/"/g : /href="\/dizi\/([a-z0-9-]+)"/g;
+  const keys=new Set(), result=[];
+  let m;
+  while ((m=links.exec(home))) if(validKey(m[1])) keys.add(m[1]);
+  for(const key of [...keys].slice(0,16)) {
+    await new Promise(resolve=>setTimeout(resolve,mini?3100:350));
+    const detail=origin+root+key+(mini?"/":"");
+    const html=await (await request(detail)).text();
+    const title=cleanText(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "");
+    const poster=html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+    if (!title) continue;
+    if (mini) {
+      const series=html.match(/<article[^>]*\bpost-(\d+)\s+dizi\b/)?.[1];
+      const summary=html.split('mdz-tekil__ozel-bilgiler')[1]?.slice(0,1100).toLowerCase() || "";
+      const edition=summary.includes("dublaj")?"dublaj":summary.includes("altyaz")?"altyazi":null;
+      if (!series || !edition) continue;
+      const rows=miniChapters(html);
+      if (rows.length) result.push({key:series+"_"+edition+"_"+key,title,poster,rows});
+    } else {
+      const pattern=new RegExp('href="/dizi/'+key+'/bolum-([0-9]+)"','g');
+      const values=[];
+      while ((m=pattern.exec(html))) values.push(Number(m[1]));
+      if (values.length) result.push({key,title,poster,rows:numbers(values)});
+    }
+    if (result.length===12) break;
+  }
+  return result;
+}
+function miniChapters(html) {
+  const pattern=/<a\b[^>]*class="mdz-bolum__link"[^>]*href="https:\/\/minidiziizle\.com(\/bolum\/[a-z0-9-]+\/)"[^>]*>\s*<span class="mdz-bolum__no">(\d+)<\/span>/g;
+  const pages=new Map();
+  let m;
+  while ((m=pattern.exec(html))) pages.set(Number(m[2]),m[1]);
+  return numbers([...pages.keys()]).map(row=>({...row,page:pages.get(row.e)}));
+}
+async function miniEpisode(key,episode) {
+  const id=/^([1-9]\d{0,15})_(dublaj|altyazi)_([a-z0-9-]+)$/.exec(key);
+  if (!id) return null;
+  const html=await (await request(MINI+"/icerik/"+id[3]+"/")).text();
+  const route=miniChapters(html).find(row=>row.e===episode);
+  if(!route) return null;
+  const page=MINI+route.page;
+  const watch=await (await request(page)).text();
+  const player=watch.match(/<[^>]*class="mdz-oynatici(?:\s[^"]*)?"[^>]*>/)?.[0];
+  const chapter=attr(player,"data-bolum"), form=attr(player,"data-jeton");
+  if (!form || !/^[1-9]\d{0,15}$/.test(chapter) || attr(player,"data-yapim")!==id[1]) return null;
+  const method=attr(player,"data-havuz")==="1"?"pool-playback":"playback";
+  const url=MINI+"/wp-json/minidizizle/v1/"+method+"/"+chapter+"?token="+encodeURIComponent(form)+"&dil="+id[2]+"&say=1&r2_capable=1";
+  const data=await json(url,{headers:{Referer:page,Origin:MINI}});
+  if (String(data.id)!==chapter || data.dil!==id[2] || !["hls","mp4","video"].includes(data.tur)) return null;
+  const hosts=["api.mybigdramapool.com","media.minidiziizle.com","minidiziizle.com"];
+  if (!publicMedia(data.video_url,hosts)) return null;
+  return {url:data.video_url,subs:textTracks(data.subtitles,hosts),headers:
+    data.referer_policy==="no-referrer"?{}:{Referer:data.referer_policy==="unsafe-url"?page:MINI+"/"}};
+}
+async function vaktiEpisode(key,episode) {
+  if (!/^[a-z0-9-]+$/.test(key)) return null;
+  const path="/dizi/"+key+"/bolum-"+episode;
+  const page=await request(VAKTI+path);
+  const html=await page.text();
+  const main=html.match(/<main\b[^>]*data-slug="[^"]+"[^>]*>/)?.[0];
+  if (attr(main,"data-slug")!==key) return null;
+  const section=html.split("<section").slice(1).find(s=>attr(s.split(">")[0],"data-episode")===String(episode));
+  const video=section?.split("</section>")[0].match(/<video\b[^>]*>/)?.[0];
+  if (!video) return null;
+  let url=attr(video,"data-hls-src"), subs=[];
+  if (attr(video,"data-refresh-path")) {
+    if (attr(video,"data-refresh-path")!==path+"/playback") return null;
+    // Use this public page's guest session only for its own same-origin form.
+    const headers={Origin:VAKTI,Referer:VAKTI+path,Accept:"application/json","Content-Type":"application/x-www-form-urlencoded"};
+    const cookie=page.headers.get("set-cookie")?.split(";")[0];
+    if (cookie && /^[a-zA-Z0-9_-]+=[^\s;,]{1,4096}$/.test(cookie)) headers.Cookie=cookie;
+    const response=await json(VAKTI+path+"/playback",{method:"POST",headers,
+      body:"csrf="+encodeURIComponent(attr(main,"data-csrf"))+"&failed_source="});
+    url=response.url;
+    if (response.subtitle) subs=[{url:response.subtitle,lang:"tr"}];
+  }
+  const hosts=["dramavakti.com","shows1.dramavakti.com","shows2.dramavakti.com"];
+  if(!publicMedia(url,hosts)) return null;
+  return {url,subs:textTracks(subs,hosts)};
+}
+
+// Keep anonymous access scoped to the publisher and the current runtime.
+let anyGuest;
+async function anyRead(path) {
+  if (!anyGuest) anyGuest=json(ANY+"/auth/session",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({platform:"web"})}).then(j=>{
+    if (!j.data || j.data.user!=null || typeof j.data.access_token!=="string" || !j.data.access_token) throw new Error("Guest unavailable");
+    return j.data.access_token;
+  });
+  return json(ANY+path,{headers:{Authorization:"Bearer "+await anyGuest}});
+}
+async function anyList() {
+  const home=(await anyRead("/home?lang=tr")).data;
+  const items=[...(home.spotlight?.items || []),...(home.rails||[]).flatMap(r=>r.items||[])];
+  return items.filter(i=>Number.isSafeInteger(i.title_id) && i.title_id>0)
+    .map(i=>({key:String(i.title_id),title:i.name,poster:i.cover_url}));
+}
+async function anyEpisodes(key,wanted) {
+  if (!/^[1-9]\d{0,15}$/.test(key)) return [];
+  let offset=0;
+  const rows=[];
+  for(let page=0;page<10;page++) {
+    const result=await anyRead("/titles/"+key+"/episodes?lang=tr&offset="+offset+"&limit=60");
+    if(result.page?.offset!==offset || !Array.isArray(result.data)) return [];
+    for(const ep of result.data) {
+      if(ep.locked===false && ep.has_streams===true && Number.isSafeInteger(ep.episode_id) && ep.episode_id>0 &&
+        Number.isInteger(ep.episode_no) && ep.episode_no>0) rows.push({s:1,e:ep.episode_no,id:ep.episode_id});
+    }
+    if (!result.page.has_more || !result.data.length || rows.some(row=>row.e===wanted)) break;
+    offset+=result.data.length;
+  }
+  return rows.sort((a,b)=>a.e-b.e);
+}
+async function anyEpisode(key,episode) {
+  const entry=(await anyEpisodes(key,episode)).find(r=>r.e===episode);
+  if(!entry) return null;
+  const path="/episodes/"+entry.id;
+  const video=(await anyRead(path+"/play?lang=tr&sub_lang=tr")).data;
+  if (video?.access!=="free" || String(video.title_id)!==key || video.episode_id!==entry.id || video.episode_no!==episode) return null;
+  const hosts=["v16.tiktokcdn.com","media1.anyshort.net","media2.anyshort.net","anyshort.net"];
+  const pick=video.streams?.find(t=>["h264","avc","avc1"].includes(t.codec) && ["hls","mp4"].includes(t.protocol) && publicMedia(t.url,hosts));
+  if (!pick) return null;
+  const captions=(await anyRead(path+"/subtitles?lang=tr")).data;
+  return {url:pick.url,subs:textTracks(captions.map(t=>({url:t.url,lang:t.language_code})),hosts)};
+}
+
 const FULL = "https://fulldrama.xyz";
 function fullUrl(value) {
   if (typeof value!=="string" || !value || /[\\\s]/.test(value)) throw new Error("Invalid publisher URL");
@@ -141,6 +286,8 @@ async function netList() {
 }
 
 async function discover(source) {
+  if (source==="mini" || source==="vakti") return siteList(source);
+  if (source==="any") return anyList();
   if (source==="full") return fullList();
   if (source==="net") return netList();
   if (source === "bamcle") {
@@ -180,6 +327,7 @@ function firestoreRows(data, source) {
 }
 
 async function episodes(source,key) {
+  if (source==="any") return anyEpisodes(key);
   if (!validKey(key)) return [];
   if (source==="net") {
     const page=await netPage(key,1);
@@ -209,7 +357,7 @@ async function episodes(source,key) {
   return firestoreRows(await json(seriesEndpoint(source)+"/"+key+"/episodes?pageSize=300"),source);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net|full)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isInteger(n) && n>=1 && n<=10000)) return null;
@@ -220,10 +368,18 @@ async function getStreams(id, mediaType, season, episode) {
   const req=parseId(id,season,episode);
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
-    if (req.source==="net" && req.s!==1) return [];
-    const row=req.source==="full" ? await fullEpisode(req.key,req.s,req.e) : req.source==="net" ? (await netPage(req.key,req.e))?.episode : (await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
+    if (!["bamcle","muse","my","full"].includes(req.source) && req.s!==1) return [];
+    let row;
+    switch(req.source) {
+      case "vakti": row=await vaktiEpisode(req.key,req.e); break;
+      case "mini": row=await miniEpisode(req.key,req.e); break;
+      case "any": row=await anyEpisode(req.key,req.e); break;
+      case "full": row=await fullEpisode(req.key,req.s,req.e); break;
+      case "net": row=(await netPage(req.key,req.e))?.episode; break;
+      default: row=(await episodes(req.source,req.key)).find(r=>r.s===req.s && r.e===req.e);
+    }
     if (!row) return [];
-    const headers={};
+    const headers=row.headers || {};
     let url=row.url;
     if (req.source==="bamcle") {
       headers.Referer="https://bamcle.com/";
