@@ -1,9 +1,72 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-nisanlimin-miras-tuzagi",
+      "id": "adn-bamcle-ejderhayi-kurtaran-gelin",
       "type": "series",
-      "name": "Nişanlımın Miras Tuzağı",
+      "name": "Ejderhayı Kurtaran Gelin",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/04a97fc5279fbef6fbe3430fe9b258c7/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dislanan-ogulun-uyanisi",
+      "type": "series",
+      "name": "Dışlanan Oğulun Uyanışı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e9bbc862416173348776ce101b1d733c/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dagdan-inen-usta-olaganustu-koruma",
+      "type": "series",
+      "name": "Dağdan İnen Usta: Olağanüstü Koruma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/eee4a722a8254060dff94ac056badb36/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-batakliktan-inci",
+      "type": "series",
+      "name": "Bataklıktan İnci",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/099dc476635e75323d0107b25c46fa21/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-annemin-aski-en-guclu-buyum",
+      "type": "series",
+      "name": "Annemin Aşkı, En Güçlü Büyüm",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -12,30 +75,15 @@
         "Original",
         "Romantik",
         "İntikam",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/582a6aeabdd2500cb1efc95f8a64a097/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-en-zayif-sanilan-usta",
-      "type": "series",
-      "name": "En Zayıf Sanılan Usta",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/fd79e5b1fdf22826d71860d237727054/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/4140f31a9ae4f10e6f5dc855390f0c80/vertical.webp"
     },
     {
-      "id": "adn-bamcle-ejderhanin-gozdesi",
+      "id": "adn-bamcle-annem-beni-neden-gormuyor",
       "type": "series",
-      "name": "Ejderhanın Gözdesi",
+      "name": "Annem Beni Neden Görmüyor?",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -46,301 +94,287 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c6b2e01e88e48b76ec45d171319a51bc/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/0e3cff846fb8b6de33f099c853f08209/vertical.webp"
     },
     {
-      "id": "adn-minute-84_the-phoenix-conspiracy",
+      "id": "adn-bamcle-gelin-oldu-sanildi",
       "type": "series",
-      "name": "The Phoenix Conspiracy · Önizleme",
+      "name": "Gelin Öldü Sanıldı",
       "genres": [
-        "MinuteDrama",
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/9e6343d5e18a9fba318c6dd1bca8f7fd/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uc-babanin-kizi",
+      "type": "series",
+      "name": "Üç Babanın Kızı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e4613dd97742469ef8a71d6e8991b294/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-hor-gorulen-koca",
+      "type": "series",
+      "name": "Hor Görülen Koca",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
         "Original"
       ],
       "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/84_en_h.jpg"
+      "poster": "https://api.bamcle.com/poster/6875f5ead02369f4aa5f95e993b98de2/vertical.webp"
     },
     {
-      "id": "adn-minute-83_sisters-have-crush-on-the-same-man",
+      "id": "adn-bamcle-mahkum-sandiklari-baba",
       "type": "series",
-      "name": "Sisters Have Crush On The Same Man · Önizleme",
+      "name": "Mahkum Sandıkları Baba",
       "genres": [
-        "MinuteDrama",
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8d6d65ca8a31cc3a117d9a9075829f44/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-eski-sevgilim-kocamin-yegeni",
+      "type": "series",
+      "name": "Eski Sevgilim Kocamın Yeğeni",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/bc4bb7c8a431ae82a7a44a702c0a63d6/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bir-anne-iki-kayip",
+      "type": "series",
+      "name": "Bir Anne İki Kayıp",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/43b70b9e5d6d6511d34af0fde14b8db4/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-zenginleri-kopegimle-yendim",
+      "type": "series",
+      "name": "Zenginleri Köpeğimle Yendim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/9e41e123d448a604d74ab422e584b928/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-imparatoru-reddeden-hekim",
+      "type": "series",
+      "name": "İmparatoru Reddeden Hekim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/afab721c1e07bd2c467d132ce76aca78/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-eski-sevgilim-son-boss",
+      "type": "series",
+      "name": "Eski Sevgilim Son Boss",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0529fda095b48adf5b3dcc6c31660d6d/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-istenmeyen-ayiyi-sectim",
+      "type": "series",
+      "name": "İstenmeyen Ayıyı Seçtim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fb405977085a01d3cf81630dc91515bb/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yuz-yillik-uyanis",
+      "type": "series",
+      "name": "Yüz Yıllık Uyanış",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d960688feee6ad3dfb5d20024f7eb6df/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-iki-babanin-kizlari",
+      "type": "series",
+      "name": "İki Babanın Kızları",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a567c4c1b47a91baf1e4dde2aa4662cc/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uc-su-doktoru",
+      "type": "series",
+      "name": "Üç Su Doktoru",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/cbe4e86a478f147e72eac1705783cc35/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-calinan-bebek",
+      "type": "series",
+      "name": "Çalınan Bebek",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d6b9c482cc204ada8f0281a5d0fea7a3/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yonca-actiginda-aile-bulustu",
+      "type": "series",
+      "name": "Yonca Açtığında Aile Buluştu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/478568a9dcea7ad400e889b934b68203/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yedi-gun-kacis",
+      "type": "series",
+      "name": "Yedi Gün Kaçış",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
         "Original"
       ],
       "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/83_en_h.jpg"
+      "poster": "https://api.bamcle.com/poster/9186d497934ef86bc65108246f247c15/vertical.webp"
     },
     {
-      "id": "adn-minute-82_one-night-stand",
+      "id": "adn-bamcle-yedekten-sampiyonluga",
       "type": "series",
-      "name": "One Night Stand · Önizleme",
+      "name": "Yedekten Şampiyonluğa",
       "genres": [
-        "MinuteDrama",
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ec3dae319eb4624f9a0ccb7d3644595a/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yasli-kiligindaki-patron",
+      "type": "series",
+      "name": "Yaşlı Kılığındaki Patron",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
         "Original"
       ],
       "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/82_en_h.jpg"
-    },
-    {
-      "id": "adn-minute-636_the-oil-queen-left-with-nothing",
-      "type": "series",
-      "name": "The Oil Queen Left With Nothing · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/636_en.jpg"
-    },
-    {
-      "id": "adn-minute-635_i-married-the-secret-king-of-the-west",
-      "type": "series",
-      "name": "I Married the Secret King of the West · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/635_en.jpg"
-    },
-    {
-      "id": "adn-minute-634_the-dukes-cursed-daughter",
-      "type": "series",
-      "name": "The Duke’s Cursed Daughter · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/634_en.jpg"
-    },
-    {
-      "id": "adn-minute-633_my-husbands-wandering-soul",
-      "type": "series",
-      "name": "My Husband’s Wandering Soul · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/633_en.jpg"
-    },
-    {
-      "id": "adn-minute-632_one-man-against-the-warlords",
-      "type": "series",
-      "name": "One Man Against The Warlords · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/632_en.jpg"
-    },
-    {
-      "id": "adn-minute-71_mafia-lords-son-has-secret-love-for-his-stepmom",
-      "type": "series",
-      "name": "Mafia Lord&#x27;s Son Has Secret Love For His Stepmom · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/71_en.jpg"
-    },
-    {
-      "id": "adn-minute-72_my-sister-stole-my-man",
-      "type": "series",
-      "name": "My Sister Stole My Man  · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/72_en.jpg"
-    },
-    {
-      "id": "adn-minute-73_my-celebrity-boyfriend-killed-me",
-      "type": "series",
-      "name": "My Celebrity Boyfriend Killed Me · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/73_en.jpg"
-    },
-    {
-      "id": "adn-minute-79_echoes-of-vengeance",
-      "type": "series",
-      "name": "Echoes of Vengeance · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/79_en.jpg"
-    },
-    {
-      "id": "adn-minute-80_in-love-with-my-godfathers-daughter",
-      "type": "series",
-      "name": "In Love With My Godfather&#x27;s Daughter · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/80_en.jpg"
-    },
-    {
-      "id": "adn-minute-81_my-handsome-bodyguard",
-      "type": "series",
-      "name": "My Handsome Bodyguard · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/81_en.jpg"
-    },
-    {
-      "id": "adn-minute-87_revenge-on-my-cheating-fiance",
-      "type": "series",
-      "name": "Revenge On My Cheating Fiancé · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/87_en.jpg"
-    },
-    {
-      "id": "adn-minute-88_never-mess-with-a-badass-girl",
-      "type": "series",
-      "name": "Never Mess With A Badass Girl · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/88_en.jpg"
-    },
-    {
-      "id": "adn-minute-90_school-hall",
-      "type": "series",
-      "name": "School Hall · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/90_en.jpg"
-    },
-    {
-      "id": "adn-minute-91_the-crown",
-      "type": "series",
-      "name": "The Crown · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/91_en.jpg"
-    },
-    {
-      "id": "adn-minute-92_the-mistress-trap",
-      "type": "series",
-      "name": "The Mistress Trap · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/92_en.jpg"
-    },
-    {
-      "id": "adn-minute-94_the-escort",
-      "type": "series",
-      "name": "The Escort · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/94_en.jpg"
-    },
-    {
-      "id": "adn-minute-96_the-chauffeur",
-      "type": "series",
-      "name": "The chauffeur · Önizleme",
-      "genres": [
-        "MinuteDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minutedrama.com/cover/96_en.jpg"
+      "poster": "https://api.bamcle.com/poster/4c86916acfb04b3a75804ded4e7879a8/vertical.webp"
     }
   ]
 }
