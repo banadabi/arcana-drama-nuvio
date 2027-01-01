@@ -1,9 +1,44 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-acimi-hisseden-adam",
+      "id": "adn-bamcle-goz-onundeki-kral",
       "type": "series",
-      "name": "Acımı Hisseden Adam",
+      "name": "GÖZ ÖNÜNDEKİ KRAL",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/327eb66e44796f825265efc62c7b666c/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kitliktan-zirveye",
+      "type": "series",
+      "name": "KITLIKTAN ZİRVEYE",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/02b766099c8a2a74e842913e042db76b/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-canavari-sectim",
+      "type": "series",
+      "name": "Canavarı Seçtim",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -14,24 +49,43 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/001026e5176838790734c20ab9d77a44/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/c847cd8b0bd68e16637e8361247e0f5e/vertical.webp"
     },
     {
-      "id": "adn-bamcle-sukran-gunu-nde-sabrim-tasti",
+      "id": "adn-bamcle-yuce-buyucu-yu-surgun-ettiniz",
       "type": "series",
-      "name": "Şükran Günü'nde Sabrım Taştı",
+      "name": "YÜCE BÜYÜCÜ'YÜ SÜRGÜN ETTİNİZ",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7fde88641ecb9134d9fb0aa733791bcf/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bosanma-ve-barisma",
+      "type": "series",
+      "name": "Boşanma ve Barışma",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "Romantik"
+        "Romantik",
+        "İntikam"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3584b295900c9ad5ff63ebf20dfc92be/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/f44b3901a95d51cf61fd1f7219a1e0c9/vertical.webp"
     },
     {
-      "id": "adn-bamcle-her-yarini-hatirliyorum",
+      "id": "adn-bamcle-they-cast-her-out-three-brothers-made-her-queen",
       "type": "series",
-      "name": "Her Yarını Hatırlıyorum",
+      "name": "They Cast Her Out, Three Brothers Made Her Queen",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -39,16 +93,242 @@
         "Eng Lang",
         "Original",
         "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ca72be1b691529e1c86d72f779010e79/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-oldurucu-guzellik-ofkeli-imparatorice",
+      "type": "series",
+      "name": "Öldürücü Güzellik: Öfkeli İmparatoriçe",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a91c4ea3493b52322b0fab806cc07618/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-gizli-varis-ortaya-cikiyor",
+      "type": "series",
+      "name": "GİZLİ VARİS ORTAYA ÇIKIYOR",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gizem",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/bfd35840e105ae40eb5e10e6c601139a/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-tanrinin-cocugu",
+      "type": "series",
+      "name": "Tanrının Çocuğu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ef1d957ce1205a9d8177540e5b0448db/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-elf-krali-nin-kor-cadisi",
+      "type": "series",
+      "name": "Elf Kralı'nın Kör Cadısı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/75cc1397eb56850298544a97ba363936/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kadim-imparatorlugun-tanigi-iii",
+      "type": "series",
+      "name": "Kadim Imparatorluğun Taniği Iii",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Gerilim",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/73a78bd0855d38e3a71ac57998f754ff/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-seine-liebe-war-eine-luge-deutsch-synchronisiert",
+      "type": "series",
+      "name": "Seine Liebe war eine Lüge(Deutsch Synchronisiert)",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/81c225eb50c6ac731f669a48193336d9/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-karanlik-boslugun-otesinde",
+      "type": "series",
+      "name": "Karanlık Boşluğun Ötesinde",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/95fafe95cba75569e75059552a155620/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-son-bir-lutuf",
+      "type": "series",
+      "name": "Son Bir Lütuf",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ef314bd7d7ddd19f4000dbbc0d68c9ef/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kurtarici-ask",
+      "type": "series",
+      "name": "Kurtarıcı Aşk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d9ef608ace6cc85e5461ae0cf3cb7cea/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bir-gece-bir-zafer-kod-ve-ask",
+      "type": "series",
+      "name": "Bir Gece, Bir Zafer: Kod ve Aşk",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/53a067025549f4602ead8bb455519efc/vertical.webp"
+    },
+    {
+      "id": "adn-great-you-call-it-love-i-call-it-pain-31001886501",
+      "type": "series",
+      "name": "You Call It Love, I Call It Pain",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-KfZ4spy1zs.jpg"
+    },
+    {
+      "id": "adn-bamcle-borsa-d-hisi",
+      "type": "series",
+      "name": "BORSA DÂHİSİ",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/20ef7c4d424aab94565a800eab839991/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-gec-kalmis-mutluluk",
+      "type": "series",
+      "name": "(Dublajlı) Geç Kalmış Mutluluk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9e59acdf23fc0a461a9c90b49d9eaa09/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/20ce263bfb30f61d5e0807057a50b5e3/vertical.webp"
     },
     {
-      "id": "adn-bamcle-kirik-kilic",
+      "id": "adn-bamcle-kocami-ben-yarattim",
       "type": "series",
-      "name": "Kırık Kılıç",
+      "name": "Kocamı Ben Yarattım",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c7a06f0ef38e29efa3f507edcfd5d4d9/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-mafyanin-en-karanlik-sirriyla-evlendim",
+      "type": "series",
+      "name": "MAFYANIN EN KARANLIK SIRRIYLA EVLENDİM",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gerilim",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a2a2684a2b73b8a4b5b1403d12b8dd72/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-artik-senin-cuzdanin-degilim",
+      "type": "series",
+      "name": "Artık Senin Cüzdanın Değilim",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -61,86 +341,12 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/605a2ed888386b150489b17f9e8c4e27/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/c463a1b1246ae3dc4049c53dfcc1f8d8/vertical.webp"
     },
     {
-      "id": "adn-bamcle-rontgen-gorusum-beni-zengin-etti",
+      "id": "adn-bamcle-tamirci-kahraman",
       "type": "series",
-      "name": "Röntgen Görüşüm Beni Zengin Etti",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e65dbad5e34ae62be908af7e86dd5326/vertical.webp"
-    },
-    {
-      "id": "adn-great-sun-god-s-forbidden-hunt-31002031772",
-      "type": "series",
-      "name": "Sun God's Forbidden Hunt",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-dRZ5skLmAp.jpg"
-    },
-    {
-      "id": "adn-bamcle-athena-nin-uyanisi-sss-seviye-baskomutan-oldum",
-      "type": "series",
-      "name": "Athena'nın Uyanışı: SSS-Seviye Başkomutan Oldum",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/26818f1a5cfeffbe9d128948e6ed811e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-pasli-kilicli-avci",
-      "type": "series",
-      "name": "Paslı Kılıçlı Avcı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e1eb40f65545412729027ea32acc6081/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kirmizi-cizgide-ask",
-      "type": "series",
-      "name": "Kırmızı Çizgide Aşk",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "İntikam",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0c0a7ca12048a24208de0d7f69080540/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-eksik-gelen-para",
-      "type": "series",
-      "name": "Eksik Gelen Para",
+      "name": "Tamirci Kahraman",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -151,175 +357,23 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/4bb7ad5d8854b375cc7f6e9dc92b1cb0/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/d714143acd1351e2158bc5ee891ba655/vertical.webp"
     },
     {
-      "id": "adn-great-my-childhood-sweetheart-sabotaged-my-college-application-31001989060",
+      "id": "adn-bamcle-milyonluk-ameliyat-paha-bicilmez-ask",
       "type": "series",
-      "name": "My Childhood Sweetheart Sabotaged My College Application",
+      "name": "Milyonluk Ameliyat, Paha Biçilmez Aşk",
       "genres": [
-        "GreatDrama",
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
-        "Romantik"
+        "Original",
+        "Romantik",
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-YCklzUE47P.jpg"
-    },
-    {
-      "id": "adn-great-flirting-my-way-through-the-horror-game-31002043849",
-      "type": "series",
-      "name": "Flirting My Way Through the Horror Game",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-h6avPdwCCP.jpg"
-    },
-    {
-      "id": "adn-great-food-love-robots-31001874766",
-      "type": "series",
-      "name": "Food, Love, Robots",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-sedx74ihfg.jpg"
-    },
-    {
-      "id": "adn-great-you-re-no-one-to-me-now-dubbed-31001874767",
-      "type": "series",
-      "name": "You're No One to Me Now (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-7hEUemu79w.jpg"
-    },
-    {
-      "id": "adn-great-our-love-buried-in-regret-dubbed-31001877619",
-      "type": "series",
-      "name": "Our Love, Buried in Regret (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-JKP4omcFJB.jpg"
-    },
-    {
-      "id": "adn-great-lips-of-the-enemy-31001935583",
-      "type": "series",
-      "name": "Lips of the Enemy",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-LudyZaBUi7.jpg"
-    },
-    {
-      "id": "adn-great-eng-dub-the-twins-big-switch-31002004079",
-      "type": "series",
-      "name": "[ENG DUB] The Twins' Big Switch",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-P1eorD1ViP.jpg"
-    },
-    {
-      "id": "adn-great-reborn-for-myself-starting-from-zero-31001887049",
-      "type": "series",
-      "name": "Reborn for Myself, Starting from Zero",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-EwsBpnc3T2.jpg"
-    },
-    {
-      "id": "adn-great-till-death-and-forever-after-dubbed-31001888710",
-      "type": "series",
-      "name": "Till Death and Forever After（DUBBED）",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-nHiwdBtfqT.jpg"
-    },
-    {
-      "id": "adn-great-dumped-at-200-lbs-spoiled-by-three-mafia-dons-31002055511",
-      "type": "series",
-      "name": "Dumped at 200 Lbs, Spoiled by Three Mafia Dons",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-APEKIzQc7i.jpg"
-    },
-    {
-      "id": "adn-great-conspiracy-of-silence-the-baby-that-never-was-31001892873",
-      "type": "series",
-      "name": "Conspiracy of Silence: The Baby That Never Was",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-8LfE1Kjlac.jpg"
-    },
-    {
-      "id": "adn-great-hidden-power-a-love-he-swore-to-guard-31001888396",
-      "type": "series",
-      "name": "Hidden Power, A Love He Swore to Guard",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Q8yw928QKm.jpg"
-    },
-    {
-      "id": "adn-great-the-blind-duke-s-five-year-lie-31001887192",
-      "type": "series",
-      "name": "The Blind Duke's Five-Year Lie",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-gkHfhsOw02.jpg"
-    },
-    {
-      "id": "adn-great-infertile-alpha-s-pregnant-mate-31001874651",
-      "type": "series",
-      "name": "Infertile Alpha's Pregnant Mate",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-94BWmc0FE6.jpg"
+      "poster": "https://api.bamcle.com/poster/a68bc75361dfd032cb7d594c19a21d71/vertical.webp"
     }
   ]
 }

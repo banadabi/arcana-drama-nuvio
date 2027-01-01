@@ -1,31 +1,65 @@
 {
   "metas": [
     {
-      "id": "adn-great-the-shape-of-a-second-life-dubbed-31001887072",
+      "id": "adn-bamcle-dublajli-zarafetin-intikami",
       "type": "series",
-      "name": "The Shape of a Second Life（DUBBED）",
+      "name": "(Dublajlı) Zarafetin İntikamı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Romantik",
+        "İntikam",
+        "Gizem",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5fcffcf015fce6b0ecf000b2c314c4cf/vertical.webp"
+    },
+    {
+      "id": "adn-great-his-throne-of-dominance-31001880129",
+      "type": "series",
+      "name": "His Throne of Dominance",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-yadcWV4XFz.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-MEV4IxiMkJ.jpg"
     },
     {
-      "id": "adn-any-87160566",
+      "id": "adn-bamcle-ikinci-hayatin-bedeli",
       "type": "series",
-      "name": "Yüce Öğretmenin gizli varisi",
+      "name": "İkinci Hayatın Bedeli",
       "genres": [
-        "AnyShort"
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/87160566/tr/yuce-ogretmenin-gizli-varisi-fd506591.webp"
+      "poster": "https://api.bamcle.com/poster/f03d1ad89992040e8030387e23eaa964/vertical.webp"
     },
     {
-      "id": "adn-bamcle-olumcul-gemide-kaptanla-tehlikeli-flort",
+      "id": "adn-great-the-last-birthday-gift-31001879005",
       "type": "series",
-      "name": "ÖLÜMCÜL GEMİDE KAPTANLA TEHLİKELİ FLÖRT",
+      "name": "The Last Birthday Gift",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-D2gBmr134z.jpg"
+    },
+    {
+      "id": "adn-bamcle-gokyuzundeki-gizli-ask",
+      "type": "series",
+      "name": "Gökyüzündeki Gizli Aşk",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -34,254 +68,163 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
+        "Romantik",
+        "İntikam",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8c87c05dedd2de24e4d8dd7326193826/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-love-she-carried-the-throne-she-seized-31001892329",
+      "type": "series",
+      "name": "The Love She Carried, The Throne She Seized",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-cjINWzsJrr.jpg"
+    },
+    {
+      "id": "adn-bamcle-beklenmeyen-ask",
+      "type": "series",
+      "name": "Beklenmeyen Aşk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c72ca1117c5b5aac05c3fa0e27996b69/vertical.webp"
+    },
+    {
+      "id": "adn-great-dominion-absolute-crown-of-the-invincible-31001886701",
+      "type": "series",
+      "name": "Dominion Absolute: Crown of the Invincible",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-KemMpFybQT.jpg"
+    },
+    {
+      "id": "adn-bamcle-lucifer-in-birakamadigi-kadin",
+      "type": "series",
+      "name": "LUCIFER'IN BIRAKAMADIĞI KADIN",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3bf2b89ef2063f8e0f448e38c644cb55/vertical.webp"
+    },
+    {
+      "id": "adn-great-baby-i-m-sorry-31001955990",
+      "type": "series",
+      "name": "Baby, I'm Sorry",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-D8ANHT39AJ.jpg"
+    },
+    {
+      "id": "adn-bamcle-gokyuzu-sonunda-acti",
+      "type": "series",
+      "name": "Gökyüzü Sonunda Açtı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Romantik",
         "Gerilim",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a4f2c2060795abf215d8c28152bd7ebf/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/3b4176a3e4e7763ca8342e2c4da2b7b4/vertical.webp"
     },
     {
-      "id": "adn-great-regret-in-the-shape-of-her-name-31001877125",
+      "id": "adn-great-vengeance-in-disguise-walk-in-shadows-strike-in-fire-31001890682",
       "type": "series",
-      "name": "Regret in the Shape of Her Name",
+      "name": "Vengeance in Disguise: Walk in Shadows, Strike in Fire",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-PxvkuL5X7V.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-XkuxSbiHJN.jpg"
     },
     {
-      "id": "adn-any-209558924",
+      "id": "adn-bamcle-seytan-ve-kucuk-muridi",
       "type": "series",
-      "name": "İlk aşk geri döndü, CEO kaçamaz",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/209558924/tr/ilk-ask-geri-dondu-ceo-kacamaz-dcb696d9.webp"
-    },
-    {
-      "id": "adn-bamcle-alfamin-dugunu-benim-sonum",
-      "type": "series",
-      "name": "Alfamın Düğünü, Benim Sonum",
+      "name": "Şeytan ve Küçük Müridi",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/311e9874328c302ad4b5b7e811315bfc/vertical.webp"
-    },
-    {
-      "id": "adn-great-when-forever-only-means-five-years-dubbed-31001874133",
-      "type": "series",
-      "name": "When Forever Only Means Five Years (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-VB7ORKxZnu.jpg"
-    },
-    {
-      "id": "adn-any-194644781",
-      "type": "series",
-      "name": "Mafya babasının dönen aşkı",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/194644781/tr/mafya-babasinin-donen-aski-c674bde5.webp"
-    },
-    {
-      "id": "adn-bamcle-nisanlimin-amcasina-ait",
-      "type": "series",
-      "name": "Nişanlımın Amcasına Ait",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/240e094467898ff67b0d758530f52923/vertical.webp"
-    },
-    {
-      "id": "adn-great-campus-cinderella-sorry-i-own-the-castle-31001887537",
-      "type": "series",
-      "name": "Campus Cinderella? Sorry, I Own the Castle",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-PmriOfEJbL.jpg"
-    },
-    {
-      "id": "adn-any-248771853",
-      "type": "series",
-      "name": "Onun reddettiği varis",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248771853/tr/onun-reddettigi-varis-5c787a95.webp"
-    },
-    {
-      "id": "adn-bamcle-canavar-a-verdikleri-gelin",
-      "type": "series",
-      "name": "Canavar'a Verdikleri Gelin",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "İntikam",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/230bbb40a32be116ca9e1c188cb1a029/vertical.webp"
-    },
-    {
-      "id": "adn-great-married-by-fate-feared-by-all-31001874374",
-      "type": "series",
-      "name": "Married by Fate, Feared by All",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-OjFeyPTEeP.jpg"
-    },
-    {
-      "id": "adn-any-248772135",
-      "type": "series",
-      "name": "Ejderha tanrıçasının intikamı",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248772135/tr/ejderha-tanricasinin-intikami-04e8bace.webp"
-    },
-    {
-      "id": "adn-bamcle-mirascinin-ruh-goren-dadisi",
-      "type": "series",
-      "name": "Mirasçının Ruh Gören Dadısı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e3fdcb1f42f212fa8d4aec08e08e11da/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/dadf16aa9c8af345766e2210f664c0ad/vertical.webp"
     },
     {
-      "id": "adn-great-a-night-of-temptation-a-lifetime-of-devotion-31001887771",
+      "id": "adn-great-when-love-fails-to-keep-its-word-31001883567",
       "type": "series",
-      "name": "A Night of Temptation, A Lifetime of Devotion",
+      "name": "When Love Fails to Keep Its Word",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-gEO5xe5CtB.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-26btafGGNt.jpg"
     },
     {
-      "id": "adn-any-248772169",
+      "id": "adn-bamcle-mucize-hekim",
       "type": "series",
-      "name": "Vahşi topraklarda yeni hayat kurar",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248772169/tr/vahsi-topraklarda-yeni-hayat-kurar-47138907.webp"
-    },
-    {
-      "id": "adn-bamcle-dadiliktan-annelige",
-      "type": "series",
-      "name": "Dadılıktan Anneliğe",
+      "name": "Mucize Hekim",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/01e288317357905839ab75872c0dfbb6/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-loved-i-hated-i-m-done-31001874459",
-      "type": "series",
-      "name": "I Loved, I Hated, I'm Done",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-WNeJ0Idt0G.jpg"
-    },
-    {
-      "id": "adn-any-248772036",
-      "type": "series",
-      "name": "Rakibim biz evliyiz sanıyor",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248772036/tr/rakibim-biz-evliyiz-saniyor-d2633f1a.webp"
-    },
-    {
-      "id": "adn-bamcle-kurt-kardese-leopar-bana",
-      "type": "series",
-      "name": "Kurt Kardeşe, Leopar Bana",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
+        "Gizem",
+        "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d42d8256e27a4b4508ff22ed2de84a5a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/b4c2ea50041ca35b06334c33bd83189a/vertical.webp"
     },
     {
-      "id": "adn-great-not-your-average-maid-31002006899",
+      "id": "adn-great-snake-s-revenge-31002037252",
       "type": "series",
-      "name": "Not Your Average Maid",
+      "name": "Snake’s Revenge",
       "genres": [
         "GreatDrama",
-        "Eng Lang",
-        "Şehir"
+        "Eng Lang"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-jcW0KfJtqC.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-dZGxqipRCF.jpg"
     },
     {
-      "id": "adn-any-248772085",
+      "id": "adn-bamcle-coldeki-kivilcim",
       "type": "series",
-      "name": "Tehlikeli alfanın eşi",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248772085/tr/tehlikeli-alfanin-esi-031ff6ed.webp"
-    },
-    {
-      "id": "adn-bamcle-karanlik-don-un-365-gunu",
-      "type": "series",
-      "name": "Karanlık Don'un 365 Günü",
+      "name": "Çöldeki Kivilcim",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -290,12 +233,108 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
+        "İntikam",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ae9fc3f87b40ee1325890579b8086cc2/vertical.webp"
+    },
+    {
+      "id": "adn-great-tides-of-goodbye-31001876144",
+      "type": "series",
+      "name": "Tides of Goodbye",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-N1VylEXV6U.jpg"
+    },
+    {
+      "id": "adn-bamcle-ask-yeniden",
+      "type": "series",
+      "name": "Aşk Yeniden",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c79a1623332ec7f90abe4818beb15e6e/vertical.webp"
+    },
+    {
+      "id": "adn-great-to-forget-you-in-another-lifetime-31001887704",
+      "type": "series",
+      "name": "To Forget You in Another Lifetime",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-qsp6F2R39W.jpg"
+    },
+    {
+      "id": "adn-bamcle-yedi-yilin-hesabi",
+      "type": "series",
+      "name": "Yedi Yılın Hesabı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Gerilim",
+        "İntikam",
         "Aile",
         "Suç"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a5404c0d5c8bdd114cd54af979ba8d4d/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/df73ab955cb007ed072d1e5ce2a78a14/vertical.webp"
+    },
+    {
+      "id": "adn-great-reset-the-game-where-her-empire-begins-31001888954",
+      "type": "series",
+      "name": "Reset The Game: Where Her Empire Begins",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-XDAsfzlqCl.jpg"
+    },
+    {
+      "id": "adn-bamcle-esi-simartma-sistemiyle-yenilmezim",
+      "type": "series",
+      "name": "Eşi Şımartma Sistemiyle Yenilmezim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/72a2ae30ab7ac17ab58e1c87415e5f1d/vertical.webp"
+    },
+    {
+      "id": "adn-great-streaming-her-sins-greed-on-the-menu-31001892604",
+      "type": "series",
+      "name": "Streaming Her Sins: Greed on the Menu",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-93klxyIxTp.jpg"
     }
   ]
 }
