@@ -2,7 +2,7 @@
 
 ## Açık
 
-- [ ] Eksilen AnyShort bölümlerini olağan yenileme bütçesi içinde yeniden sorgula. AnyShort yeniden sorgulama adayı ayrı çalışma ağacında hazırlandı. Owner ilave test istemedi. Aday doğrulanmadı ve yayımlanmadı.
+- [ ] Eksilen AnyShort bölümlerini olağan yenileme bütçesi içinde yeniden sorgula. Öncelikli sorgulama ve ilk bölümü eksik diziler için gerçek numaraya göre listeleme hazırlandı. Otomatik yenileme sonucu bekleniyor.
 
 - [ ] 2027-01-01 · Doğrulanmış 13 kaynağın arşiv aktarımını takip et. Altı tarama sürüyor. DramaBox beklemede. MicroDrama ve MinuteDrama önizlemeleri ile HiDrama açık bölüm aralığı yayıncı kapsamına bağlı. Sayfa durumu catalog/summary.json içindedir.
 

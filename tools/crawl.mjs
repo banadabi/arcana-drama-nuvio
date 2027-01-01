@@ -19,7 +19,7 @@ export function makeMeta(id,label,item) {
     videos.push({id:vid,season:s,episode:e,number:e,title:e+". Bölüm"});
   }
   videos.sort((a,b)=>a.season-b.season||a.episode-b.episode);
-  if(!videos.length || videos[0].episode!==1) return null;
+  if(!videos.length) return null;
   return {card,meta:{...card,videos}};
 }
 export async function crawl({provider,source,dir="catalog",budget=Infinity,now=Date.now}) {
@@ -54,7 +54,13 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       if(!result)return;
       const {meta}=result;
       const probe=["full","mini","any","vakti"].includes(source);
-      const streams=probe?await provider.probeFirst(source,data):[];
+      const first=meta.videos[0];
+      let streams=[];
+      if(probe){
+        streams=first.season===1 && first.episode===1
+          ? await provider.probeFirst(source,data)
+          : await provider.getStreams(first.id,"series",first.season,first.episode);
+      }
       if(probe && !streams.length)return;
       const oldCard=stored.get(result.card.id);
       if(source==="any" && oldCard && /^[1-9]\d{0,15}$/.test(data.key) && Number.isSafeInteger(+data.key)){

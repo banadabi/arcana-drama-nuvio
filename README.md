@@ -63,6 +63,8 @@ DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretle
 
 Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. HiDrama bölüm listeleri için her iki sürüm de en az 1.10.0 olmalı. Kurulum adresleri değişmedi.
 
+Yayıncı 1. bölümü sunmasa bile diğer açık bölümler gerçek sezon ve bölüm numaralarıyla aktarılır. AnyShort’un daha önce listelediği bir bölüm eksilirse dizi sonraki yenilemelerde öncelikli olarak yeniden sorgulanır. Kaynağın sunmadığı bir bölüm için sahte bağlantı oluşturulmaz.
+
 ## Arşiv durumu
 
 [Katalog özetinde](catalog/summary.json) her sağlayıcının kapsamı ve tarama durumu ayrı tutulur.

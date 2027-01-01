@@ -25,6 +25,7 @@ for (const row of addon.catalogs) {
   const metas=await readShelf("catalog",row.id,verified);
   assert(metas.length);
   if(!sourceIds.has(row.id)) {console.log(row.id,metas.length);continue;}
+  let firstEpisode;
   const sample=process.argv.includes("--all")?metas:metas.filter((m,i)=>i===0 || i===metas.length-1 || i===24);
   for (let i=0;i<sample.length;i+=3) {
     await Promise.all(sample.slice(i,i+3).map(async card=>{
@@ -32,11 +33,12 @@ for (const row of addon.catalogs) {
       ids.add(card.id);
       const {meta}=await verified("catalog/meta/series/"+card.id+".json");
       assert.equal(meta.id,card.id);assert(meta.videos.length>0);
+      if(card.id===metas[0].id)firstEpisode=meta.videos[0];
       count+=meta.videos.length;
     }));
   }
   if(process.argv.includes("--playback")){
-    const [item]=await getStreams(metas[0].id,"tv",1,1);
+    const [item]=await getStreams(firstEpisode.id,"tv",firstEpisode.season,firstEpisode.episode);
     assert(item,row.id);
     const res=await fetch(item.url,{headers:{...item.headers,Range:"bytes=0-1023"},signal:AbortSignal.timeout(18000)});
     assert(res.ok,row.id+" HTTP "+res.status);
