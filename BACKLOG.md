@@ -5,14 +5,16 @@
 
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
-- [ ] 2027-01-01 · İlk 11 adayın 3’ü tamamlanmıştı. Güncel 33 kaynak içinde eksik 21 kaynağı yayıncıların izin verdiği akışlarla Nuvio’ya ekle.
+- [ ] 2027-01-01 · İlk 11 adayın 3’ü tamamlanmıştı. Güncel 33 kaynak içinde eksik 20 kaynağı yayıncıların izin verdiği akışlarla Nuvio’ya ekle.
   - Shortİzle oynatma yanıtı ve WioShort örnek video sunucusu HTTP 403 verdi. Yetkili erişim doğrulanana kadar kapalı tut.
   - Narto katalog verisi geldi, ancak dizi sayfası tarayıcı doğrulaması istiyor.
-  - DmaxDrama ve HiDrama için uygulama oturumu gerektirmeyen, lisanslı bölüm kaynağı doğrulanmadı.
+  - HiDrama için ilk üç ücretsiz web örneği doğrulandı. DmaxDrama için oynatma adresini güvenle yenileyen desteklenen bir yol gerekiyor.
   - LoveDrama ve OiDrama için gizli imza anahtarı gerektirmeyen oynatma akışı bekleniyor.
   - MicroDrama için önceki açık akış eksikliği üç web önizlemesinde çözüldü. Tam arşiv aktarımı açık.
 
 ## Tamamlananlar
+
+- [x] 2027-01-01 · HiDrama 1.9.0 ücretsiz web önizlemeleri. Üç farklı dizi için Android Nuvio Debug oynatma süresi ve görüntü değişti. 31 test geçti. Cloudstream ile 13 ortak sağlayıcı var. Altı sağlayıcının aktarımı ve tam arşiv desteği açık.
 
 - [x] 2027-01-01 · MicroDrama 1.8.0 web önizlemeleri. Android Nuvio Debug üç farklı ilk bölümde görüntü ve süre ilerletti. 30 test geçti. Cloudstream ile 12 ortak sağlayıcı, 7 aktarım açık.
 

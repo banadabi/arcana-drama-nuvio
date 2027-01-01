@@ -1,7 +1,7 @@
 {
   "id": "org.banadabi.arcanadramanuvio",
   "name": "Arcana Drama Nuvio",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
   "resources": [
     "catalog",
@@ -524,6 +524,28 @@
       "type": "series",
       "id": "adn-micro-eng",
       "name": "(Arcana Drama) MicroDrama · Eng Lang",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-hi",
+      "name": "(Arcana Drama) HiDrama · İlk bölüm önizlemeleri",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-hi-eng",
+      "name": "(Arcana Drama) HiDrama · Eng Lang",
       "extra": [
         {
           "name": "skip",

@@ -24,7 +24,7 @@ Dizi kartları ve bölümler görünüyor ama oynatma düğmesi pasifse **Profil
 
 ## Katalog
 
-**On iki kaynak, yeni eklenen diziler, dil ve tür rafları.** [Güncel dizi ve bölüm sayıları](catalog/summary.json) · [Yenileme geçmişi](https://github.com/banadabi/arcana-drama-nuvio/actions/workflows/catalog-refresh.yml)
+**On üç kaynak, yeni eklenen diziler, dil ve tür rafları.** [Güncel dizi ve bölüm sayıları](catalog/summary.json) · [Yenileme geçmişi](https://github.com/banadabi/arcana-drama-nuvio/actions/workflows/catalog-refresh.yml)
 
 Resmî Nuvio 1.1.0 (172) Android uygulamasında ana sayfadaki yatay önizleme en fazla 18 kart gösteriyor. Rafın sağındaki **Tümünü gör** düğmesine dokunun ve aşağı kaydırın. Sonraki sayfa, sonuna yaklaşınca yüklenir. Sayfalar 24 kartlık gruplar halinde gelir. MiniDiziİzle ana rafında grup boyutu 12 karttır. Toplam kart sayısına sınır uygulanmaz.
 
@@ -40,6 +40,8 @@ Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Başka kataloglardaki 
 - **Multi Lang** birden fazla altyazı dilini gösterir. Oynatıcıdaki altyazı menüsünden seçim yapabilirsiniz.
 - **Eng Lang** İngilizce sürüm veya İngilizce altyazı bulunduğunu belirtir. **Eng Sub** ayrı İngilizce altyazı izidir.
 - **Original** ayrı altyazı seçeneğiyle sunulan, dublaj etiketi bulunmayan yayıncı sesini gösterir. Yapımın ilk çekildiği dil her kayıtta doğrulanamıyor.
+
+HiDrama rafında [HiShort mobil web](https://m.hishort.tv/) üzerindeki Free → Weekly Picks bölümünden doğrulanan üç ilk bölüm önizlemesi bulunur. Eng Lang, İngilizce katalog sürümünü belirtir. Yayıncı listesi değişebilir. Uygulamadaki tüm bölümler burada sunulmaz.
 
 MicroDrama rafında yayıncının [web sitesindeki](https://www.janzhoutec.com/index.html) üç İngilizce tanıtımın her biri için bir bölüm önizlemesi bulunur. Diğer başlıkların bağlantıları yayıncının uygulama indirme sayfasına gider. Aynı tanıtım alanına başka bir video geldiğinde eklenti eski dizi için o videoyu açmaz.
 
@@ -59,7 +61,7 @@ DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretle
 
 1.4.0 sayfalama kontrolünde Android Nuvio, Bamcle rafında kaydırma ile 24, 48, 72 ve 96 numaralı başlangıçlardan kartları aldı. 108 karttan sonra boş sayfayı okuyup durdu. Son sayfadaki bir dizinin bölüm listesi açıldı.
 
-Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. MicroDrama için her iki sürüm de en az 1.8.0 olmalı. Kurulum adresleri değişmedi.
+Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. HiDrama için her iki sürüm de en az 1.9.0 olmalı. Kurulum adresleri değişmedi.
 
 ## Geliştirme
 

@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox",minute:"MinuteDrama",micro:"MicroDrama"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox",minute:"MinuteDrama",micro:"MicroDrama",hi:"HiDrama"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -325,6 +325,53 @@ function seriesCard(d) {
 }
 // The publisher exposes a single trial episode on each web banner. Bind by video
 // identity as well as slide number so a new promotion cannot replace an old title.
+// HiShort Free > Weekly Picks. Each public trial is verified independently;
+// no app session, later episodes, expiring links or inferred playlist paths.
+const highTrials=[
+  {
+    "id": "10367",
+    "name": "The Whole World Was Shocked! I Awakened the Gods of Huazhou",
+    "poster": "808b0e5e8ce44606a975c8d14a3ab9e0-1780625891.png",
+    "path": "/vod-2a265e/c0dedab7608471f1bc94e7e6d57b0102/e06da7a9271645b58e8685ccb0b0dbeb-7b6356076d883dea516f53eb5c501923-fd.m3u8",
+    "duration": 179
+  },
+  {
+    "id": "10369",
+    "name": "I'm Being Pressured to Marry in a Paranormal World",
+    "poster": "f2f84b5f9bed4012820726de3f564928-1780627033.png",
+    "path": "/vod-2a265e/90db6c4c608771f1bfeaf7e6f6490102/3b4751d2620f4bf68b229f21886ee8a4-5000bcb6e27bd9fa07a137f918656ee3-fd.m3u8",
+    "duration": 150
+  },
+  {
+    "id": "10371",
+    "name": "The Homeland I Can't Leave Behind",
+    "poster": "5b9a0dd23a3c416baf877251af3124ae-1780628287.png",
+    "path": "/vod-2a265e/b064ce02608a71f1a2b0e6e7d6490102/e973be587ba54c8e88e1c8cd225d5e5e-27bbe7bf451b17b677dba7aae1b18e98-fd.m3u8",
+    "duration": 128
+  }
+];
+const highOrigin="https://bakoss.hishorttv.com";
+async function highPreview(key){
+  const card=highTrials.find(c=>c.id===key);
+  if(!card)return null;
+  const url=highOrigin+card.path;
+  const response=await request(url,{credentials:"omit"});
+  if(response.url && response.url!==url)return null;
+  const hls=(await response.text()).trim();
+  if(!hls.startsWith("#EXTM3U") || !hls.includes("#EXT-X-ENDLIST") ||
+      /#EXT-X-(?:KEY|SESSION-KEY|STREAM-INF)|URI=|[?\\]/i.test(hls))return null;
+  const pieces=hls.split(/\r?\n/).filter(t=>t && !t.startsWith("#"));
+  if(!pieces.length || pieces.some(t=>!(/^[a-zA-Z0-9_-]+\.ts$/.test(t) ||
+    (t.startsWith(highOrigin+"/") && t.endsWith(".ts")))))return null;
+  let duration=0;
+  for(const line of hls.split(/\r?\n/)){
+    if(line.startsWith("#EXTINF:"))duration+=Number(line.slice(8).split(",")[0]);
+  }
+  if(!Number.isFinite(duration)||Math.abs(duration-card.duration)>1)return null;
+  return {key,title:card.name+" · Önizleme",poster:"https://image.fishnovel.com/short/pro/"+card.poster,
+    eng:true,rows:[{s:1,e:1,url,headers:{Referer:"https://m.hishort.tv/"}}]};
+}
+
 const MICRO="https://www.janzhoutec.com";
 const microTrials=[
   ["letting-go",1,"The Art of Letting Go","Romance","oYc5UCfR9Nv8u8OXgAn50xkDwwieTRBPeASLgY"],
@@ -392,6 +439,7 @@ async function minutePreview(item) {
 }
 
 async function catalogPage(source,page,cursor) {
+  if(source==="hi")return {items:page===1?highTrials.map(c=>({key:c.id})):[],more:false};
   if(source==="micro")return {items:page===1?microTrials.map(([key])=>({key})):[],more:false};
   if(source==="minute")return minutePage(page);
   if (source==="box") {
@@ -449,6 +497,7 @@ async function catalogPage(source,page,cursor) {
 
 async function catalogDetail(source,item) {
   if (!validKey(item.key) || item.excluded) return null;
+  if (source==="hi")return highPreview(item.key);
   if (source==="micro")return microPreview(item.key);
   if (source==="minute")return minutePreview(item);
   if (source==="box")return boxDetail(item.key);
@@ -493,6 +542,7 @@ function firestoreRows(data, source) {
 }
 
 async function episodes(source,key,details={}) {
+  if (source==="hi")return (await highPreview(key))?.rows || [];
   if (source==="micro")return (await microPreview(key))?.rows || [];
   if (source==="minute")return (await minutePreview({key}))?.rows || [];
   if (source==="box")return (await boxDetail(key))?.rows || [];
@@ -540,7 +590,7 @@ async function episodes(source,key,details={}) {
   return normalize(rows);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box|minute|micro)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box|minute|micro|hi)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isSafeInteger(n) && n>=1)) return null;
@@ -552,7 +602,7 @@ async function getStreams(id, mediaType, season, episode) {
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
     if (!["bamcle","muse","my","full"].includes(req.source) && req.s!==1) return [];
-    if (["minute","micro"].includes(req.source) && req.e!==1) return [];
+    if (["minute","micro","hi"].includes(req.source) && req.e!==1) return [];
     let row;
     switch(req.source) {
       case "vakti": row=await vaktiEpisode(req.key,req.e); break;
@@ -580,7 +630,7 @@ async function getStreams(id, mediaType, season, episode) {
     const langs=new Set((row.subs||[]).map(t=>String(t.lang||"").toLowerCase().split(/[-_]/)[0]).filter(x=>/^[a-z]{2}$/.test(x)));
     const badges=[];
     if(langs.size>1)badges.push("Multi Lang");
-    if(langs.has("en")||["minute","micro"].includes(req.source))badges.push("Eng Lang");
+    if(langs.has("en")||["minute","micro","hi"].includes(req.source))badges.push("Eng Lang");
     if(langs.has("tr"))badges.push("Turkish Sub");
     if(req.source==="mini" && req.key.includes("_dublaj_"))badges.push("Turkish Dub");
     return [{name:NAME,title:[LABELS[req.source],...badges].join(" · ")+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,
