@@ -1,188 +1,334 @@
 {
   "metas": [
     {
-      "id": "adn-my-db2f7dda-3974-4633-9efd-1f94cac467de",
+      "id": "adn-bamcle-sahte-olumum-duku-pisman-etti",
       "type": "series",
-      "name": "Breaking the Professor’s Rule",
+      "name": "Sahte Ölümüm Dükü Pişman Etti",
       "genres": [
-        "MyDrama",
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fb27ecea6c8a18d0e91620bda04912d2/vertical.webp"
+    },
+    {
+      "id": "adn-great-every-enemy-falls-i-take-i-crush-i-win-31001291650",
+      "type": "series",
+      "name": "Every Enemy Falls: I Take, I Crush, I Win",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202602/cover-JF91oJhDOB.jpg"
+    },
+    {
+      "id": "adn-bamcle-tanrilarin-son-kulu",
+      "type": "series",
+      "name": "Tanrıların Son Kulu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1a7ab746a6cbb343f0b9d395a599c89d/vertical.webp"
+    },
+    {
+      "id": "adn-great-mommy-the-president-is-my-daddy-31001864911",
+      "type": "series",
+      "name": "Mommy, the President Is My Daddy!",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-kLizOyq7E2.jpg"
+    },
+    {
+      "id": "adn-bamcle-rakibimi-optum-zihnini-duyuyorum",
+      "type": "series",
+      "name": "Rakibimi Öptüm, Zihnini Duyuyorum",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/74adfad36b8e1c187d32862a6b18cea0/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-i-bought-the-apocalypse-with-nethernotes-31001274923",
+      "type": "series",
+      "name": "[ENG DUB] I Bought the Apocalypse With Nethernotes",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202601/cover-DnxQGd8uBg.jpg"
+    },
+    {
+      "id": "adn-bamcle-gizli-pilot-hepsini-kurtariyor",
+      "type": "series",
+      "name": "Gizli Pilot Hepsini Kurtarıyor",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aksiyon"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/11f1cd78271951667fc0a171b33e35b7/vertical.webp"
+    },
+    {
+      "id": "adn-great-thestand-inqueen-31001559490",
+      "type": "series",
+      "name": "The Queen Was Only a Substitute",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-rgL6LqWht9.jpg"
+    },
+    {
+      "id": "adn-bamcle-dusmanin-gelini",
+      "type": "series",
+      "name": "Düşmanın Gelini",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/765e684bd16da2144188a86c392640c8/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-wicked-stepmom-for-the-don-s-twins-31001999920",
+      "type": "series",
+      "name": "The Wicked Stepmom for the Don's Twins",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-f22MOdkx5L.jpg"
+    },
+    {
+      "id": "adn-bamcle-darbe-aldikca-guclenirim",
+      "type": "series",
+      "name": "Darbe Aldıkça Güçlenirim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a8d4e950374da3012e3a581778addc30/vertical.webp"
+    },
+    {
+      "id": "adn-great-xxl-cinderella-s-arrow-of-revenge-31001991591",
+      "type": "series",
+      "name": "XXL Cinderella's Arrow of Revenge",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-caOJHLDgn7.jpg"
+    },
+    {
+      "id": "adn-bamcle-aslan-prens-ve-kayip-tavsani",
+      "type": "series",
+      "name": "ASLAN PRENS VE KAYIP TAVŞANI",
+      "genres": [
+        "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Eng Sub",
         "Multi Lang",
-        "Original"
+        "Original",
+        "Romantik",
+        "Aile",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Breaking%20the%20Professor%E2%80%99s%20Rule/en/2026-04-21%2013:25:39/cover.webp"
+      "poster": "https://api.bamcle.com/poster/7077bf423ad8e9552f8bb60bad022354/vertical.webp"
     },
     {
-      "id": "adn-my-db393286-7538-4d7b-9610-22a0dd465d78",
+      "id": "adn-great-the-housewife-returns-as-the-mech-queen-31001722455",
       "type": "series",
-      "name": "Wicked Game",
+      "name": "The Housewife Returns as the Mech Queen",
       "genres": [
-        "MyDrama",
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-tyJqk1LLBI.jpg"
+    },
+    {
+      "id": "adn-bamcle-cirkin-hizmetci-tuzagi",
+      "type": "series",
+      "name": "Çirkin Hizmetçi Tuzağı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/de8a6bb3ac17a306990ceb1902f42cc5/vertical.webp"
+    },
+    {
+      "id": "adn-great-stand-me-up-again-and-it-s-goodbye-31001667304",
+      "type": "series",
+      "name": "Done Being Played",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-PVx5G4Jsrp.jpg"
+    },
+    {
+      "id": "adn-bamcle-evrendeki-en-uzak-noktaya-kacis",
+      "type": "series",
+      "name": "Evrendeki En Uzak Noktaya Kaçış",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c86323460129b6fbc75af144c5554849/vertical.webp"
+    },
+    {
+      "id": "adn-great-double-dragon-trouble-for-mommy-and-daddy-31001935097",
+      "type": "series",
+      "name": "Double Dragon Trouble for Mommy and Daddy",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-UYFtK5BIKn.jpg"
+    },
+    {
+      "id": "adn-bamcle-arzularima-teslim-oldum",
+      "type": "series",
+      "name": "ARZULARIMA TESLİM OLDUM",
+      "genres": [
+        "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Eng Sub",
         "Multi Lang",
-        "Original"
+        "Original",
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Wicked%20Game/en/2025-12-16%2016:46:48/cover.webp"
+      "poster": "https://api.bamcle.com/poster/31980eb1db2d138bc8eb4b6baded4133/vertical.webp"
     },
     {
-      "id": "adn-my-db40b559-1076-49ff-8fae-23ec1145cd4c",
+      "id": "adn-great-eng-dub-while-she-starved-31001106050",
       "type": "series",
-      "name": "Sold to the Possessive Mafia Boss, Part 2 (DRAFT)",
+      "name": "[ENG DUB] While She Starved",
       "genres": [
-        "MyDrama",
+        "GreatDrama",
         "Eng Lang",
-        "Eng Sub",
-        "Original"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Sold%20to%20the%20Possessive%20Mafia%20Boss/en/2024-11-21%2009:58:55/cover.webp"
+      "poster": "https://acf.goodshort.com/videobook/202508/cover-Z9Tyf5EXUr.jpg"
     },
     {
-      "id": "adn-my-db8ba957-d57e-493f-918c-c45208fb0da6",
+      "id": "adn-bamcle-soguk-kocamin-mustehcen-dusuncelerini-duyabiliyorum",
       "type": "series",
-      "name": "[REMOVED] Night with My Vampire Mate",
+      "name": "Soğuk Kocamın Müstehcen Düşüncelerini Duyabiliyorum",
       "genres": [
-        "MyDrama",
+        "Bamcle",
+        "Eng Lang",
+        "Gizem",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/93a5041bf216b51aa999e36ec5751104/vertical.webp"
+    },
+    {
+      "id": "adn-great-goodbye-my-former-love-31000680019",
+      "type": "series",
+      "name": "Goodbye, My Former Love",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202401/cover-R4BOK0wBAG.jpg"
+    },
+    {
+      "id": "adn-bamcle-oyunda-olum-kurali",
+      "type": "series",
+      "name": "Oyunda Ölüm Kuralı",
+      "genres": [
+        "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
+        "Original",
+        "Romantik",
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Night%20with%20My%20Vampire%20Mate/en/2024-10-15%2010:29:10/cover.webp"
+      "poster": "https://api.bamcle.com/poster/cc36a64a94ccc032af1290f56456d5c9/vertical.webp"
     },
     {
-      "id": "adn-my-dcad7a7b-e9c5-460a-bf80-d86b2677a7c6",
+      "id": "adn-great-two-can-play-31002005185",
       "type": "series",
-      "name": "Billionaire Blackmail",
+      "name": "Two Can Play",
       "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
+        "GreatDrama",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Billionaire%20Blackmail/en/2025-10-29%2011:04:21/cover.webp"
-    },
-    {
-      "id": "adn-my-dd7299ce-4605-4003-855d-35f6c8d675b2",
-      "type": "series",
-      "name": "The Shy Beauty and the Billionaire Beast",
-      "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/The%20Shy%20Beauty%20and%20the%20Billionaire%20Beast/en/2024-10-15%2010:32:21/cover.webp"
-    },
-    {
-      "id": "adn-my-dd9b8ebc-ac1e-415d-949f-dc21e4c2a15e",
-      "type": "series",
-      "name": "Night Term",
-      "genres": [
-        "MyDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Night%20Term%20/en/2026-11-11%2013:40:25/cover.webp"
-    },
-    {
-      "id": "adn-my-e078effb-5575-4afb-82ce-0bda32d26e35",
-      "type": "series",
-      "name": "The President's Daughter Is The Mafia Queen's Fake Wife Season 2",
-      "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/The%20President_sq_s%20Daughter%20Is%20The%20Mafia%20Queen_sq_s%20Fake%20Wife%20Season%202/en/2026-12-21%2015:46:07/cover.webp"
-    },
-    {
-      "id": "adn-my-e0d3581e-154d-4aee-a8d0-f0d645b3e90e",
-      "type": "series",
-      "name": "Mother's Heart Never Lies",
-      "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Mother_sq_s%20Heart%20Never%20Lies/en/2026-09-04%2009:55:33/cover.webp"
-    },
-    {
-      "id": "adn-my-e224a0db-5c58-4341-90da-d85dfab87660",
-      "type": "series",
-      "name": "Take My Breath Away",
-      "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/Take%20My%20Breath%20Away/en/2025-06-11%2009:34:14/cover.webp"
-    },
-    {
-      "id": "adn-my-e386f187-82f4-4c3f-8a3d-9602d2709d42",
-      "type": "series",
-      "name": "His Fake Bride Was a Homeless Girl",
-      "genres": [
-        "MyDrama",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/His%20Fake%20Bride%20Was%20a%20Homeless%20Girl/en/2025-12-17%2017:02:17/cover.webp"
-    },
-    {
-      "id": "adn-my-e3ac600f-b484-44b1-af16-5a377e594476",
-      "type": "series",
-      "name": "When She Came Back",
-      "genres": [
-        "MyDrama",
-        "Eng Lang",
-        "Eng Sub",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://dj0vkl2i4vsbo.cloudfront.net/convert/When%20She%20Came%20Back/en/2025-02-06%2009:01:37/cover.webp"
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-LNKE0oYeLG.jpg"
     }
   ]
 }
