@@ -1,360 +1,198 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-annenin-intikami-dublajli",
+      "id": "adn-vakti-sen-bir-hicsin-altyazili-izle",
       "type": "series",
-      "name": "Annenin İntikamı(Dublajlı)",
+      "name": "Sen Bir Hiçsin",
       "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Turkish Dub",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Gerilim",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e066a2cf1347cd673c81bcc0ffb2cfb1/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-intikamdan-dogan-ask-dublajli",
-      "type": "series",
-      "name": "İNTİKAMDAN DOĞAN AŞK(Dublajlı)",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Turkish Dub",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Romantik",
-        "İntikam"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6f124af1840d61205b2113210dcd95c9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-damadin-yerine-ruhlar-krali",
-      "type": "series",
-      "name": "Damadın Yerine Ruhlar Kralı",
-      "genres": [
-        "Bamcle",
+        "DramaVakti",
         "Türkçe Altyazı",
         "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/419d6fc50ed64cb10f9035de34c6d0a5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-esim-icin-dondum",
-      "type": "series",
-      "name": "Eşim İçin Döndüm",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/06890f1f73ef82d48a508685a352df95/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-istifam-sirketi-devirdi",
-      "type": "series",
-      "name": "İstifam Şirketi Devirdi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3da13ba4acd479737c7e9043229eec5d/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yaratilisin-ozu-asktir-baska-bir-sey-degil",
-      "type": "series",
-      "name": "Yaratılışın Özü Aşktır, Başka Bir Şey Değil",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Gerilim",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5bc7562879a6275c7011d77153b24c21/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sandalyedeki-imparator",
-      "type": "series",
-      "name": "Sandalyedeki İmparator",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aksiyon"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/36b5f074c9c8625d8220e371ede06ed2/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ona-bagimli-ceo-nun-simarik-sevgilisi-dublajli",
-      "type": "series",
-      "name": "Ona Bağımlı: CEO’nun Şımarık Sevgilisi(Dublajlı)",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Turkish Dub",
-        "Turkish Sub",
-        "Multi Lang",
-        "Gizem"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ea277a1141fffb34b050be6715cd7a35/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-temizlikci-ve-varis",
-      "type": "series",
-      "name": "Temizlikçi Ve Varis",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "İntikam"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6f69e46496a703b0bbdd79b64d9e4052/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yeni-beden-eski-hesap",
-      "type": "series",
-      "name": "Yeni Beden Eski Hesap",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1076de19e2737883901618c54d954680/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yasak-ask-kafesi",
-      "type": "series",
-      "name": "Yasak Aşk Kafesi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
+        "Dram",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/bc8f5aa111157e1725a52753fea16578/vertical.webp"
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-ptLhqnW3Mn.jpg"
     },
     {
-      "id": "adn-bamcle-patronlarin-gozdesi",
+      "id": "adn-bamcle-karanlik-oda-oyunu",
       "type": "series",
-      "name": "Patronların Gözdesi",
+      "name": "Karanlık Oda Oyunu",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fe44ae3fb75d64b10dd5a434619961e8/vertical.webp"
+    },
+    {
+      "id": "adn-vakti-uc-buyuk-patronun-kralicesi-altyazili-izle",
+      "type": "series",
+      "name": "Üç Büyük Patronun Kraliçesi",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik",
         "Suç"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/167e801276dea174f39d3ece3582286e/vertical.webp"
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-tjzROjyFSD.jpg"
     },
     {
-      "id": "adn-mini-2896344_altyazi_benim-orumcek-prensim",
+      "id": "adn-mini-2892779_altyazi_the-nobody-i-married-was-the-lost-heir-2",
       "type": "series",
-      "name": "Benim örümcek prensim",
+      "name": "Evlendiğim Adam Kayıp Varis Çıktı",
       "genres": [
         "MiniDiziİzle",
         "Türkçe Altyazı",
         "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/ea5234b0172e58832176e996378393c392b6e081a73dac2e125c4943f819b6a0.webp"
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/ad8776c30412d7b7bbe943c7d18f793182f24403252ca83d6fbac21dd95925ff.webp"
     },
     {
-      "id": "adn-bamcle-on-yillik-sabrin-sonu-gidis",
+      "id": "adn-vakti-askin-bittigi-yer-altyazili-izle",
       "type": "series",
-      "name": "On Yıllık Sabrın Sonu: Gidiş",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Tarihi",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/62524217970c7c225be62ed0481fb34b/vertical.webp"
-    },
-    {
-      "id": "adn-vakti-savastan-donup-oglumun-cenazesine-geldim-turkce-dublaj-izle-27493",
-      "type": "series",
-      "name": "Savaştan Dönüp Oğlumun Cenazesine Geldim (Türkçe Dublaj)",
+      "name": "Aşkın Bittiği Yer",
       "genres": [
         "DramaVakti",
-        "Türkçe Dublaj",
         "Türkçe Altyazı",
-        "Turkish Dub",
+        "Turkish Sub",
+        "Dram",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-sarsXB27sE.jpg"
+    },
+    {
+      "id": "adn-mini-2892747_altyazi_black-moon-academy-2",
+      "type": "series",
+      "name": "Kara Ay Akademisi",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/51f6dc9ffa59dfd98d2da0ea8a27cb01768f34c203b8dba8735b031e83543ac0.webp"
+    },
+    {
+      "id": "adn-vakti-sahte-dostun-maskesi-dustugunde-altyazili-izle",
+      "type": "series",
+      "name": "Sahte Dostun Maskesi Düştüğünde",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Gerilim",
+        "Gizem"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-8f156Ifhij.jpg"
+    },
+    {
+      "id": "adn-mini-2892687_altyazi_40-6",
+      "type": "series",
+      "name": "Kırk Yaşında Yeniden Aşk",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/f5eec0c25e299c274e2d6f862be01ec68ad811e737a3736b7d67733c4572ac3d.webp"
+    },
+    {
+      "id": "adn-vakti-kayip-dans-altyazili-izle",
+      "type": "series",
+      "name": "Kayıp Dans",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-DseO9hsoFT.jpg"
+    },
+    {
+      "id": "adn-mini-2892633_altyazi_40-4",
+      "type": "series",
+      "name": "Yeşim Taşının Sırrı",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/502d4ddde790c7635621fcd565bdb5dc73f0d8e374c6967f5c65af0ef9f0f377.webp"
+    },
+    {
+      "id": "adn-vakti-kumarhanelerde-solen-horoz-dovusleriyle-efsane-oldu-altyazili-izle",
+      "type": "series",
+      "name": "Kumarhanelerde Şölen: Horoz Dövüşleriyle Efsane Oldu",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
         "Turkish Sub",
         "Aksiyon",
+        "Dram",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-Amn6Kyvz1u.jpg"
+    },
+    {
+      "id": "adn-mini-2892571_altyazi_3-34",
+      "type": "series",
+      "name": "Sekreter ve Patron",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/9017e4011c1807d4814bcce4d38da724a2f5273fbb8715fd2ab295e39327ea58.webp"
+    },
+    {
+      "id": "adn-vakti-yuzuge-elveda-taca-merhaba-altyazili-izle",
+      "type": "series",
+      "name": "Yüzüğe Elveda Taca Merhaba",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Dram",
         "Gerilim"
       ],
       "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-brAkvSoo8T.jpg"
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-xclw08fhUF.jpg"
     },
     {
-      "id": "adn-mini-2896303_altyazi_asalak-kocam-aslinda-milyarder",
+      "id": "adn-mini-2892523_altyazi_the-free-ride-is-over",
       "type": "series",
-      "name": "Asalak Kocam Aslında Milyarder",
+      "name": "Bedava Geçinme Devri Bitti",
       "genres": [
         "MiniDiziİzle",
         "Türkçe Altyazı",
         "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/0274db81439840fd20c9a026b9fdc3b0cf91da7b741761d1134b6368097e0b0a.webp"
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/9489fca76063f0271f1981de9dc24ffde7bc5c01668092fcb322c07aec089330.webp"
     },
     {
-      "id": "adn-vakti-gangster-kiz-patron-ve-erkegi-altyazili-izle",
+      "id": "adn-bamcle-milyarder-malik-nesindeki-hamile-kankalar",
       "type": "series",
-      "name": "Gangster Kız Patron ve Erkeği",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Aksiyon",
-        "Romantik",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-qrR6kMXqCy.jpg"
-    },
-    {
-      "id": "adn-mini-2896223_altyazi_her-quiet-witnesses-knew-before-she-found",
-      "type": "series",
-      "name": "Her Quiet Witnesses Knew Before She Found",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/feca93780d84ec222f2617baf4acb485b8d049ed1e313a02ca786fab68f497a0.webp"
-    },
-    {
-      "id": "adn-vakti-mafya-kizinin-yeni-anneye-ihtiyaci-yok-altyazili-izle",
-      "type": "series",
-      "name": "Mafya Kızının Yeni Anneye İhtiyacı Yok",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Dram",
-        "Gerilim",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-OFhPMDY5Y2.jpg"
-    },
-    {
-      "id": "adn-mini-2896166_altyazi_fortune-smiles-after-divorce",
-      "type": "series",
-      "name": "Fortune Smiles After Divorce",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/38eb3ad1454d6eab0db24dd158bbb9d91b46193cd726a0a1d5af24dc58faf68c.webp"
-    },
-    {
-      "id": "adn-bamcle-denizlerin-hukmu",
-      "type": "series",
-      "name": "Denizlerin Hükmü",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0282f60f42ba755738ea50a7176fdf37/vertical.webp"
-    },
-    {
-      "id": "adn-vakti-meka-yok-silah-benim-altyazili-izle",
-      "type": "series",
-      "name": "Meka Yok, Silah Benim",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Aksiyon",
-        "Bilim Kurgu",
-        "Gizem"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-bSud4l7GM0.jpg"
-    },
-    {
-      "id": "adn-mini-2896124_altyazi_the-undocumented",
-      "type": "series",
-      "name": "The Undocumented",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/1a64e7ee9be991098d3915c05a6534c761efe5cb4d64a17c3b0f0dca5be04282.webp"
-    },
-    {
-      "id": "adn-bamcle-evli-yabancilar",
-      "type": "series",
-      "name": "EVLİ YABANCILAR",
+      "name": "Milyarder Malikânesindeki Hamile Kankalar",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -363,11 +201,135 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
-        "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9bf5715f07cee556db52a6e00e5b47d8/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/d09ca97e11c164248d252db10335d264/vertical.webp"
+    },
+    {
+      "id": "adn-vakti-babami-santiyede-buldum-altyazili-izle",
+      "type": "series",
+      "name": "Babamı Şantiyede Buldum",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Gizem",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-fNVwRy7rZH.jpg"
+    },
+    {
+      "id": "adn-mini-2892461_altyazi_30-27",
+      "type": "series",
+      "name": "3 Milyar Dolarlık Çorap",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/c0992b8ca66896497e543f7552d23ae15b2de41f75713706702dc749ef4afc03.webp"
+    },
+    {
+      "id": "adn-bamcle-yildiz-oyuncuya-dokunmak",
+      "type": "series",
+      "name": "Yıldız Oyuncuya Dokunmak",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/87d88936fbdf96e18912531c2f4556c6/vertical.webp"
+    },
+    {
+      "id": "adn-vakti-yeni-babam-bir-general-altyazili-izle",
+      "type": "series",
+      "name": "Yeni Babam Bir General",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Gerilim",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-ChPGWkBtxS.jpg"
+    },
+    {
+      "id": "adn-mini-2892414_altyazi_alchemist-from-another-world-2",
+      "type": "series",
+      "name": "Başka Dünyadan Simyacı",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/81092da9f3772e431599dccc2033d26fc34487f48aebb2a56e9743c52a8a6c85.webp"
+    },
+    {
+      "id": "adn-bamcle-yeminini-yakan-kadin",
+      "type": "series",
+      "name": "Yeminini Yakan Kadın",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5af9ea311b59994835b85819ff504c87/vertical.webp"
+    },
+    {
+      "id": "adn-vakti-milyarder-ev-babasinin-kiymetlileri-altyazili-izle",
+      "type": "series",
+      "name": "Milyarder Ev Babasının Kıymetlileri",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-HWbKkUNiZq.jpg"
+    },
+    {
+      "id": "adn-mini-2892353_altyazi_45-2",
+      "type": "series",
+      "name": "Saklı Bahar",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/afb91b33be8c3db913a1c73a7d08a228c7dda3b163b0d8032883835ef7b98952.webp"
+    },
+    {
+      "id": "adn-vakti-kucuk-ates-ejderinin-yukselisi-altyazili-izle",
+      "type": "series",
+      "name": "Küçük Ateş Ejderinin Yükselişi",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Aksiyon",
+        "Fantastik",
+        "Macera"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-SUJj7NBRr0.jpg"
     }
   ]
 }
