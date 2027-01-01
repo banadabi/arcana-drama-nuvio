@@ -33,6 +33,11 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
   if(!Number.isSafeInteger(state.page)||state.page<1||!Number.isSafeInteger(state.index)||state.index<0)throw Error("Bad checkpoint");
   if (state.retryAt>now())return {source,count:old.length,updated:0,reason:"publisher hold"};
   let refresh=state.refresh || 0;
+  // Only numeric catalogue IDs and public episode ordinals, never media URLs.
+  const pending=new Map(source==="any" ? (state.missingEpisodes || []).filter(
+    pair=>Array.isArray(pair) && pair.length===2 && Number.isSafeInteger(pair[0]) &&
+      pair[0]>0 && Array.isArray(pair[1]) && pair[1].every(n=>Number.isSafeInteger(n)&&n>0)
+  ) : []);
   const resuming=state.page>1 || state.index>0;
   // Keep the front and old episodes moving during the initial archive scan.
   const frontBudget=resuming?budget/10:budget/5;
@@ -52,6 +57,15 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       const streams=probe?await provider.probeFirst(source,data):[];
       if(probe && !streams.length)return;
       const oldCard=stored.get(result.card.id);
+      if(source==="any" && oldCard && /^[1-9]\d{0,15}$/.test(data.key) && Number.isSafeInteger(+data.key)){
+        const prior=await json(join(dir,"meta/series",result.card.id+".json"));
+        const open=new Set(meta.videos.map(v=>v.episode));
+        const missing=new Set(pending.get(+data.key)||[]);
+        for(const v of prior.meta.videos)if(!open.has(v.episode))missing.add(v.episode);
+        for(const n of open)missing.delete(n);
+        pending.delete(+data.key);
+        if(missing.size)pending.set(+data.key,[...missing].sort((a,b)=>a-b));
+      }
       const card=classify(source,{...result.card,genres:oldCard?.genres || result.card.genres},data,streams);
       meta.genres=card.genres;
       await write(join(dir,"meta/series",card.id+".json"),{meta},false);
@@ -97,6 +111,19 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       // A separate rotating pass finds new episodes even on shows far back in the archive.
       if(page===1 && Number.isFinite(budget) && old.length) {
         const deadline=now()+rotateBudget;
+        // Use a portion of the normal refresh window. Never request unknown
+        // media IDs directly or synthesize an episode omitted by the publisher.
+        if(source==="any" && pending.size){
+          const retryDeadline=now()+rotateBudget/4;
+          for(const [number,episodes] of [...pending]){
+            if(now()>=retryDeadline || now()>=deadline)break;
+            const key=String(number), card=stored.get(id+"-"+key);
+            if(!card || seen.has(key))continue;
+            pending.delete(number);
+            pending.set(number,episodes);
+            await processOne({key,title:card.name,poster:card.poster});
+          }
+        }
         const sorted=[...old].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
         for (let n=0;n<sorted.length && now()<deadline && now()-start<budget/3;n++) {
           const card=sorted[refresh%sorted.length];
@@ -132,6 +159,10 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
   if(complete) state={page:1,index:0};
   state.reachedEnd=reachedEnd;
   state.refresh=refresh;
+  if(source==="any"){
+    if(pending.size)state.missingEpisodes=[...pending];
+    else delete state.missingEpisodes;
+  }
   const added=[...stored].filter(([key])=>!previous.has(key));
   const cards=[...new Map([...added,...stored]).values()];
   await publishPages(dir,id,cards);

@@ -78,7 +78,7 @@ Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklent
 Node.js 22 veya üstüyle çalışır. Ek paket gerekmez.
 
 - `REFRESH_SECONDS=1200 node tools/build.mjs` her kaynak için süre ayırarak arşivi günceller. Süre verilmezse kaynak sonuna kadar tarar. Büyük arşivlerde bu uzun sürebilir.
-- `catalog/progress/` yalnızca sayısal tarama konumları ve gerekirse yeniden deneme zamanını tutar. Yayıncıların geçici sayfalama değerleri ve oynatma bağlantıları depoya yazılmaz.
+- `catalog/progress/` sayısal tarama konumlarını, gerekirse yeniden deneme zamanını ve AnyShort için daha önce listelenip sonra eksilen bölüm numaralarını tutar. Eksilen diziler mevcut yenileme süresi içinde öncelikli kontrol edilir. Yalnızca yayıncının yeniden erişime açtığı bölümler geri gelir. Yayıncıların geçici sayfalama değerleri ve oynatma bağlantıları depoya yazılmaz.
 - `node --test tests/*.cjs tests/*.mjs` bütün sayfaları, bölüm kimliklerini, erişim filtrelerini ve devam davranışını denetler.
 - `node tools/verify.mjs` canlı GitHub listelerini ve örnek detay dosyalarını karşılaştırır. `--all` bütün detayları, `--playback` her kaynağın bir örnek ilk bölümünün MP4 veya HLS yanıtını da kontrol eder. Cihazda görüntü ve süre ilerlemesi ayrıca doğrulanır.
 
