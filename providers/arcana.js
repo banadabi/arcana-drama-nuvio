@@ -20,14 +20,48 @@ async function request(url, options) {
 
 async function json(url, options) { return (await request(url, options)).json(); }
 const BOX="https://www.dramabox.com";
-async function boxPage(path) {
-  let res=await fetch(BOX+path,{redirect:"manual"});
-  if ([301,302,307,308].includes(res.status)) {
-    const dest=res.headers?.get("location")||"";
-    if (!dest.startsWith(path+"/") || /[\\?#\s]/.test(dest)) throw Error("Unexpected DramaBox redirect");
-    res=await request(BOX+dest);
+// Only public, read-only publisher pages can move. Media, login and API calls never use this path.
+const publisherPairs = [
+  ["https://www.dramabox.com","https://dramabox.com"],
+  ["https://www.goodshort.com","https://goodshort.com"],
+  ["https://netshort.com","https://www.netshort.com"]
+];
+const preferredOrigins = new Map();
+function selectedOrigin(primary) {
+  const cached=preferredOrigins.get(primary);
+  return cached && Date.now()<cached.until ? cached.origin : primary;
+}
+async function publisherPage(url, allowBookSlug=false) {
+  const pair=publisherPairs.find(([base])=>url.startsWith(base+"/"));
+  if(!pair) throw Error("Unknown page origin");
+  const path=url.slice(pair[0].length);
+  if(!/^\/[a-z0-9_%/-]+(?:\?page=\d+)?$/i.test(path) || path.includes("//")) throw Error("Invalid publisher path");
+  let origin=selectedOrigin(pair[0]), location=path, moved=false, slugged=false;
+  for(let hop=0;hop<3;hop++){
+    const response=await fetch(origin+location,{redirect:"manual",credentials:"omit"});
+    if(response.ok) {
+      if(response.url && !pair.some(base=>response.url.startsWith(base+"/")))throw Error("Unexpected publisher response");
+      if(moved)preferredOrigins.set(pair[0],{origin,until:Date.now()+600000});
+      return response;
+    }
+    if(![301,302,307,308].includes(response.status))throw Object.assign(Error("Publisher unavailable"),{status:response.status});
+    const dest=response.headers?.get("location") || "";
+    const other=pair.find(base=>base!==origin);
+    if(!moved && [301,308].includes(response.status) && dest===other+location) {
+      origin=other; moved=true; continue;
+    }
+    const relative=dest.startsWith(origin+"/")?dest.slice(origin.length):dest;
+    if(allowBookSlug && !slugged && /^\/tr\/drama\/\d{8,16}$/.test(path) &&
+       relative.startsWith(path+"/") && /^[^/?#\\\s]+$/.test(relative.slice(path.length+1)) &&
+       ![".",".."].includes(relative.slice(path.length+1).replace(/%2e/ig,"."))) {
+      location=relative; slugged=true; continue;
+    }
+    throw Error("Unexpected publisher redirect");
   }
-  if (!res.ok) throw Object.assign(Error("DramaBox unavailable"),{status:res.status});
+  throw Error("Publisher redirect limit");
+}
+async function boxPage(path) {
+  const res=await publisherPage(BOX+path,true);
   const raw=(await res.text()).match(/<script\b[^>]*\bid=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/);
   if (!raw) throw Error("DramaBox page missing");
   return JSON.parse(raw[1]).props.pageProps;
@@ -38,7 +72,7 @@ async function boxDetail(key) {
   if (String(b?.bookId)!==key || b.simpleLanguage!=="tr" || !Array.isArray(chapterList))return null;
   const rows=chapterList.filter(c=>c.unlock===true && c.chapterPrice===0 && c.m3u8Flag===false &&
     Number.isSafeInteger(c.index) && c.index>=0 && publicMedia(c.mp4,["hwvideoseo.dramaboxdb.com"]))
-    .map(c=>({s:1,e:c.index+1,url:c.mp4,headers:{Referer:BOX+"/"}}));
+    .map(c=>({s:1,e:c.index+1,url:c.mp4,headers:{Referer:selectedOrigin(BOX)+"/"}}));
   return {key,title:b.bookName,poster:b.cover?.replace(/@w=\d+&h=\d+$/,""),genres:b.typeTwoNames,rows};
 }
 function goodState(html) {
@@ -267,7 +301,7 @@ async function netPage(key,e) {
   try { slug=decodeURIComponent(key.replace(/_/g,"%")); } catch (_) { return null; }
   if (!/^[a-zA-Z0-9çğıöşüÇĞİÖŞÜ-]+$/.test(slug)) return null;
   const url=NET+"/episode/"+encodeURIComponent(slug)+(e===1?"":"-ep-"+e);
-  const model=netModel(await (await request(url)).text(),key);
+  const model=netModel(await (await publisherPage(url)).text(),key);
   if (!model) return null;
   const info=model.shortPlayDetailVo, item=model.initialCurrentEpisodeInfo;
   const open=(info.videoEpisodeInfos||[]).filter(c=>c.isLock===false && Number.isInteger(c.episodeNo) && c.episodeNo>0);
@@ -308,7 +342,7 @@ async function catalogPage(source,page,cursor) {
   }
   if (source==="net") {
     const base=NET+"/drama/all-plots";
-    const html=await (await request(base+(page===1?"":"/page/"+page))).text();
+    const html=await (await publisherPage(base+(page===1?"":"/page/"+page))).text();
     const pattern=/href="\/tr\/episode\/([A-Za-z0-9çğıöşüÇĞİÖŞÜ-]+-\d{10,25})"/g;
     const ids=new Set();
     let link;
@@ -335,7 +369,7 @@ async function catalogPage(source,page,cursor) {
       excluded:i.type!=="series" || !!i.is_locked || !!i.is_premium})),more:page<Number(data.pages)};
   }
   if (source==="great") {
-    const state=goodState(await (await request(GREAT+"/dramas/playlets"+(page===1?"":"?page="+page))).text());
+    const state=goodState(await (await publisherPage(GREAT+"/dramas/playlets"+(page===1?"":"?page="+page))).text());
     return {items:state.Browse.bookList.map(b=>({key:b.bookResourceUrl,title:b.bookName,poster:b.cover})),
       more:page<Number(state.Browse.totalPage)};
   }
@@ -410,7 +444,7 @@ async function episodes(source,key,details={}) {
     return normalize(rows);
   }
   if (source==="great") {
-    const html=await (await request(GREAT+"/drama/"+key)).text();
+    const html=await (await publisherPage(GREAT+"/drama/"+key)).text();
     const info=goodState(html).BookInfoModule;
     if (info.book?.bookResourceUrl && info.book.bookResourceUrl!==key) return [];
     details.genres=(info.book?.genreList||[]).map(g=>g.name);
@@ -464,8 +498,8 @@ async function getStreams(id, mediaType, season, episode) {
         else if (!res.ok) return [];
       }
     }
-    if (req.source==="net") headers.Referer="https://netshort.com/";
-    if (req.source==="great") headers.Referer=GREAT+"/";
+    if (req.source==="net") headers.Referer=selectedOrigin("https://netshort.com")+"/";
+    if (req.source==="great") headers.Referer=selectedOrigin(GREAT)+"/";
     return [{name:NAME,title:LABELS[req.source]+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,
       subtitles:(row.subs||[]).map(t=>({url:t.url,lang:t.lang,language:t.lang}))}];
   } catch (_) { return []; }

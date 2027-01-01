@@ -36,6 +36,10 @@ Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Başka kataloglardaki 
 
 DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretlediği, doğrudan oynatılabilir bölümler yer alır. Bölüm numaraları korunur. Yayıncıda bulunan toplam bölüm sayısı daha yüksek olabilir.
 
+## Adres değişiklikleri
+
+1.6.1 sürümünde DramaBox, GreatDrama ve NetShort herkese açık sayfalarında aynı yolu koruyan kalıcı www yönlendirmelerini izler. Başarılı hedef on dakika hatırlanır. Bilinmeyen alan adları, girişler, medya bağlantıları ve erişim hataları için adres değiştirilmez. Sağlayıcı kodunu güncellemek için Pluginler bölümünden depoyu yenileyin.
+
 ## Android oynatma kontrolü
 
 1.6.0 adayı Android Nuvio Debug üzerinde test edildi. DramaBox rafında **Aşka Yenik Düşen Ejderha Kralı** ve **(Dublajlı) Düşmanımın İkizi Beni Sahiplendi!** dizilerinin ilk bölümünde dikey görüntü ve ilerleyen süre doğrulandı.
