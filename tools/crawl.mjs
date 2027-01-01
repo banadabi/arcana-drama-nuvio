@@ -1,3 +1,4 @@
+import {classify} from "./rails.mjs";
 import {createHash} from "node:crypto";
 import {join} from "node:path";
 import {mkdir} from "node:fs/promises";
@@ -26,15 +27,15 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
   const stateFile=join(dir,"progress",id+".json");
   const old=await readShelf(dir,id);
   const stored=new Map(old.map(c=>[c.id,c]));
+  const previous=new Set(stored.keys());
   let state={page:1,index:0};
   try {state=await json(stateFile);}catch(e){if(e.code!=="ENOENT")throw e;}
   if(!Number.isSafeInteger(state.page)||state.page<1||!Number.isSafeInteger(state.index)||state.index<0)throw Error("Bad checkpoint");
   if (state.retryAt>now())return {source,count:old.length,updated:0,reason:"publisher hold"};
   let refresh=state.refresh || 0;
   const start=now(), seen=new Set(), cursors=new Set(), pages=new Set();
-  const front=new Map();
   let processed=0, updated=0, errors=0, complete=false, reason="budget";
-  async function processOne(item,priority) {
+  async function processOne(item) {
     if(!provider.validKey(item.key) || item.excluded || seen.has(item.key)) return;
     seen.add(item.key);processed++;
     try {
@@ -42,11 +43,15 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       if(!data || !provider.validKey(data.key))return;
       const result=makeMeta(id,label,data);
       if(!result)return;
-      const {card,meta}=result;
-      if(["full","mini","any","vakti"].includes(source) && !(await provider.getStreams(card.id,"series",1,1)).length) return;
+      const {meta}=result;
+      const probe=["full","mini","any","vakti"].includes(source);
+      const streams=probe?await provider.getStreams(result.card.id,"series",1,1):[];
+      if(probe && !streams.length)return;
+      const oldCard=stored.get(result.card.id);
+      const card=classify(source,{...result.card,genres:oldCard?.genres || result.card.genres},data,streams);
+      meta.genres=card.genres;
       await write(join(dir,"meta/series",card.id+".json"),{meta},false);
       stored.set(card.id,card);
-      if(priority)front.set(card.id,card);
       updated++;
     } catch(e) {
       if(e.path || e.code==="ERR_ASSERTION")throw e;
@@ -59,7 +64,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
     if (firestore) {
       for(const item of await provider.recentSeries(source)) {
         if(now()-start>=budget/5)break;
-        await processOne(item,true);
+        await processOne(item);
       }
     }
     let page=1,cursor;
@@ -82,7 +87,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       if(!firestore && page===1 && (state.page>1 || state.index>0)) {
         for (const item of result.items) {
           if(now()-start>=budget/5)break;
-          await processOne(item,true);
+          await processOne(item);
         }
       }
       // A separate rotating pass finds new episodes even on shows far back in the archive.
@@ -93,7 +98,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
           const card=sorted[refresh%sorted.length];
           let key=card.id.slice(id.length+1);
           if (source==="mini")key=key.replace(/^\d+_(?:dublaj|altyazi)_/,"");
-          await processOne({key,slug:key,title:card.name,poster:card.poster},false);
+          await processOne({key,slug:key,title:card.name,poster:card.poster});
           refresh=(refresh+1)%sorted.length;
         }
       }
@@ -101,7 +106,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
         for(let i=page===state.page?state.index:0;i<result.items.length;i++){
           state={page,index:i};
           if(now()-start>=budget)break;
-          await processOne(result.items[i],!firestore && page===1);
+          await processOne(result.items[i]);
           state={page,index:i+1};
         }
         if(state.index<result.items.length)break;
@@ -120,7 +125,8 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
   }
   if(complete) state={page:1,index:0};
   state.refresh=refresh;
-  const cards=[...new Map([...front,...stored]).values()];
+  const added=[...stored].filter(([key])=>!previous.has(key));
+  const cards=[...new Map([...added,...stored]).values()];
   await publishPages(dir,id,cards);
   await mkdir(join(dir,"progress"),{recursive:true});
   await write(stateFile,state);

@@ -9,16 +9,25 @@ test('Repository and catalogue use the same name and supported entries',()=>{
   assert.equal(addon.name,root.name);
   assert.equal(root.scrapers.length,1);
   assert.ok(root.scrapers[0].filename.endsWith('/main/providers/arcana.js'));
-  assert.deepEqual(addon.catalogs.map(c=>c.id),Object.keys(js.LABELS).map(s=>'adn-'+s));
+  const all=addon.catalogs.map(c=>c.id);
+  assert.equal(new Set(all).size,all.length);
+  assert.deepEqual(all.filter(id=>Object.hasOwn(js.LABELS,id.slice(4))),Object.keys(js.LABELS).map(s=>'adn-'+s));
 });
 test('Real episodes map to distinct stable ids. No media or access links in JSON',async()=>{
   const {readShelf}=await import('../tools/pages.mjs');
-  const ids=new Set();
+  const {sourceIds}=await import('../tools/rails.mjs');
+  const ids=new Set(), references=new Set();
   for (const shelf of addon.catalogs){
     assert.ok(shelf.extra.some(e=>e.name==='skip' && !e.isRequired));
     const metas=await readShelf('catalog',shelf.id);
     assert.ok(metas.length);
     for(const card of metas){
+      if(!sourceIds.has(shelf.id)){
+        references.add(card.id);
+        if (shelf.id.endsWith('-dub'))assert.ok(card.genres.includes('Türkçe Dublaj'));
+        if (shelf.id.endsWith('-sub'))assert.ok(card.genres.includes('Türkçe Altyazı'));
+        continue;
+      }
       assert.ok(card.id.startsWith(shelf.id+'-') && !ids.has(card.id));
       ids.add(card.id);
       const {meta}=require('../catalog/meta/series/'+card.id+'.json');
@@ -33,6 +42,7 @@ test('Real episodes map to distinct stable ids. No media or access links in JSON
       }
     }
   }
+  assert.deepEqual(references,ids);
   assert.ok(ids.size <= fs.readdirSync('catalog/meta/series').length);
 });
 test('Reject unrelated, ambiguous or unsafe ids without network',async()=>{

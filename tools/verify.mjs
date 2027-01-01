@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {createHash} from "node:crypto";
 import vm from "node:vm";
+import {sourceIds} from "./rails.mjs";
 import {readShelf} from "./pages.mjs";
 const origin="https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/";
 async function verified(file) {
@@ -23,6 +24,7 @@ for (const row of addon.catalogs) {
   assert(row.extra.some(e=>e.name==="skip" && !e.isRequired));
   const metas=await readShelf("catalog",row.id,verified);
   assert(metas.length);
+  if(!sourceIds.has(row.id)) {console.log(row.id,metas.length);continue;}
   const sample=process.argv.includes("--all")?metas:metas.filter((m,i)=>i===0 || i===metas.length-1 || i===24);
   for (let i=0;i<sample.length;i+=3) {
     await Promise.all(sample.slice(i,i+3).map(async card=>{

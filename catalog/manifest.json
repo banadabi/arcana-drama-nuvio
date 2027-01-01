@@ -1,7 +1,7 @@
 {
   "id": "org.banadabi.arcanadramanuvio",
   "name": "Arcana Drama Nuvio",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
   "resources": [
     "catalog",
@@ -16,8 +16,41 @@
   "catalogs": [
     {
       "type": "series",
+      "id": "adn-new",
+      "name": "(Arcana Drama) Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-dub",
+      "name": "(Arcana Drama) Türkçe Dublaj",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-sub",
+      "name": "(Arcana Drama) Türkçe Altyazı",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
       "id": "adn-bamcle",
-      "name": "(Arcana Drama) Bamcle",
+      "name": "(Arcana Drama) Bamcle · Yeni Eklenenler",
       "extra": [
         {
           "name": "skip",
@@ -28,7 +61,7 @@
     {
       "type": "series",
       "id": "adn-great",
-      "name": "(Arcana Drama) GreatDrama",
+      "name": "(Arcana Drama) GreatDrama · Yeni Eklenenler",
       "extra": [
         {
           "name": "skip",
@@ -39,7 +72,18 @@
     {
       "type": "series",
       "id": "adn-muse",
-      "name": "(Arcana Drama) MuseDrama",
+      "name": "(Arcana Drama) MuseDrama · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-muse-sub",
+      "name": "(Arcana Drama) MuseDrama · Türkçe Altyazı",
       "extra": [
         {
           "name": "skip",
@@ -50,7 +94,18 @@
     {
       "type": "series",
       "id": "adn-my",
-      "name": "(Arcana Drama) MyDrama",
+      "name": "(Arcana Drama) MyDrama · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-my-sub",
+      "name": "(Arcana Drama) MyDrama · Türkçe Altyazı",
       "extra": [
         {
           "name": "skip",
@@ -61,7 +116,29 @@
     {
       "type": "series",
       "id": "adn-net",
-      "name": "(Arcana Drama) NetShort",
+      "name": "(Arcana Drama) NetShort · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-net-dub",
+      "name": "(Arcana Drama) NetShort · Türkçe Dublaj",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-net-sub",
+      "name": "(Arcana Drama) NetShort · Türkçe Altyazı",
       "extra": [
         {
           "name": "skip",
@@ -72,7 +149,18 @@
     {
       "type": "series",
       "id": "adn-full",
-      "name": "(Arcana Drama) FullDrama",
+      "name": "(Arcana Drama) FullDrama · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-full-dub",
+      "name": "(Arcana Drama) FullDrama · Türkçe Dublaj",
       "extra": [
         {
           "name": "skip",
@@ -83,7 +171,29 @@
     {
       "type": "series",
       "id": "adn-vakti",
-      "name": "(Arcana Drama) DramaVakti",
+      "name": "(Arcana Drama) DramaVakti · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-vakti-dub",
+      "name": "(Arcana Drama) DramaVakti · Türkçe Dublaj",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-vakti-sub",
+      "name": "(Arcana Drama) DramaVakti · Türkçe Altyazı",
       "extra": [
         {
           "name": "skip",
@@ -94,7 +204,29 @@
     {
       "type": "series",
       "id": "adn-mini",
-      "name": "(Arcana Drama) MiniDiziİzle",
+      "name": "(Arcana Drama) MiniDiziİzle · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-mini-dub",
+      "name": "(Arcana Drama) MiniDiziİzle · Türkçe Dublaj",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-mini-sub",
+      "name": "(Arcana Drama) MiniDiziİzle · Türkçe Altyazı",
       "extra": [
         {
           "name": "skip",
@@ -105,7 +237,194 @@
     {
       "type": "series",
       "id": "adn-any",
-      "name": "(Arcana Drama) AnyShort",
+      "name": "(Arcana Drama) AnyShort · Yeni Eklenenler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-romance",
+      "name": "(Arcana Drama) Romantik",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-drama",
+      "name": "(Arcana Drama) Dram",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-action",
+      "name": "(Arcana Drama) Aksiyon",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-thriller",
+      "name": "(Arcana Drama) Gerilim",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-fantasy",
+      "name": "(Arcana Drama) Fantastik",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-comedy",
+      "name": "(Arcana Drama) Komedi",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-crime",
+      "name": "(Arcana Drama) Suç",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-adventure",
+      "name": "(Arcana Drama) Macera",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-mystery",
+      "name": "(Arcana Drama) Gizem",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-family",
+      "name": "(Arcana Drama) Aile",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-scifi",
+      "name": "(Arcana Drama) Bilim Kurgu",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-revenge",
+      "name": "(Arcana Drama) İntikam",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-rebirth",
+      "name": "(Arcana Drama) Yeniden Doğuş",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-youth",
+      "name": "(Arcana Drama) Gençlik",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-anime",
+      "name": "(Arcana Drama) Anime",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-history",
+      "name": "(Arcana Drama) Tarihi",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-genre-urban",
+      "name": "(Arcana Drama) Şehir",
       "extra": [
         {
           "name": "skip",

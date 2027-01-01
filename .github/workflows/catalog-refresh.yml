@@ -30,7 +30,7 @@ jobs:
       - name: Publish generated catalogue data only
         run: |
           set -eu
-          git add -- catalog/catalog/series catalog/meta/series catalog/progress catalog/summary.json
+          git add -- catalog/catalog/series catalog/meta/series catalog/progress catalog/summary.json catalog/manifest.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -60,12 +60,16 @@ async function siteDetail(site,key) {
       const edition=summary.includes("dublaj")?"dublaj":summary.includes("altyaz")?"altyazi":null;
       if (!series || !edition) return null;
       const rows=miniChapters(html);
-      return {key:series+"_"+edition+"_"+key,title,poster,rows};
+      return {key:series+"_"+edition+"_"+key,title,poster,rows,dub:edition==="dublaj",tr:edition==="altyazi"};
     } else {
       const pattern=new RegExp('href="/dizi/'+key+'/bolum-([0-9]+)"','g');
       const values=[];
       while ((m=pattern.exec(html))) values.push(Number(m[1]));
-      return {key,title,poster,rows:numbers(values)};
+      const lang=cleanText(html.match(/<dt>Dil seçeneği<\/dt>\s*<dd[^>]*>([\s\S]+?)<\/dd>/i)?.[1] || "");
+      const raw=html.match(/"genre"\s*:\s*(\[[^\]]+\]|"[^"]+")/)?.[1];
+      let genres=[];
+      if (raw) { try { genres=[JSON.parse(raw)].flat(); } catch (_) {} }
+      return {key,title,poster,rows:numbers(values),genres,dub:/dublaj/i.test(lang),tr:/altyaz/i.test(lang)};
     }
 }
 function miniChapters(html) {
@@ -163,7 +167,7 @@ async function anyEpisode(key,episode) {
   const path="/episodes/"+entry.id;
   const video=(await anyRead(path+"/play?lang=tr&sub_lang=tr")).data;
   if (video?.access!=="free" || String(video.title_id)!==key || video.episode_id!==entry.id || video.episode_no!==episode) return null;
-  const hosts=["v16.tiktokcdn.com","media1.anyshort.net","media2.anyshort.net","anyshort.net"];
+  const hosts=["v16.tiktokcdn.com","v15m.tiktokcdn.com","v3.tiktokcdn.com","v9.byteicdn.com","media1.anyshort.net","media2.anyshort.net","anyshort.net"];
   const pick=video.streams?.find(t=>["h264","avc","avc1"].includes(t.codec) && ["hls","mp4"].includes(t.protocol) && publicMedia(t.url,hosts));
   if (!pick) return null;
   const captions=(await anyRead(path+"/subtitles?lang=tr")).data;
@@ -251,7 +255,7 @@ async function netPage(key,e) {
   if (!publicMedia(item.playVoucher,hosts)) return null;
   const subs=(item.subtitleList||[]).filter(t=>publicMedia(t.url,hosts) && typeof t.subtitleLanguage==="string")
     .map(t=>({url:t.url,lang:t.subtitleLanguage}));
-  return {title:info.shortPlayName,poster:info.shortPlayCover,open,episode:{s:1,e,url:item.playVoucher,subs}};
+  return {title:info.shortPlayName,poster:info.shortPlayCover,open,genres:Object.keys(info.shortPlayLabels||{}),episode:{s:1,e,url:item.playVoucher,subs}};
 }
 // Fetch the newest changes separately from the ID-ordered Firestore archive.
 // An update can land anywhere in that archive.
@@ -319,9 +323,15 @@ async function catalogDetail(source,item) {
   if (source==="net") {
     const detail=await netPage(item.key,1);
     if (!detail) return null;
-    return {key:item.key,title:detail.title,poster:detail.poster,rows:numbers(detail.open.map(c=>c.episodeNo))};
+    return {key:item.key,title:detail.title,poster:detail.poster,rows:numbers(detail.open.map(c=>c.episodeNo)),
+      genres:detail.genres,tr:detail.episode.subs.some(t=>turkish(t.lang))};
   }
-  return {...item,rows:await episodes(source,item.key)};
+  const details={};
+  const rows=await episodes(source,item.key,details);
+  return {...item,...details,rows,tr:rows.some(row=>row.subs?.some(t=>turkish(t.lang)))};
+}
+function turkish(code) {
+  return typeof code==="string" && /^(tr|tur|türkçe)([-_]|$)/i.test(code);
 }
 function normalize(rows) {
   const unique = new Set();
@@ -348,7 +358,7 @@ function firestoreRows(data, source) {
   return normalize(rows);
 }
 
-async function episodes(source,key) {
+async function episodes(source,key,details={}) {
   if (source==="any") return anyEpisodes(key);
   if (!validKey(key)) return [];
   if (source==="net") {
@@ -359,6 +369,7 @@ async function episodes(source,key) {
     const c=(await json(BAM+"/content/slug/"+key)).content;
     if (!c || (c.slug && c.slug!==key)) return [];
     const rows=[];
+    details.genres=(c.genres||[]).map(g=>g.name);
     for (const season of c.seasons || []) {
       for (const ep of season.episodes || []) {
         const hosts=["api.bamcle.com","cdn.bamcle.com"];
@@ -373,6 +384,7 @@ async function episodes(source,key) {
     const html=await (await request(GREAT+"/drama/"+key)).text();
     const info=goodState(html).BookInfoModule;
     if (info.book?.bookResourceUrl && info.book.bookResourceUrl!==key) return [];
+    details.genres=(info.book?.genreList||[]).map(g=>g.name);
     return normalize((info.chapterVoList||[]).filter(c=>Number(c.price)===0 && publicMedia(c.m3u8Path,["v3.goodshort.com","v2.goodshort.com","v1.goodshort.com"]))
       .map(c=>({s:1,e:Number(c.index)+1,title:c.chapterName,url:c.m3u8Path,subs:[]})));
   }

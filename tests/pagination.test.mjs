@@ -122,3 +122,43 @@ test("AnyShort follows the next episode page beyond ten requests",async()=>{
     assert.equal((await fresh.episodes('any','123')).length,13);
   } finally {global.fetch=original}
 });
+
+test("language and genre shelves use evidence, not Turkish UI text or a localized title",async()=>{
+  const {classify,mix,DUB,SUB}=await import("../tools/rails.mjs");
+  const item={id:"adn-net-film",name:"Yeni Hayat",genres:["NetShort"]};
+  assert.deepEqual(classify("net",item).genres,["NetShort"]);
+  assert.deepEqual(classify("net",item,{genres:["Romance","Romantik","Gizli Kimlik"]}).genres,["NetShort","Romantik","Gizem"]);
+  assert.ok(classify("net",{...item,name:"(Dublajlı) Yeni Hayat"}).genres.includes(DUB));
+  assert.ok(classify("mini",{...item,id:"adn-mini-12_altyazi_sample"}).genres.includes(SUB));
+  assert.ok(classify("net",item,{},[{subtitles:[{lang:"tr_TR",url:"https://example.invalid/tr"}]}]).genres.includes(SUB));
+  assert.deepEqual(mix([[item,item],[{...item,id:"adn-other-2"}]]).map(c=>c.id),["adn-net-film","adn-other-2"]);
+});
+test("secondary shelves contain only matching cards and do not inflate totals",async()=>{
+  const {sourceIds}=await import("../tools/rails.mjs");
+  const addon=await json("catalog/manifest.json");
+  const all=await readShelf("catalog","adn-new");
+  const totals=await json("catalog/summary.json");
+  assert.equal(all.length,totals.series);
+  assert.equal(totals.shelves.length,sourceIds.size);
+  const cardsById=new Map(all.map(c=>[c.id,c]));
+  for (const row of addon.catalogs){
+    const cards=await readShelf("catalog",row.id);
+    for(const c of cards){
+      assert.deepEqual(c,cardsById.get(c.id));
+      if(row.id.startsWith("adn-genre-"))assert(c.genres.includes(row.name.slice(15)));
+      if(row.id.split("-").length===3 && !row.id.startsWith("adn-genre-"))assert(c.id.startsWith(row.id.slice(0,-3)));
+    }
+  }
+});
+test("new records precede existing cards without losing updated metadata",async()=>{
+  const {newestFirst}=await import("../tools/rails.mjs");
+  const [a,b,c]=cards(3);
+  assert.deepEqual(newestFirst([{...b,name:"Updated"},c,a],[a,b]),[c,a,{...b,name:"Updated"}]);
+});
+test("MiniDiziİzle continues at the actual number returned",async t=>{
+  const dir=await temp(t);
+  const records=cards(20).map((c,i)=>({...c,id:"adn-mini-"+i}));
+  await publishPages(dir,"adn-mini",records);
+  assert.equal((await json(pageFile(dir,"adn-mini",12))).metas.length,8);
+  assert.deepEqual(await readShelf(dir,"adn-mini"),records);
+});

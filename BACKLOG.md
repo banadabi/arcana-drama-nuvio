@@ -15,6 +15,8 @@
 
 ## Tamamlananlar
 
+- [x] 2027-01-01 · 1.5.0 katalog üretimi. Dokuz kaynak, 38 raf, 1.704 dizi ve 37.895 bölüm doğrulandı. Yeni eklenenler, doğrulanmış dublaj ve altyazı, türler ve kaynak rafları için tüm sayfa zincirleri ve 22 test geçti. Resmî Android 1.1.0 yatay önizleme sınırı ve Tümünü gör yolu README’de açıklandı.
+
 - [x] 2027-01-01 · 12 dizi sınırı kaldırıldı. Dokuz raf için sayfalama, bölüm güncellemesi ve saatlik tarama 8a98fe3 ile yayımlandı. Nuvio Android 1.1.0 üzerinde Bamcle 108 karta ulaştı ve son sayfadaki detay açıldı. 18 test geçti. [İlk otomatik yenileme](https://github.com/banadabi/arcana-drama-nuvio/actions/runs/53118809615) elle tetiklendi, 7ca34ce ile 1.224 diziden 1.486 diziye ve 23.292 bölümden 27.099 bölüm kaydına ulaştı. Arşiv taraması sürüyor.
 
 - [x] 2027-01-01 · JavaScript deposu ile dört raflık statik katalog hazırlandı. 48 dizi, 1083 bölüm. Dört otomatik test geçti.

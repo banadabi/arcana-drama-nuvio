@@ -11,7 +11,7 @@ export async function write(path,data,pretty=true) {
   await writeFile(path,text);
 }
 export function pageFile(dir,id,skip=0) {
-  assert(/^adn-[a-z]+$/.test(id) && Number.isSafeInteger(skip) && skip>=0);
+  assert(/^adn-[a-z]+(?:-[a-z]+)*$/.test(id) && Number.isSafeInteger(skip) && skip>=0);
   return join(dir,"catalog/series",skip?id+"/skip="+skip+".json":id+".json");
 }
 export async function readShelf(dir,id,load=json) {
@@ -21,7 +21,7 @@ export async function readShelf(dir,id,load=json) {
     assert(Array.isArray(metas));
     if(!metas.length)break;
     for(const card of metas){
-      assert(card.id.startsWith(id+"-") && /^[A-Za-z0-9_-]+$/.test(card.id) && !ids.has(card.id),"Invalid or duplicate card");
+      assert(/^adn-[a-z]+-/.test(card.id) && /^[A-Za-z0-9_-]+$/.test(card.id) && !ids.has(card.id),"Invalid or duplicate card");
       ids.add(card.id);
       cards.push(card);
     }
@@ -33,8 +33,10 @@ export async function publishPages(dir,id,cards) {
   const folder=join(dir,"catalog/series",id);
   await mkdir(folder,{recursive:true});
   const keep=new Set();
-  for(let skip=0;skip<cards.length;skip+=PAGE_SIZE) {
-    await write(pageFile(dir,id,skip),{metas:cards.slice(skip,skip+PAGE_SIZE)});
+  // A smaller page keeps the first request light on the MiniDiziİzle shelf.
+  const size=id==="adn-mini"?12:PAGE_SIZE;
+  for(let skip=0;skip<cards.length;skip+=size) {
+    await write(pageFile(dir,id,skip),{metas:cards.slice(skip,skip+size)});
     keep.add(skip);
   }
   // Nuvio increments the offset by the number of records actually returned.

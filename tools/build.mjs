@@ -3,13 +3,14 @@ import assert from "node:assert/strict";
 import provider from "../providers/arcana.js";
 import {AsyncLocalStorage} from "node:async_hooks";
 import {setTimeout as pause} from "node:timers/promises";
+import {generateRails} from "./rails.mjs";
 import {crawl} from "./crawl.mjs";
 import {write} from "./pages.mjs";
 import {saveSummary} from "./summary.mjs";
 
 const {NAME,LABELS}=provider;
 const root="https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/";
-const version="1.4.0";
+const version="1.5.0";
 const repository={id:"arcanaDramaNuvio",name:NAME,description:"Kısa diziler için bölüm kaynakları. Arcana Drama Nuvio kataloğu ile kullanın.",version,author:"ArcanaDrama",
   scrapers:[{id:"arcanaDramaNuvio",name:NAME,description:"Kısa dizi bölümleri",version,author:"ArcanaDrama",filename:root+"providers/arcana.js",supportedTypes:["series","tv"],formats:["mp4","hls"],enabled:true}]};
 const addon={id:"org.banadabi.arcanadramanuvio",name:NAME,version,description:"Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
@@ -36,19 +37,18 @@ globalThis.fetch=async (url,options)=>{
 };
 const output="catalog";
 await fs.mkdir(output+"/meta/series",{recursive:true});
-const results=await Promise.all(Object.keys(LABELS).map(async source=>{
+const selected=process.argv.find(arg=>arg.startsWith("--source="))?.slice(9);
+if (selected)assert(Object.hasOwn(LABELS,selected));
+const targets=selected?[selected]:Object.keys(LABELS);
+const results=process.argv.includes("--views-only")?[]:await Promise.all(targets.map(async source=>{
   const stats=await limit.run({interval:source==="mini"?3100:source==="bamcle"?1600:950,next:0},()=>
     crawl({provider,source,dir:output,budget:seconds*1000}));
   console.log(JSON.stringify(stats));
   return stats;
 }));
-for(const [source,label] of Object.entries(LABELS)){
-  const id="adn-"+source;
-  assert(results.find(x=>x.source===source).count>0);
-  addon.catalogs.push({type:"series",id,name:"(Arcana Drama) "+label,extra:[{name:"skip",isRequired:false}]});
-}
+addon.catalogs=await generateRails(output);
 await saveSummary(output,addon);
 await write("manifest.json",repository);
 await write(output+"/manifest.json",addon);
-console.log("Active series",results.reduce((n,x)=>n+x.count,0));
-assert(results.some(x=>x.updated>0),"No publisher could refresh any title");
+console.log("Published shelves",addon.catalogs.length);
+if(results.length)assert(results.some(x=>x.updated>0),"No publisher could refresh any title");
