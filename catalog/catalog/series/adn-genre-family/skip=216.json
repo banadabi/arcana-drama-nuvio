@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-tahta-dogan-cadi",
+      "type": "series",
+      "name": "Tahta Doğan Cadı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/03cc94b10d1627d3557c78b04f683dbf/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-massimo",
+      "type": "series",
+      "name": "Massimo",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gerilim",
+        "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b7746f6bcc409e8ad66ba79b03ff6221/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-mafya-krali-nasil-evcillestirilir",
       "type": "series",
       "name": "Mafya Kralı Nasıl Evcilleştirilir",
@@ -322,37 +352,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d87afacdf41c06fc2d3e7cd3dd47925c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-cehennem-oyunu-seytan-i-bastan-cikardim",
-      "type": "series",
-      "name": "Cehennem Oyunu: Şeytan'ı Baştan Çıkardım",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1196457cd86159e51eff7b6162aa92d4/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-insaat-iscisinin-gizli-gucu",
-      "type": "series",
-      "name": "İNŞAAT İŞÇİSİNİN GİZLİ GÜCÜ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/98077e04bb5248428ceb326727ff527a/vertical.webp"
     }
   ]
 }

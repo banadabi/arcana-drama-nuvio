@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-akademinin-sifiri",
+      "type": "series",
+      "name": "Akademinin Sıfırı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8c26513a0ac2a3944dc02b6452624ecb/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uc-esirle-tahta",
+      "type": "series",
+      "name": "Üç Esirle Tahta",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/2a2c6d78700f9d7e7a96286329781277/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-alevde-ortaklar-tutkuda-siklar",
       "type": "series",
       "name": "Alevde Ortaklar, Tutkuda Âşıklar",
@@ -324,32 +356,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/3455d9211ceabd104f807413b82ae64c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublajli-futbol-efsanesi",
-      "type": "series",
-      "name": "(Dublajlı) Futbol Efsanesi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/62fe9f2aad5fd5a70a64aa581c2c2d2e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kisir-ejderha-kocam-beni-yine-hamile-birakti",
-      "type": "series",
-      "name": "Kısır Ejderha Kocam Beni Yine Hamile Bıraktı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/82037f33b009d549e300d8a56a7bc5f6/vertical.webp"
     }
   ]
 }

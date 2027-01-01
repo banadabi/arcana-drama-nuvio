@@ -33,6 +33,10 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
   if(!Number.isSafeInteger(state.page)||state.page<1||!Number.isSafeInteger(state.index)||state.index<0)throw Error("Bad checkpoint");
   if (state.retryAt>now())return {source,count:old.length,updated:0,reason:"publisher hold"};
   let refresh=state.refresh || 0;
+  const resuming=state.page>1 || state.index>0;
+  // Keep the front and old episodes moving during the initial archive scan.
+  const frontBudget=resuming?budget/10:budget/5;
+  const rotateBudget=resuming?budget/16:budget/8;
   const start=now(), seen=new Set(), cursors=new Set(), pages=new Set();
   let processed=0, updated=0, errors=0, complete=false, reason="budget";
   async function processOne(item) {
@@ -45,7 +49,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       if(!result)return;
       const {meta}=result;
       const probe=["full","mini","any","vakti"].includes(source);
-      const streams=probe?await provider.getStreams(result.card.id,"series",1,1):[];
+      const streams=probe?await provider.probeFirst(source,data):[];
       if(probe && !streams.length)return;
       const oldCard=stored.get(result.card.id);
       const card=classify(source,{...result.card,genres:oldCard?.genres || result.card.genres},data,streams);
@@ -63,7 +67,7 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
     const firestore=source==="muse" || source==="my";
     if (firestore) {
       for(const item of await provider.recentSeries(source)) {
-        if(now()-start>=budget/5)break;
+        if(now()-start>=frontBudget)break;
         await processOne(item);
       }
     }
@@ -86,13 +90,13 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
       // Refresh the front on every pass. Reserve the rest of this run for the archive.
       if(!firestore && page===1 && (state.page>1 || state.index>0)) {
         for (const item of result.items) {
-          if(now()-start>=budget/5)break;
+          if(now()-start>=frontBudget)break;
           await processOne(item);
         }
       }
       // A separate rotating pass finds new episodes even on shows far back in the archive.
       if(page===1 && Number.isFinite(budget) && old.length) {
-        const deadline=now()+budget/8;
+        const deadline=now()+rotateBudget;
         const sorted=[...old].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
         for (let n=0;n<sorted.length && now()<deadline && now()-start<budget/3;n++) {
           const card=sorted[refresh%sorted.length];
@@ -123,7 +127,10 @@ export async function crawl({provider,source,dir="catalog",budget=Infinity,now=D
     if(e.retryAt)state.retryAt=e.retryAt;
     errors++;
   }
+  // A truncated page, repeated cursor or publisher hold is not proof of a full archive.
+  const reachedEnd=reason==="end" && errors===0;
   if(complete) state={page:1,index:0};
+  state.reachedEnd=reachedEnd;
   state.refresh=refresh;
   const added=[...stored].filter(([key])=>!previous.has(key));
   const cards=[...new Map([...added,...stored]).values()];

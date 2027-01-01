@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-seytanla-servet-anlasmasi",
+      "type": "series",
+      "name": "Şeytanla Servet Anlaşması",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3d7b4115d3da6b7cd3ed92c1da177db8/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-seytanla-bebek-anlasmasi",
+      "type": "series",
+      "name": "Şeytanla Bebek Anlaşması",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/15e83473377eb3da25c3fd1c9aa18a90/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-olumum-babami-uyandirdi",
       "type": "series",
       "name": "Ölümüm Babamı Uyandırdı",
@@ -335,40 +362,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/673cd82f44b095872c40ac0b84bd816e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-isimsiz-varis",
-      "type": "series",
-      "name": "İsimsiz Varis",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Gizem",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c7e71eac3295acfa9958ad13e019dd65/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-zehirli-hesaplasma",
-      "type": "series",
-      "name": "Zehirli Hesaplaşma",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b347e61941a2310ee9be41daac47da18/vertical.webp"
     }
   ]
 }

@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kanitla-gelen-hesaplasma",
+      "type": "series",
+      "name": "Kanıtla Gelen Hesaplaşma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1a5e7f1023267f3538c7f39b4a91464f/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kanli-hesaplasma",
+      "type": "series",
+      "name": "Kanlı Hesaplaşma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b0d19f55b9382afe907558fb1fc070a3/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-gelinlikteki-mirasci",
       "type": "series",
       "name": "Gelinlikteki Mirasçı",
@@ -332,32 +364,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/9157acb35b6389c7919e637bd115cbbb/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-mafya-patronunun-kayip-gelini",
-      "type": "series",
-      "name": "Mafya Patronunun Kayıp Gelini",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d6e28e9d6c5f0e17262c2adf47c017e5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-en-iyi-arkadasimin-babasina-teslimiyet",
-      "type": "series",
-      "name": "En İyi Arkadaşımın Babasına Teslimiyet",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Gerilim",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a48683ed3b740d6251055b4c6afc45eb/vertical.webp"
     }
   ]
 }

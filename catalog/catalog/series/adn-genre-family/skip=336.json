@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-dublajli-sahte-yillar",
+      "type": "series",
+      "name": "(Dublajlı) Sahte Yıllar",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/21accda2e853f4ec93658554c62494c1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-sahte-koca-tuzagi",
+      "type": "series",
+      "name": "(Dublajlı) Sahte Koca Tuzağı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f079f28318266cd81480c8645dd41fa4/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-dublajli-patron-cikan-koca",
       "type": "series",
       "name": "(Dublajlı) Patron Çıkan Koca",
@@ -312,36 +340,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/74525aaea5f4017bf909c4f39217efaa/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-terk-edilen-sampiyon",
-      "type": "series",
-      "name": "Terk Edilen Şampiyon",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/70af88f99633fc5637d5e9a8c3ddd772/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-siyah-kugu-nun-intikami",
-      "type": "series",
-      "name": "Siyah Kuğu'nun İntikamı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d61b7515318c1ce7d4c988d338920951/vertical.webp"
     }
   ]
 }

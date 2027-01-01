@@ -1,6 +1,32 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-son-basmelek",
+      "type": "series",
+      "name": "Son Başmelek",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6e2c290beb912be03136f9087e4042b1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-son-peri-kralicesi",
+      "type": "series",
+      "name": "Son Peri Kraliçesi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/4be565f10f6912814d73af58eb536f3b/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-beni-kaybeden-kurt-kral",
       "type": "series",
       "name": "BENİ KAYBEDEN KURT KRAL",
@@ -336,39 +362,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/4b6311ba07de3cda3cf51f9953bc945d/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-hayalet-ajanla-ugrasma",
-      "type": "series",
-      "name": "Hayalet Ajanla Uğraşma",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aksiyon",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f607a281a585a9110bd0d139b3b8d056/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sahte-esin-tuzagi",
-      "type": "series",
-      "name": "Sahte Eşin Tuzağı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/917c9abbbbb5232eb55b45a1d3c47753/vertical.webp"
     }
   ]
 }

@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-deniz-kanunu",
+      "type": "series",
+      "name": "Deniz Kanunu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ff1ef6d626be0bfac04773fdef219939/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-cep-saati",
+      "type": "series",
+      "name": "Cep Saati",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e716d13629843bf95717c6a703922639/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-ben-cekilince-coktuler",
       "type": "series",
       "name": "Ben Çekilince Çöktüler",
@@ -318,32 +350,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/3098d22e4925ad0d2487b971b334f8a5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-son-basmelek",
-      "type": "series",
-      "name": "Son Başmelek",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6e2c290beb912be03136f9087e4042b1/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-son-peri-kralicesi",
-      "type": "series",
-      "name": "Son Peri Kraliçesi",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/4be565f10f6912814d73af58eb536f3b/vertical.webp"
     }
   ]
 }

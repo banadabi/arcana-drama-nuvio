@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-terk-edilen-sampiyon",
+      "type": "series",
+      "name": "Terk Edilen Şampiyon",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/70af88f99633fc5637d5e9a8c3ddd772/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-siyah-kugu-nun-intikami",
+      "type": "series",
+      "name": "Siyah Kuğu'nun İntikamı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d61b7515318c1ce7d4c988d338920951/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-sevdigi-adamin-dondurdugu-kadin",
       "type": "series",
       "name": "Sevdiği Adamın Dondurduğu Kadın",
@@ -335,38 +365,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/cab81b434f01a555768308e99533aac2/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-deniz-kanunu",
-      "type": "series",
-      "name": "Deniz Kanunu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ff1ef6d626be0bfac04773fdef219939/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-cep-saati",
-      "type": "series",
-      "name": "Cep Saati",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e716d13629843bf95717c6a703922639/vertical.webp"
     }
   ]
 }

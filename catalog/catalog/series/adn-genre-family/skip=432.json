@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-hayalet-ajanla-ugrasma",
+      "type": "series",
+      "name": "Hayalet Ajanla Uğraşma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f607a281a585a9110bd0d139b3b8d056/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-sahte-esin-tuzagi",
+      "type": "series",
+      "name": "Sahte Eşin Tuzağı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/917c9abbbbb5232eb55b45a1d3c47753/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-dublajli-timsah-havuzu",
       "type": "series",
       "name": "(Dublajlı) Timsah Havuzu",
@@ -337,38 +370,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/1fdfd292029b5d8883eeaaaf292269ee/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-likyan-krali-na-yazgili",
-      "type": "series",
-      "name": "Likyan Kralı'na Yazgılı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f7b109991f1a4ba3b921c369b283f869/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-onu-unutmama-neden-olan-adam",
-      "type": "series",
-      "name": "ONU UNUTMAMA NEDEN OLAN ADAM",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Gerilim",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/860f32a673029ca3bf41bbd0e9c12012/vertical.webp"
     }
   ]
 }

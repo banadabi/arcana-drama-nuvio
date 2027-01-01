@@ -2,6 +2,8 @@
 
 ## Açık
 
+- [ ] 2027-01-01 · Doğrulanmış 13 kaynağın arşiv aktarımını takip et. Altı tarama sürüyor. DramaBox beklemede. MicroDrama ve MinuteDrama önizlemeleri ile HiDrama açık bölüm aralığı yayıncı kapsamına bağlı. Sayfa durumu catalog/summary.json içindedir.
+
 
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
@@ -13,6 +15,8 @@
   - MicroDrama için önceki açık akış eksikliği üç web önizlemesinde çözüldü. Tam arşiv aktarımı açık.
 
 ## Tamamlananlar
+
+- [x] 2027-01-01 · HiDrama Free rafı 15 dizi ve 150 doğrulanmış açık bölüm. İki dizide Nuvio Debug ile 2, 5 ve 10. bölüm görüntüsü ve süre ilerledi. DramaBox 32 yeni dizi ve 323 bölüm eklendi. 36 test ve önceki kayıtların korunduğu doğrulandı.
 
 - [x] 2027-01-01 · HiDrama 1.9.0 ücretsiz web önizlemeleri. Üç farklı dizi için Android Nuvio Debug oynatma süresi ve görüntü değişti. 31 test geçti. Cloudstream ile 13 ortak sağlayıcı var. Altı sağlayıcının aktarımı ve tam arşiv desteği açık.
 

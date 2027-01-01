@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-yanlis-bahis",
+      "type": "series",
+      "name": "Yanlış Bahis",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b97a36603ce4384b78a303f2210d3b03/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-maskeli-sampiyon-dondu",
+      "type": "series",
+      "name": "Maskeli Şampiyon Döndü",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b6fd7f7a7379df172355963f1cabb233/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-kayinvalidem-kocama-karsi",
       "type": "series",
       "name": "Kayınvalidem Kocama Karşı",
@@ -337,33 +369,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/60ba4f916f4586d606dee417a5a2c33d/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-seytanla-servet-anlasmasi",
-      "type": "series",
-      "name": "Şeytanla Servet Anlaşması",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3d7b4115d3da6b7cd3ed92c1da177db8/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-seytanla-bebek-anlasmasi",
-      "type": "series",
-      "name": "Şeytanla Bebek Anlaşması",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/15e83473377eb3da25c3fd1c9aa18a90/vertical.webp"
     }
   ]
 }

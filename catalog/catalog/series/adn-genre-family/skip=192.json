@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-gizli-arzu",
+      "type": "series",
+      "name": "Gizli Arzu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e2192c6247534175c5cc429ade8a8951/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-cinin-sozu",
+      "type": "series",
+      "name": "Cinin Sözü",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8062bb3d6b1b628eda02aa360892fdf1/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-bes-babayla-zirveye",
       "type": "series",
       "name": "Beş Babayla Zirveye",
@@ -331,36 +360,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/2030c745adf64f5e6d9b8ea4b0dac71c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tahta-dogan-cadi",
-      "type": "series",
-      "name": "Tahta Doğan Cadı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/03cc94b10d1627d3557c78b04f683dbf/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-massimo",
-      "type": "series",
-      "name": "Massimo",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Gerilim",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b7746f6bcc409e8ad66ba79b03ff6221/vertical.webp"
     }
   ]
 }

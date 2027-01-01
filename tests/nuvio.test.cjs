@@ -242,22 +242,22 @@ test('MicroDrama accepts only matching first-episode trials on the publisher pla
     assert.deepEqual(await js.getStreams(id,"series",1,1),[]);
   } finally {global.fetch=native}
 });
-test("HiDrama only resolves the verified public Free trial and refuses replaced or restricted HLS",async()=>{
+test("HiDrama only resolves verified free episodes and refuses replaced or restricted HLS",async()=>{
   const native=global.fetch;
   let count=0,body='#EXTM3U\n#EXTINF:128.083,\npart.ts\n#EXT-X-ENDLIST';
   const code=fs.readFileSync('providers/arcana.js','utf8');
   const {highTrials}=require('node:vm').runInNewContext(code+'\n;({highTrials})',{module:{exports:{}}});
-  const clip=highTrials.find(c=>c.duration===128);
+  const clip=highTrials.find(c=>c.id==="10371");
   const id='adn-hi-'+clip.id;
   try {
     global.fetch=async(url,opts)=>{
       count++;
       assert.equal(opts.credentials,'omit');
       assert.equal(opts.redirect,'manual');
-      assert.equal(url,'https://bakoss.hishorttv.com'+clip.path);
+      assert.equal(url,'https://bakoss.hishorttv.com'+clip.episodes[1].path);
       return new Response(body);
     };
-    assert.deepEqual(await js.getStreams(id,'tv',1,2),[]);
+    assert.deepEqual(await js.getStreams(id,'tv',1,11),[]);
     assert.deepEqual(await js.getStreams('adn-hi-0','tv',1,1),[]);
     assert.equal(count,0);
     const good=body;
@@ -267,4 +267,35 @@ test("HiDrama only resolves the verified public Free trial and refuses replaced 
       assert.deepEqual(await js.getStreams(id,'tv',1,1),[]);
     }
   } finally {global.fetch=native;}
+});
+test("HiDrama indexes exactly the observed numbers and resolves the selected episode only",async()=>{
+  const original=global.fetch;
+  try {
+    const id="adn-hi-10371";
+    const rows=(await js.catalogDetail("hi",{key:"10371"})).rows;
+    assert.deepEqual(rows.map(r=>r.e),[1,2,3,4,5,6,7,8,9,10]);
+    let calls=0;
+    global.fetch=async()=>{calls++;return new Response("#EXTM3U\n#EXTINF:64,\na.ts\n#EXT-X-ENDLIST")};
+    assert.equal((await js.getStreams(id,"series",1,2)).length,1);
+    assert.deepEqual(await js.getStreams(id,"series",1,11),[]);
+    assert.deepEqual(await js.getStreams(id,"series",2,2),[]);
+    assert.equal(calls,1);
+  } finally {global.fetch=original}
+});
+test("MiniDizi and AnyShort reuse only the chapter list in the current catalogue operation",async()=>{
+  const original=global.fetch;
+  let requests=0;
+  try {
+    global.fetch=async url=>{
+      requests++;
+      if(url.endsWith("/bolum/test-1/"))return new Response('<div class="mdz-oynatici" data-bolum="27" data-yapim="42" data-jeton="sample">');
+      if(url.includes("minidizizle/v1/"))return Response.json({id:27,dil:"dublaj",tur:"hls",video_url:"https://api.mybigdramapool.com/sample"});
+      throw Error("unexpected duplicate fetch");
+    };
+    assert.equal((await js.probeFirst("mini",{key:"42_dublaj_test",rows:[{e:1,page:"/bolum/test-1/"}]})).length,1);
+    assert.equal(requests,2);
+    assert.deepEqual(await js.probeFirst("mini",{key:"42_dublaj_test",rows:[{e:1,page:"//other.invalid"}]}),[]);
+    assert.deepEqual(await js.probeFirst("any",{key:"15",rows:[{e:2,id:16}]}),[]);
+    assert.equal(requests,2);
+  } finally {global.fetch=original}
 });

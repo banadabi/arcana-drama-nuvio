@@ -41,7 +41,7 @@ Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Başka kataloglardaki 
 - **Eng Lang** İngilizce sürüm veya İngilizce altyazı bulunduğunu belirtir. **Eng Sub** ayrı İngilizce altyazı izidir.
 - **Original** ayrı altyazı seçeneğiyle sunulan, dublaj etiketi bulunmayan yayıncı sesini gösterir. Yapımın ilk çekildiği dil her kayıtta doğrulanamıyor.
 
-HiDrama rafında [HiShort mobil web](https://m.hishort.tv/) üzerindeki Free → Weekly Picks bölümünden doğrulanan üç ilk bölüm önizlemesi bulunur. Eng Lang, İngilizce katalog sürümünü belirtir. Yayıncı listesi değişebilir. Uygulamadaki tüm bölümler burada sunulmaz.
+[HiDrama](https://m.hishort.tv/) için Free rafında doğrulanan 15 dizi ve 150 bölüm bulunuyor. Her kartta yalnızca yayıncının erişime açık sunduğu ve kontrol edilen bölümler yer alır. Bölüm numaraları korunur. Dizinin yayıncıdaki toplam bölüm sayısı daha yüksek olabilir. HLS oynatma listesi her bölüm açıldığında yeniden kontrol edilir.
 
 MicroDrama rafında yayıncının [web sitesindeki](https://www.janzhoutec.com/index.html) üç İngilizce tanıtımın her biri için bir bölüm önizlemesi bulunur. Diğer başlıkların bağlantıları yayıncının uygulama indirme sayfasına gider. Aynı tanıtım alanına başka bir video geldiğinde eklenti eski dizi için o videoyu açmaz.
 
@@ -61,7 +61,17 @@ DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretle
 
 1.4.0 sayfalama kontrolünde Android Nuvio, Bamcle rafında kaydırma ile 24, 48, 72 ve 96 numaralı başlangıçlardan kartları aldı. 108 karttan sonra boş sayfayı okuyup durdu. Son sayfadaki bir dizinin bölüm listesi açıldı.
 
-Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. HiDrama için her iki sürüm de en az 1.9.0 olmalı. Kurulum adresleri değişmedi.
+Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. HiDrama bölüm listeleri için her iki sürüm de en az 1.10.0 olmalı. Kurulum adresleri değişmedi.
+
+## Arşiv durumu
+
+[Katalog özetinde](catalog/summary.json) her sağlayıcının kapsamı ve tarama durumu ayrı tutulur.
+
+- `indexing` taramanın sürdüğünü, `nextPage` devam edilecek yayıncı sayfasını gösterir.
+- `page-end` son çalışmada erişilebilen listenin sonuna ulaşıldığı anlamına gelir. Üyelik veya kilit gerektiren bölümler dahil olmayabilir.
+- `publisher-hold` yayıncıdan gelen bekleme yanıtıdır. Önceki kayıtlar korunur.
+- `limited` yalnızca doğrulanmış açık bölümleri veya önizlemeleri sunan kaynaklardır.
+- `awaiting-confirmation` son sayfanın henüz doğrulanmadığını gösterir.
 
 ## Geliştirme
 

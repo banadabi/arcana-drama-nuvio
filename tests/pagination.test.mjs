@@ -191,3 +191,37 @@ test("every multi-language provider has a source-audio shelf and a known dub is 
     assert(eligible.every(c=>originals.has(c.id)));
   }
 });
+test('a page-end marker must not be set by a duplicate, failed refresh or exhausted budget',async t=>{
+  const dir=await temp(t),provider=mock();
+  await publishPages(dir,id,cards(1));
+  const scan=opts=>crawl({provider,dir,source:"example",...opts});
+  let clock=0;
+  assert.equal((await scan({budget:6,now:()=>clock++})).reachedEnd,false);
+  assert.equal((await scan()).reachedEnd,true);
+  provider.catalogPage=async()=>({items:[{key:"1",title:"One"}],more:true});
+  assert.equal((await scan()).reachedEnd,false);
+  provider.catalogPage=async()=>{throw Error("network")};
+  assert.equal((await scan()).reachedEnd,false);
+});
+test("summary differentiates previews, confirmed free portions and archive cursors",async()=>{
+ const doc=await json("catalog/summary.json");
+ assert.equal(doc.shelves.find(c=>c.name.includes("MinuteDrama")).scope,"previews");
+ assert.equal(doc.shelves.find(c=>c.name.includes("MicroDrama")).scope,"previews");
+ const hi=doc.shelves.find(c=>c.name.includes("HiDrama"));
+ assert.equal(hi.scope,"verified-open-episodes");
+ assert.equal(hi.progress,"limited");
+ for(const row of doc.shelves){
+   if(row.progress==="indexing")assert(row.nextPage>=1)
+   else assert.equal(row.nextPage,null)
+ }
+});
+test("HiDrama shelf preserves the captured episode set without filling locked gaps",async()=>{
+  const rows=await readShelf("catalog","adn-hi");
+  for(const row of rows){
+    const {meta}=await json("catalog/meta/series/"+row.id+".json");
+    const current=await js.catalogDetail("hi",{key:row.id.slice(7)});
+    assert.deepEqual(meta.videos.map(v=>v.episode),current.rows.map(r=>r.e));
+    assert.ok(meta.videos.every(v=>v.season===1));
+    assert.ok(!row.name.endsWith(" · Önizleme"));
+  }
+});
