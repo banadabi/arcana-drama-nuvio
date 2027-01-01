@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {createHash} from "node:crypto";
 import vm from "node:vm";
+import {readShelf} from "./pages.mjs";
 const origin="https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/";
 async function verified(file) {
   const res=await fetch(origin+file,{signal:AbortSignal.timeout(20000)});
@@ -19,10 +20,12 @@ const {getStreams}=context.module.exports;
 const ids=new Set();
 let count=0;
 for (const row of addon.catalogs) {
-  const {metas}=await verified("catalog/catalog/series/"+row.id+".json");
+  assert(row.extra.some(e=>e.name==="skip" && !e.isRequired));
+  const metas=await readShelf("catalog",row.id,verified);
   assert(metas.length);
-  for (let i=0;i<metas.length;i+=3) {
-    await Promise.all(metas.slice(i,i+3).map(async card=>{
+  const sample=process.argv.includes("--all")?metas:metas.filter((m,i)=>i===0 || i===metas.length-1 || i===24);
+  for (let i=0;i<sample.length;i+=3) {
+    await Promise.all(sample.slice(i,i+3).map(async card=>{
       assert(!ids.has(card.id));
       ids.add(card.id);
       const {meta}=await verified("catalog/meta/series/"+card.id+".json");
@@ -42,4 +45,4 @@ for (const row of addon.catalogs) {
   }
   console.log(row.id,metas.length);
 }
-console.log(repo.version,ids.size,"series",count,"episodes");
+console.log(repo.version,ids.size,"verified series",count,"verified episodes");

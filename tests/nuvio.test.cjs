@@ -11,10 +11,12 @@ test('Repository and catalogue use the same name and supported entries',()=>{
   assert.ok(root.scrapers[0].filename.endsWith('/main/providers/arcana.js'));
   assert.deepEqual(addon.catalogs.map(c=>c.id),Object.keys(js.LABELS).map(s=>'adn-'+s));
 });
-test('Real episodes map to distinct stable ids. No media or access links in JSON',()=>{
+test('Real episodes map to distinct stable ids. No media or access links in JSON',async()=>{
+  const {readShelf}=await import('../tools/pages.mjs');
   const ids=new Set();
   for (const shelf of addon.catalogs){
-    const {metas}=require('../catalog/catalog/series/'+shelf.id+'.json');
+    assert.ok(shelf.extra.some(e=>e.name==='skip' && !e.isRequired));
+    const metas=await readShelf('catalog',shelf.id);
     assert.ok(metas.length);
     for(const card of metas){
       assert.ok(card.id.startsWith(shelf.id+'-') && !ids.has(card.id));

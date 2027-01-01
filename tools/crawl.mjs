@@ -1,0 +1,128 @@
+import {createHash} from "node:crypto";
+import {join} from "node:path";
+import {mkdir} from "node:fs/promises";
+import {json,write,readShelf,publishPages} from "./pages.mjs";
+
+const poster=u=>typeof u==="string" && /^https:\/\/[a-z0-9.-]+\/[^?#\s]+$/i.test(u)?u:undefined;
+export function makeMeta(id,label,item) {
+  if(!item?.title?.trim() || !item.rows?.length) return null;
+  const uid=id+"-"+item.key;
+  const card={id:uid,type:"series",name:item.title.trim(),genres:[label],posterShape:"poster"};
+  if(poster(item.poster))card.poster=item.poster;
+  const seen=new Set(), videos=[];
+  for(const {s,e} of item.rows) {
+    if(!Number.isSafeInteger(s)||!Number.isSafeInteger(e)||s<1||e<1)continue;
+    const vid=uid+":"+s+":"+e;
+    if(seen.has(vid)) continue;
+    seen.add(vid);
+    videos.push({id:vid,season:s,episode:e,number:e,title:e+". Bölüm"});
+  }
+  videos.sort((a,b)=>a.season-b.season||a.episode-b.episode);
+  if(!videos.length || videos[0].episode!==1) return null;
+  return {card,meta:{...card,videos}};
+}
+export async function crawl({provider,source,dir="catalog",budget=Infinity,now=Date.now}) {
+  const label=provider.LABELS[source], id="adn-"+source;
+  const stateFile=join(dir,"progress",id+".json");
+  const old=await readShelf(dir,id);
+  const stored=new Map(old.map(c=>[c.id,c]));
+  let state={page:1,index:0};
+  try {state=await json(stateFile);}catch(e){if(e.code!=="ENOENT")throw e;}
+  if(!Number.isSafeInteger(state.page)||state.page<1||!Number.isSafeInteger(state.index)||state.index<0)throw Error("Bad checkpoint");
+  if (state.retryAt>now())return {source,count:old.length,updated:0,reason:"publisher hold"};
+  let refresh=state.refresh || 0;
+  const start=now(), seen=new Set(), cursors=new Set(), pages=new Set();
+  const front=new Map();
+  let processed=0, updated=0, errors=0, complete=false, reason="budget";
+  async function processOne(item,priority) {
+    if(!provider.validKey(item.key) || item.excluded || seen.has(item.key)) return;
+    seen.add(item.key);processed++;
+    try {
+      const data=await provider.catalogDetail(source,item);
+      if(!data || !provider.validKey(data.key))return;
+      const result=makeMeta(id,label,data);
+      if(!result)return;
+      const {card,meta}=result;
+      if(["full","mini","any","vakti"].includes(source) && !(await provider.getStreams(card.id,"series",1,1)).length) return;
+      await write(join(dir,"meta/series",card.id+".json"),{meta},false);
+      stored.set(card.id,card);
+      if(priority)front.set(card.id,card);
+      updated++;
+    } catch(e) {
+      if(e.path || e.code==="ERR_ASSERTION")throw e;
+      errors++;
+      if(e.stop || (errors>=5 && !updated)) throw e;
+    }
+  }
+  try {
+    const firestore=source==="muse" || source==="my";
+    if (firestore) {
+      for(const item of await provider.recentSeries(source)) {
+        if(now()-start>=budget/5)break;
+        await processOne(item,true);
+      }
+    }
+    let page=1,cursor;
+    while(now()-start<budget) {
+      let result;
+      try { result=await provider.catalogPage(source,page,cursor); }
+      catch(e) {
+        if (page>1 && e.status===404) { complete=true; reason="end"; break; }
+        throw e;
+      }
+      if(!Array.isArray(result.items))throw Error("Invalid page");
+      const signature=createHash("sha256").update(JSON.stringify(result.items.map(i=>i.key))).digest("hex");
+      if(!result.items.length || pages.has(signature) || (result.cursor && cursors.has(result.cursor))) {
+        if(page===1)throw Error("Empty first page");
+        complete=true;reason="end or repeated page";break;
+      }
+      pages.add(signature);
+      if(result.cursor)cursors.add(result.cursor);
+      // Refresh the front on every pass. Reserve the rest of this run for the archive.
+      if(!firestore && page===1 && (state.page>1 || state.index>0)) {
+        for (const item of result.items) {
+          if(now()-start>=budget/5)break;
+          await processOne(item,true);
+        }
+      }
+      // A separate rotating pass finds new episodes even on shows far back in the archive.
+      if(page===1 && Number.isFinite(budget) && old.length) {
+        const deadline=now()+budget/8;
+        const sorted=[...old].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
+        for (let n=0;n<sorted.length && now()<deadline && now()-start<budget/3;n++) {
+          const card=sorted[refresh%sorted.length];
+          let key=card.id.slice(id.length+1);
+          if (source==="mini")key=key.replace(/^\d+_(?:dublaj|altyazi)_/,"");
+          await processOne({key,slug:key,title:card.name,poster:card.poster},false);
+          refresh=(refresh+1)%sorted.length;
+        }
+      }
+      if(page>=state.page) {
+        for(let i=page===state.page?state.index:0;i<result.items.length;i++){
+          state={page,index:i};
+          if(now()-start>=budget)break;
+          await processOne(result.items[i],!firestore && page===1);
+          state={page,index:i+1};
+        }
+        if(state.index<result.items.length)break;
+        state={page:page+1,index:0};
+      }
+      if(!result.more){complete=true;reason="end";break;}
+      // Opaque publisher cursors stay in memory. Only numeric progress is persisted.
+      cursor=result.cursor;
+      page=cursor?page+1:Math.max(page+1,state.page);
+    }
+  } catch(e) {
+    if(e.path || e.code==="ERR_ASSERTION")throw e;
+    reason=e.stop?"publisher hold":"source error";
+    if(e.retryAt)state.retryAt=e.retryAt;
+    errors++;
+  }
+  if(complete) state={page:1,index:0};
+  state.refresh=refresh;
+  const cards=[...new Map([...front,...stored]).values()];
+  await publishPages(dir,id,cards);
+  await mkdir(join(dir,"progress"),{recursive:true});
+  await write(stateFile,state);
+  return {source,count:cards.length,added:cards.length-old.length,processed,updated,errors,reason,...state};
+}

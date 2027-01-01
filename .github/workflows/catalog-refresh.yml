@@ -1,0 +1,38 @@
+name: Refresh Arcana Drama catalogue
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arcana-catalog-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'banadabi/arcana-drama-nuvio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Refresh shelves and resume indexing
+        env:
+          REFRESH_SECONDS: ${{ github.event_name == 'workflow_dispatch' && '150' || '1200' }}
+        run: node tools/build.mjs
+      - name: Check the full page chain and episode identities
+        run: node --test tests/*.cjs tests/*.mjs
+      - name: Publish generated catalogue data only
+        run: |
+          set -eu
+          git add -- catalog/catalog/series catalog/meta/series catalog/progress catalog/summary.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh published shelves and episode lists"
+          git push origin HEAD:refs/heads/main

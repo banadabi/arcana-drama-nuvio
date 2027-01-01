@@ -2,6 +2,8 @@
 
 ## Açık
 
+- [ ] 2027-01-01 · Katalogdaki 12 dizi sınırı kaldırıldı. İlk tarama 1.224 dizi ve 23.292 bölüm kaydı üretti. Android kaydırma ve son sayfa kontrolü geçti. Otomatik GitHub yenilemesinin ilk çalışmasını doğrula.
+
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
 - [ ] 2027-01-01 · Kalan 8 kaynağı yayıncıların izin verdiği akışlarla Nuvio’ya ekle. İlk 11 adayın 3’ü tamamlandı.

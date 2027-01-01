@@ -1,7 +1,7 @@
 {
   "id": "org.banadabi.arcanadramanuvio",
   "name": "Arcana Drama Nuvio",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
   "resources": [
     "catalog",
@@ -17,47 +17,101 @@
     {
       "type": "series",
       "id": "adn-bamcle",
-      "name": "(Arcana Drama) Bamcle"
+      "name": "(Arcana Drama) Bamcle",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-great",
-      "name": "(Arcana Drama) GreatDrama"
+      "name": "(Arcana Drama) GreatDrama",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-muse",
-      "name": "(Arcana Drama) MuseDrama"
+      "name": "(Arcana Drama) MuseDrama",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-my",
-      "name": "(Arcana Drama) MyDrama"
+      "name": "(Arcana Drama) MyDrama",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-net",
-      "name": "(Arcana Drama) NetShort"
+      "name": "(Arcana Drama) NetShort",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-full",
-      "name": "(Arcana Drama) FullDrama"
+      "name": "(Arcana Drama) FullDrama",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-vakti",
-      "name": "(Arcana Drama) DramaVakti"
+      "name": "(Arcana Drama) DramaVakti",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-mini",
-      "name": "(Arcana Drama) MiniDiziİzle"
+      "name": "(Arcana Drama) MiniDiziİzle",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "adn-any",
-      "name": "(Arcana Drama) AnyShort"
+      "name": "(Arcana Drama) AnyShort",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     }
   ]
 }
