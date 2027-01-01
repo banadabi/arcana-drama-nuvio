@@ -4,6 +4,21 @@ import provider from "../providers/arcana.js";
 
 export const sourceIds=new Set(Object.keys(provider.LABELS).map(k=>"adn-"+k));
 export const DUB="Türkçe Dublaj", SUB="Türkçe Altyazı";
+export const languageRails=[["dub",DUB],["sub",SUB],["original","Original"],["multi","Multi Lang"],["eng","Eng Lang"]];
+function languageTags(tags,source,data,streams) {
+  const enabled=[...(data.languages||[]),...streams.flatMap(s=>(s.subtitles||[]).filter(t=>t.url).map(t=>t.lang||t.language))];
+  const codes=new Set(enabled.filter(v=>typeof v==="string").map(x=>x.toLowerCase().split(/[-_]/)[0])
+    .map(x=>({tur:"tr",eng:"en",fra:"fr",deu:"de",spa:"es",por:"pt",zho:"zh"})[x]||x)
+    .filter(x=>/^[a-z]{2}$/.test(x)||x==="fil"));
+  if(codes.has("tr"))tags.add(SUB);
+  if(tags.has(DUB))tags.add("Turkish Dub");
+  if(tags.has(SUB))tags.add("Turkish Sub");
+  if(data.eng || codes.has("en"))tags.add("Eng Lang");
+  if(codes.has("en"))tags.add("Eng Sub");
+  if(codes.size>1)tags.add("Multi Lang");
+  // Source audio with independent subtitle tracks; never label a known dub as original.
+  if(data.original===true || (codes.size>1 && !tags.has(DUB) && ["my","muse","net"].includes(source)))tags.add("Original");
+}
 const turkish=/^(?:tr|tur|türkçe)(?:[-_]|$)/i;
 const groups={
   romance:["Romantik","Romance","Aşk","Modern Aşk","Trajik Aşk","Sözleşmeli Aşk","Önce Evlilik Sonra Aşk"],
@@ -37,6 +52,7 @@ export function classify(source,card,data={},streams=[]) {
     (source==="mini" && name.includes("_dublaj_"))) tags.add(DUB);
   if(data.tr || /türkçe altyazılı/u.test(title) || (source==="mini" && name.includes("_altyazi_")) ||
     streams.some(s=>s.subtitles?.some(t=>t.url && turkish.test(t.lang || t.language)))) tags.add(SUB);
+  languageTags(tags,source,data,streams);
   for(const name of data.genres||[]) {
     if(typeof name!=="string")continue;
     const key=aliases.get(normalized(name));
@@ -89,13 +105,12 @@ export async function generateRails(dir,signals={}) {
   catch(e){if(e.code!=="ENOENT" || !e.path.endsWith("/adn-new.json"))throw e;}
   const recent=newestFirst(mix(lists),previous);
   await add("adn-new","Yeni Eklenenler",recent);
-  for(const [suffix,tag] of [["dub",DUB],["sub",SUB]]) {
+  for(const [suffix,tag] of languageRails) {
     await add("adn-"+suffix,tag,recent.filter(c=>c.genres.includes(tag)));
   }
   for(const {id,label,cards} of sources){
-    catalogs.push(shelf(id,label+" · Yeni Eklenenler"));
-    await add(id+"-dub",label+" · "+DUB,cards.filter(c=>c.genres.includes(DUB)));
-    await add(id+"-sub",label+" · "+SUB,cards.filter(c=>c.genres.includes(SUB)));
+    catalogs.push(shelf(id,label+(id==="adn-minute"?" · İlk bölüm önizlemeleri":" · Yeni Eklenenler")));
+    for(const [suffix,tag] of languageRails)await add(id+"-"+suffix,label+" · "+tag,cards.filter(c=>c.genres.includes(tag)));
   }
   for(const [id,[tag]] of Object.entries(groups)){
     await add("adn-genre-"+id,tag,recent.filter(c=>c.genres.includes(tag)));

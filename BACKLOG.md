@@ -5,7 +5,7 @@
 
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
-- [ ] 2027-01-01 · İlk 11 adayın 3’ü tamamlanmıştı. Güncel 33 kaynak içinde eksik 23 kaynağı yayıncıların izin verdiği akışlarla Nuvio’ya ekle.
+- [ ] 2027-01-01 · İlk 11 adayın 3’ü tamamlanmıştı. Güncel 33 kaynak içinde eksik 22 kaynağı yayıncıların izin verdiği akışlarla Nuvio’ya ekle.
   - Shortİzle oynatma yanıtı ve WioShort örnek video sunucusu HTTP 403 verdi. Yetkili erişim doğrulanana kadar kapalı tut.
   - Narto katalog verisi geldi, ancak dizi sayfası tarayıcı doğrulaması istiyor.
   - DmaxDrama ve HiDrama için uygulama oturumu gerektirmeyen, lisanslı bölüm kaynağı doğrulanmadı.
@@ -13,6 +13,8 @@
   - MicroDrama için JavaScript eklentisinde desteklenen açık medya akışı bulunamadı.
 
 ## Tamamlananlar
+
+- [x] 2027-01-01 · MinuteDrama ve dil rafları. 93 ilk bölüm önizlemesi, 73 çoklu altyazı seçeneği sunan dizi. 28 test ve iki dizi için İngilizce, Fransızca, Arapça WebVTT kontrolü geçti.
 
 - [x] 2027-01-01 · DramaBox, GreatDrama ve NetShort için izinli kalıcı adres değişikliği. Üç canlı 301 → 200 denemesi, 26 test ve 10 kaynaktan 20 örnek medya yanıtı doğrulandı.
 

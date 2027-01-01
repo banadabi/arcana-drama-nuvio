@@ -198,3 +198,20 @@ test('DramaBox follows only the selected title and exposes only explicitly unloc
     await assert.rejects(js.catalogDetail("box",{key}),/redirect/);
   } finally {global.fetch=original;}
 });
+test("MinuteDrama exposes only the first public preview, keeps IDs bound and supplies advertised VTT tracks",async()=>{
+  const saved=global.fetch;
+  let calls=0;
+  try {
+    const html='let tvId = "73"; window.videoData = [{videoId: "1", videoUrl: "https://cdn3.minutedrama.com/public.mp4", textTrackUrl: "https://sf.minutedrama.com/vtt/en/version-2/73_1_en.vtt", episodeNumber: 1, index: 0,},{episodeNumber: 2,}];'+
+      '<div class="subtitle-option active" data-lang="ar" data-version="2"></div><div class="subtitle-option " data-lang="en" data-version="2"></div>';
+    global.fetch=async()=>{calls++;return new Response(html)};
+    assert.deepEqual(await js.getStreams("adn-minute-73_test","tv",1,2),[]);
+    assert.equal(calls,0);
+    const [r]=await js.getStreams("adn-minute-73_test","tv",1,1);
+    assert.equal(r.url,"https://cdn3.minutedrama.com/public.mp4");
+    assert.deepEqual(r.subtitles.map(x=>x.lang),["ar","en"]);
+    assert.deepEqual(await js.getStreams("adn-minute-74_test","tv",1,1),[]);
+    global.fetch=async()=>new Response(html.replace('cdn3.minutedrama.com','other.invalid'));
+    assert.deepEqual(await js.getStreams("adn-minute-73_test","tv",1,1),[]);
+  } finally {global.fetch=saved}
+});

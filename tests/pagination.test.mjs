@@ -146,7 +146,7 @@ test("secondary shelves contain only matching cards and do not inflate totals",a
     for(const c of cards){
       assert.deepEqual(c,cardsById.get(c.id));
       if(row.id.startsWith("adn-genre-"))assert(c.genres.includes(row.name.slice(15)));
-      if(row.id.split("-").length===3 && !row.id.startsWith("adn-genre-"))assert(c.id.startsWith(row.id.slice(0,-3)));
+      if(row.id.split("-").length===3 && !row.id.startsWith("adn-genre-"))assert(c.id.startsWith(row.id.split("-").slice(0,2).join("-")+"-"));
     }
   }
 });
@@ -161,4 +161,17 @@ test("MiniDiziİzle continues at the actual number returned",async t=>{
   await publishPages(dir,"adn-mini",records);
   assert.equal((await json(pageFile(dir,"adn-mini",12))).metas.length,8);
   assert.deepEqual(await readShelf(dir,"adn-mini"),records);
+});
+test("language choices distinguish Turkish dub, Turkish subtitles, source audio and English tracks",async()=>{
+  const {classify}=await import("../tools/rails.mjs");
+  const card={id:"adn-my-123",name:"Başlık",genres:["MyDrama"]};
+  const tags=data=>classify("my",card,data).genres;
+  assert.deepEqual(tags({}),["MyDrama"]);
+  assert(!tags({languages:["en","en_US","eng","und"]}).includes("Multi Lang"));
+  const multi=tags({languages:["tr_TR","en","fr"]});
+  for(const label of ["Multi Lang","Turkish Sub","Eng Lang","Original"])assert(multi.includes(label));
+  assert(!multi.includes("Turkish Dub"));
+  const dubbed=tags({dub:true,languages:["tr","en"]});
+  assert(dubbed.includes("Turkish Dub")&&!dubbed.includes("Original"));
+  assert(!tags({languages:["tr","tur","tr_TR"]}).includes("Multi Lang"));
 });

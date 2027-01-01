@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox",minute:"MinuteDrama"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -323,7 +323,48 @@ function seriesCard(d) {
   return {key:d.name.split("/").pop(),title:str(d.fields,"name"),
     poster:str(d.fields,"coverUrl") || str(d.fields,"clearCover")};
 }
+const MINUTE="https://minutedrama.com";
+const minuteKey=/^([1-9][0-9]{0,11})_([a-z0-9-]{1,160})$/;
+async function minutePage(page) {
+  if(page!==1)return {items:[],more:false};
+  const html=await (await request(MINUTE+"/en/")).text();
+  const links=/<a[^>]*href="\/en\/tv-desc\/([a-z0-9-]+)\/([1-9][0-9]*)"[^>]*>\s*(?:<div[^>]*>\s*){0,3}<img\b([^>]+)>/g;
+  const items=new Map();
+  let m;
+  while((m=links.exec(html))){
+    const key=m[2]+"_"+m[1];
+    const poster=m[3].match(/(?:data-)?src="(https:\/\/minutedrama\.com\/cover\/[^"?&]+)"/)?.[1];
+    const title=m[3].match(/alt="([^"]+)"/)?.[1];
+    if(title && minuteKey.test(key) && !items.has(key))items.set(key,{key,title,poster});
+  }
+  return {items:[...items.values()],more:false};
+}
+async function minutePreview(item) {
+  const key=minuteKey.exec(item.key);
+  if(!key)return null;
+  const slug=key[2]+"/"+key[1];
+  const html=await (await request(MINUTE+"/en/tv-detail/"+slug,{headers:{Referer:MINUTE+"/en/tv-desc/"+slug}})).text();
+  if(!html.includes('let tvId = "'+key[1]+'";') || !html.includes('data-lang="en"'))return null;
+  // Only the first public episode. Continuing requires the publisher's own player.
+  const first=html.split('window.videoData = [')[1]?.split('},')[0];
+  if(!first || !/episodeNumber:\s*1\s*,/.test(first) || !/index:\s*0\s*,/.test(first))return null;
+  const url=first.match(/videoUrl:\s*"([^"]+)"/)?.[1];
+  if(!publicMedia(url,["cdn3.minutedrama.com"]))return null;
+  const subs=[];
+  if(html.includes("https://sf.minutedrama.com/vtt/") && /videoId:\s*"1"/.test(first) && /textTrackUrl:\s*"https:\/\/sf\.minutedrama\.com\/vtt\//.test(first)) {
+    const tracks=/class="subtitle-option[^"]*" data-lang="([a-z]{2,3}(?:-[a-z]{2})?)"\s+data-version="([0-9]{1,3})"/g;
+    let t;
+    while((t=tracks.exec(html))){
+      const lang=t[1];
+      if(!subs.some(row=>row.lang===lang))subs.push({lang,url:"https://sf.minutedrama.com/vtt/"+lang+"/version-"+t[2]+"/"+key[1]+"_1_"+lang+".vtt"});
+    }
+  }
+  const title=item.title && !item.title.endsWith(" · Önizleme") ? item.title+" · Önizleme" : item.title;
+  return {...item,title,eng:true,languages:subs.map(t=>t.lang),rows:[{s:1,e:1,url,subs,headers:{Referer:MINUTE+"/"}}]};
+}
+
 async function catalogPage(source,page,cursor) {
+  if(source==="minute")return minutePage(page);
   if (source==="box") {
     const data=await boxPage(page===1?"/tr/browse":"/tr/browse/0/"+page);
     if(data.pageNo!==page || !Number.isInteger(data.pages)) throw Error("Invalid DramaBox page");
@@ -379,6 +420,7 @@ async function catalogPage(source,page,cursor) {
 
 async function catalogDetail(source,item) {
   if (!validKey(item.key) || item.excluded) return null;
+  if (source==="minute")return minutePreview(item);
   if (source==="box")return boxDetail(item.key);
   if (source==="mini" || source==="vakti") return siteDetail(source,item.key);
   if (source==="full") return fullDetail(item);
@@ -386,11 +428,11 @@ async function catalogDetail(source,item) {
     const detail=await netPage(item.key,1);
     if (!detail) return null;
     return {key:item.key,title:detail.title,poster:detail.poster,rows:numbers(detail.open.map(c=>c.episodeNo)),
-      genres:detail.genres,tr:detail.episode.subs.some(t=>turkish(t.lang))};
+      genres:detail.genres,languages:detail.episode.subs.map(t=>t.lang),tr:detail.episode.subs.some(t=>turkish(t.lang))};
   }
   const details={};
   const rows=await episodes(source,item.key,details);
-  return {...item,...details,rows,tr:rows.some(row=>row.subs?.some(t=>turkish(t.lang)))};
+  return {...item,...details,rows,languages:rows.flatMap(r=>(r.subs||[]).map(t=>t.lang)),tr:rows.some(row=>row.subs?.some(t=>turkish(t.lang)))};
 }
 function turkish(code) {
   return typeof code==="string" && /^(tr|tur|türkçe)([-_]|$)/i.test(code);
@@ -421,6 +463,7 @@ function firestoreRows(data, source) {
 }
 
 async function episodes(source,key,details={}) {
+  if (source==="minute")return (await minutePreview({key}))?.rows || [];
   if (source==="box")return (await boxDetail(key))?.rows || [];
   if (source==="any") return anyEpisodes(key);
   if (!validKey(key)) return [];
@@ -432,6 +475,7 @@ async function episodes(source,key,details={}) {
     const c=(await json(BAM+"/content/slug/"+key)).content;
     if (!c || (c.slug && c.slug!==key)) return [];
     const rows=[];
+    details.eng=c.language==="en";
     details.genres=(c.genres||[]).map(g=>g.name);
     for (const season of c.seasons || []) {
       for (const ep of season.episodes || []) {
@@ -447,6 +491,7 @@ async function episodes(source,key,details={}) {
     const html=await (await publisherPage(GREAT+"/drama/"+key)).text();
     const info=goodState(html).BookInfoModule;
     if (info.book?.bookResourceUrl && info.book.bookResourceUrl!==key) return [];
+    details.eng=info.book?.language==="ENGLISH";
     details.genres=(info.book?.genreList||[]).map(g=>g.name);
     return normalize((info.chapterVoList||[]).filter(c=>Number(c.price)===0 && publicMedia(c.m3u8Path,["v3.goodshort.com","v2.goodshort.com","v1.goodshort.com"]))
       .map(c=>({s:1,e:Number(c.index)+1,title:c.chapterName,url:c.m3u8Path,subs:[]})));
@@ -464,7 +509,7 @@ async function episodes(source,key,details={}) {
   return normalize(rows);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box|minute)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isSafeInteger(n) && n>=1)) return null;
@@ -476,6 +521,7 @@ async function getStreams(id, mediaType, season, episode) {
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
     if (!["bamcle","muse","my","full"].includes(req.source) && req.s!==1) return [];
+    if (req.source==="minute" && req.e!==1) return [];
     let row;
     switch(req.source) {
       case "vakti": row=await vaktiEpisode(req.key,req.e); break;
@@ -500,7 +546,13 @@ async function getStreams(id, mediaType, season, episode) {
     }
     if (req.source==="net") headers.Referer=selectedOrigin("https://netshort.com")+"/";
     if (req.source==="great") headers.Referer=selectedOrigin(GREAT)+"/";
-    return [{name:NAME,title:LABELS[req.source]+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,
+    const langs=new Set((row.subs||[]).map(t=>String(t.lang||"").toLowerCase().split(/[-_]/)[0]).filter(x=>/^[a-z]{2}$/.test(x)));
+    const badges=[];
+    if(langs.size>1)badges.push("Multi Lang");
+    if(langs.has("en")||req.source==="minute")badges.push("Eng Lang");
+    if(langs.has("tr"))badges.push("Turkish Sub");
+    if(req.source==="mini" && req.key.includes("_dublaj_"))badges.push("Turkish Dub");
+    return [{name:NAME,title:[LABELS[req.source],...badges].join(" · ")+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,
       subtitles:(row.subs||[]).map(t=>({url:t.url,lang:t.lang,language:t.lang}))}];
   } catch (_) { return []; }
 }
