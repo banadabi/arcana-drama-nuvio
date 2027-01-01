@@ -18,6 +18,10 @@ https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/catalog/manif
 
 3. Ana sayfada **(Arcana Drama)** ile başlayan bir raftan dizi ve bölüm seçin. Video kaynağını **Arcana Drama Nuvio** adıyla bulabilirsiniz.
 
+### “Oynatma kullanılamıyor” uyarısı
+
+Dizi kartları ve bölümler görünüyor ama oynatma düğmesi pasifse **Profil → İçerik & Keşif → Pluginler** bölümünü açın. “0 depo, 0 sağlayıcı” yazıyorsa ilk adresteki sağlayıcıyı kurun. Sağlayıcıların genel olarak etkin olduğunu ve Arcana Drama Nuvio’nun seçili olduğunu kontrol edin. Kataloğu yeniden kurmanız gerekmez.
+
 ## Katalog
 
 **9 raf · 92 dizi · 2.853 bölüm kaydı.** Katalog bir anlık görüntüdür. Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Yayıncılar bölgeye ve tarihe göre erişimi değiştirebilir. Başka kataloglardaki aynı adlı diziler otomatik eşleştirilmez.
@@ -38,7 +42,7 @@ https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/catalog/manif
 | MiniDiziİzle | 12 | 631 | Tasarımlarımı Çaldın, Hayatını Mahvettin |
 | AnyShort | 2 | 98 | Zorbasın, Ama Şeytan Benim |
 
-Yeni raf görünmüyorsa **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu yenileyin. İki sürümün de 1.3.0 olduğunu kontrol edin.
+Yeni raf görünmüyorsa **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu yenileyin. İki sürümün de 1.3.1 olduğunu kontrol edin.
 
 ## Geliştirme
 

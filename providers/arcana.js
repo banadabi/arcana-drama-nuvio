@@ -104,6 +104,11 @@ async function miniEpisode(key,episode) {
   return {url:data.video_url,subs:textTracks(data.subtitles,hosts),headers:
     data.referer_policy==="no-referrer"?{}:{Referer:data.referer_policy==="unsafe-url"?page:MINI+"/"}};
 }
+function vaktiUrl(raw) {
+  if (typeof raw!=="string") return "";
+  // A publisher path must stay on the same origin. Never accept a protocol-relative host.
+  return /^\/[^/\\]/.test(raw) ? VAKTI+raw : raw;
+}
 async function vaktiEpisode(key,episode) {
   if (!/^[a-z0-9-]+$/.test(key)) return null;
   const path="/dizi/"+key+"/bolum-"+episode;
@@ -124,9 +129,10 @@ async function vaktiEpisode(key,episode) {
     const response=await json(VAKTI+path+"/playback",{method:"POST",headers,
       body:"csrf="+encodeURIComponent(attr(main,"data-csrf"))+"&failed_source="});
     url=response.url;
-    if (response.subtitle) subs=[{url:response.subtitle,lang:"tr"}];
+    if (response.subtitle) subs=[{url:vaktiUrl(response.subtitle),lang:"tr"}];
   }
   const hosts=["dramavakti.com","shows1.dramavakti.com","shows2.dramavakti.com"];
+  url=vaktiUrl(url);
   if(!publicMedia(url,hosts)) return null;
   return {url,subs:textTracks(subs,hosts)};
 }

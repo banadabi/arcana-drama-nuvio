@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import provider from "../providers/arcana.js";
 const {NAME,LABELS,discover,episodes,validKey}=provider;
 const root="https://raw.githubusercontent.com/banadabi/arcana-drama-nuvio/main/";
-const version="1.3.0";
+const version="1.3.1";
 const repository={id:"arcanaDramaNuvio",name:NAME,description:"Kısa diziler için bölüm kaynakları. Arcana Drama Nuvio kataloğu ile kullanın.",version,author:"ArcanaDrama",
   scrapers:[{id:"arcanaDramaNuvio",name:NAME,description:"Kısa dizi bölümleri",version,author:"ArcanaDrama",filename:root+"providers/arcana.js",supportedTypes:["series","tv"],formats:["mp4","hls"],enabled:true}]};
 const addon={id:"org.banadabi.arcanadramanuvio",name:NAME,version,description:"Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",

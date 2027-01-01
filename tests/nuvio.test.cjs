@@ -147,3 +147,18 @@ test('AnyShort only requests playback for a matching free, published episode',as
     assert.deepEqual(await js.getStreams('adn-any-72','tv',1,1),[]);
   } finally {global.fetch=original;}
 });
+test('DramaVakti resolves a relative media path and rejects off-site substitutes',async()=>{
+  const original=global.fetch;
+  let path='/video/test.m3u8';
+  try {
+    global.fetch=async (url,options)=>options.method==='POST'
+      ? Response.json({url:path,subtitle:'/tr.vtt'})
+      : new Response('<main data-slug="title"><section data-episode="1"><video data-refresh-path="/dizi/title/bolum-1/playback"></video></section></main>');
+    const play=()=>js.getStreams('adn-vakti-title','tv',1,1);
+    const [s]=await play();
+    assert.equal(s.url,'https://dramavakti.com/video/test.m3u8');
+    assert.equal(s.subtitles[0].url,'https://dramavakti.com/tr.vtt');
+    for (path of ['//other.invalid/file','http://dramavakti.com/file','/\\other.invalid/file','https://127.0.0.1/file'])
+      assert.deepEqual(await play(),[]);
+  } finally {global.fetch=original;}
+});
