@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox",minute:"MinuteDrama"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox",minute:"MinuteDrama",micro:"MicroDrama"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -323,6 +323,34 @@ function seriesCard(d) {
   return {key:d.name.split("/").pop(),title:str(d.fields,"name"),
     poster:str(d.fields,"coverUrl") || str(d.fields,"clearCover")};
 }
+// The publisher exposes a single trial episode on each web banner. Bind by video
+// identity as well as slide number so a new promotion cannot replace an old title.
+const MICRO="https://www.janzhoutec.com";
+const microTrials=[
+  ["letting-go",1,"The Art of Letting Go","Romance","oYc5UCfR9Nv8u8OXgAn50xkDwwieTRBPeASLgY"],
+  ["housewife",2,"From Abused Housewife to Star","Family","ow6CZP34erfTqABLgfpQLs8cg6ZNAgB3WvqERg"],
+  ["divorce",3,"After Divorce I Rule the World","Family","og8glhsdAce1aAPROYqNQTR6lAKeCBA4mPBpHH"]
+];
+async function microPreview(key){
+  const trial=microTrials.find(t=>t[0]===key);
+  if(!trial)return null;
+  const [,slide,title,genre,mediaId]=trial;
+  const page=MICRO+"/player.html?slide="+slide;
+  const html=await (await request(page)).text();
+  const block=html.match(/\bconst\s+slideVideoUrls\s*=\s*\{([^{}]+)\}/)?.[1];
+  if(!block)return null;
+  const pattern=/(?:^|,)\s*([0-9]+)\s*:\s*['"](https:\/\/drama\.janzhoutec\.com\/([A-Za-z0-9_-]+)\.mp4)['"]/g;
+  let match,media=null;
+  while((match=pattern.exec(block))){
+    if(Number(match[1])!==slide)continue;
+    if(media || match[3]!==mediaId)return null;
+    media=match[2];
+  }
+  if(!media)return null;
+  return {key,title:title+" · Önizleme",poster:MICRO+"/imgs/banner/banner_rw_"+slide+".png",
+    genres:[genre],eng:true,rows:[{s:1,e:1,url:media,headers:{Referer:MICRO+"/"}}]};
+}
+
 const MINUTE="https://minutedrama.com";
 const minuteKey=/^([1-9][0-9]{0,11})_([a-z0-9-]{1,160})$/;
 async function minutePage(page) {
@@ -364,6 +392,7 @@ async function minutePreview(item) {
 }
 
 async function catalogPage(source,page,cursor) {
+  if(source==="micro")return {items:page===1?microTrials.map(([key])=>({key})):[],more:false};
   if(source==="minute")return minutePage(page);
   if (source==="box") {
     const data=await boxPage(page===1?"/tr/browse":"/tr/browse/0/"+page);
@@ -420,6 +449,7 @@ async function catalogPage(source,page,cursor) {
 
 async function catalogDetail(source,item) {
   if (!validKey(item.key) || item.excluded) return null;
+  if (source==="micro")return microPreview(item.key);
   if (source==="minute")return minutePreview(item);
   if (source==="box")return boxDetail(item.key);
   if (source==="mini" || source==="vakti") return siteDetail(source,item.key);
@@ -463,6 +493,7 @@ function firestoreRows(data, source) {
 }
 
 async function episodes(source,key,details={}) {
+  if (source==="micro")return (await microPreview(key))?.rows || [];
   if (source==="minute")return (await minutePreview({key}))?.rows || [];
   if (source==="box")return (await boxDetail(key))?.rows || [];
   if (source==="any") return anyEpisodes(key);
@@ -509,7 +540,7 @@ async function episodes(source,key,details={}) {
   return normalize(rows);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box|minute)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box|minute|micro)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isSafeInteger(n) && n>=1)) return null;
@@ -521,7 +552,7 @@ async function getStreams(id, mediaType, season, episode) {
   if (!req || !["series","tv","show"].includes(String(mediaType).toLowerCase())) return [];
   try {
     if (!["bamcle","muse","my","full"].includes(req.source) && req.s!==1) return [];
-    if (req.source==="minute" && req.e!==1) return [];
+    if (["minute","micro"].includes(req.source) && req.e!==1) return [];
     let row;
     switch(req.source) {
       case "vakti": row=await vaktiEpisode(req.key,req.e); break;
@@ -549,7 +580,7 @@ async function getStreams(id, mediaType, season, episode) {
     const langs=new Set((row.subs||[]).map(t=>String(t.lang||"").toLowerCase().split(/[-_]/)[0]).filter(x=>/^[a-z]{2}$/.test(x)));
     const badges=[];
     if(langs.size>1)badges.push("Multi Lang");
-    if(langs.has("en")||req.source==="minute")badges.push("Eng Lang");
+    if(langs.has("en")||["minute","micro"].includes(req.source))badges.push("Eng Lang");
     if(langs.has("tr"))badges.push("Turkish Sub");
     if(req.source==="mini" && req.key.includes("_dublaj_"))badges.push("Turkish Dub");
     return [{name:NAME,title:[LABELS[req.source],...badges].join(" · ")+" · "+req.s+". sezon "+req.e+". bölüm",url,headers,

@@ -215,3 +215,30 @@ test("MinuteDrama exposes only the first public preview, keeps IDs bound and sup
     assert.deepEqual(await js.getStreams("adn-minute-73_test","tv",1,1),[]);
   } finally {global.fetch=saved}
 });
+test('MicroDrama accepts only matching first-episode trials on the publisher player',async()=>{
+  const native=global.fetch;
+  const {microTrials}=require('node:vm').runInNewContext(fs.readFileSync('providers/arcana.js','utf8')+'\n;({microTrials})',{module:{exports:{}}});
+  const [key,slide,,,asset]=microTrials[0];
+  const id="adn-micro-"+key;
+  let calls=0;
+  let body;
+  try {
+    global.fetch=async url=>{
+      calls++;
+      assert.equal(url,'https://www.janzhoutec.com/player.html?slide='+slide);
+      return new Response(body);
+    };
+    assert.deepEqual(await js.getStreams(id,"series",1,2),[]);
+    assert.deepEqual(await js.getStreams("adn-micro-nope","series",1,1),[]);
+    assert.equal(calls,0);
+    const video="https://drama.janzhoutec.com/"+asset+".mp4";
+    body="const slideVideoUrls = {1: '"+video+"'}";
+    assert.equal((await js.getStreams(id,"series",1,1))[0].url,video);
+    for (const other of [video.replace(asset,"another"),video.replace(".com/",".com.example/"),video+"?s=abc"]){
+      body="const slideVideoUrls = {1: '"+other+"'}";
+      assert.deepEqual(await js.getStreams(id,"series",1,1),[]);
+    }
+    body="const slideVideoUrls = {2: '"+video+"'}";
+    assert.deepEqual(await js.getStreams(id,"series",1,1),[]);
+  } finally {global.fetch=native}
+});

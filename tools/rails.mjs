@@ -110,7 +110,7 @@ export async function generateRails(dir,signals={}) {
     await add("adn-"+suffix,tag,recent.filter(c=>c.genres.includes(tag)));
   }
   for(const {id,label,cards} of sources){
-    catalogs.push(shelf(id,label+(id==="adn-minute"?" · İlk bölüm önizlemeleri":" · Yeni Eklenenler")));
+    catalogs.push(shelf(id,label+(["adn-minute","adn-micro"].includes(id)?" · İlk bölüm önizlemeleri":" · Yeni Eklenenler")));
     for(const [suffix,tag] of languageRails)await add(id+"-"+suffix,label+" · "+tag,cards.filter(c=>c.genres.includes(tag)));
   }
   for(const [id,[tag]] of Object.entries(groups)){

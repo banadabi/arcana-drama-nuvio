@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kar-kralicesi",
+      "type": "series",
+      "name": "Kar Kraliçesi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d78e7381698d09d2974fe6f56d15cc80/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-evlat-degil-rakip",
+      "type": "series",
+      "name": "Evlat Değil Rakip",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/24d089ea927612acd3351c24b0046cdd/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-dagda-ekmek-kavgasi",
       "type": "series",
       "name": "Dağda Ekmek Kavgası",
@@ -340,38 +369,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/e272d056665a2bf76c2a2f847f4abd6c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-salginda-ikinci-hayat",
-      "type": "series",
-      "name": "Salgında İkinci Hayat",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1e7b2a055e7b46e50ce5577db7e40108/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tamirci-kiliginda-kral",
-      "type": "series",
-      "name": "Tamirci Kılığında Kral",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/bdb4e5fdd5c53bbcf9f163f644fac22f/vertical.webp"
     }
   ]
 }
