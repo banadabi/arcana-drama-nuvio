@@ -1,52 +1,335 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-ezik-prensten-ejderha-kralina-izle",
+      "id": "adn-bamcle-kocami-paylasmak-mi-haddine-degil",
       "type": "series",
-      "name": "Ezik Prensten Ejderha Kralına İzle",
+      "name": "Kocamı paylaşmak mı? Haddine değil",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3681fc03c62b9f5f80f524e8045cbdf0/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-canli-yayin-ifsasi",
+      "type": "series",
+      "name": "Canlı Yayın İfşası",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
-        "Tarihi",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
+        "Original",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/cb615b364deb939b57e544cf0d128a1a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/1a943fbf57fcc759b56f9edf29c0e7c0/vertical.webp"
     },
     {
-      "id": "adn-bamcle-ejderha-lordunun-takintisi-izle",
+      "id": "adn-great-you-never-asked-who-i-was-31001677227",
       "type": "series",
-      "name": "Ejderha Lordunun Takıntısı İzle",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Romantik",
-        "Fantastik",
-        "Tarihi",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/440bb6cee8229eb7a867ecd5ad6b0369/vertical.webp"
-    },
-    {
-      "id": "adn-great-gladiator-prince-unshackled-by-love-31001508384",
-      "type": "series",
-      "name": "Gladiator Prince Unshackled by Love",
+      "name": "You Never Asked Who I Was",
       "genres": [
         "GreatDrama",
-        "Tarihi",
-        "Eng Lang"
+        "Eng Lang",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202606/cover-kHhb24ZEia.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202608/cover-Q4HNfVWshb.jpg"
+    },
+    {
+      "id": "adn-bamcle-midas-dokunusunun-laneti",
+      "type": "series",
+      "name": "Midas Dokunuşunun Laneti",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1c733aef09047a10b5243f51df40c389/vertical.webp"
+    },
+    {
+      "id": "adn-great-mystic-bride-returns-your-burial-gift-is-my-crown-31001397418",
+      "type": "series",
+      "name": "Mystic Bride Returns: Your Burial Gift Is My Crown",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-MeeiPUaLbi.jpg"
+    },
+    {
+      "id": "adn-great-ashes-to-empress-divorce-deceit-dominion-31001390889",
+      "type": "series",
+      "name": "Ashes to Empress: Divorce, Deceit, Dominion",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-9zKE1U89BD.jpg"
+    },
+    {
+      "id": "adn-bamcle-f-sinifi-kizin-yukselisi",
+      "type": "series",
+      "name": "F-Sınıfı Kızın Yükselişi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6d96eda53f25d0483678124f067067bd/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ejderha-prensinin-kayip-ailesi",
+      "type": "series",
+      "name": "Ejderha Prensinin Kayıp Ailesi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/dff08c8029269c5c81a3a7ad670559c3/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-tahti-sarsan-prens",
+      "type": "series",
+      "name": "(Dublajlı) Tahtı Sarsan Prens",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c5978090cdd4e8c13482ea65bc3c4693/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-fox-who-served-fools-31001322261",
+      "type": "series",
+      "name": "The Fox Who Served Fools",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-7Aws21sOhN.jpg"
+    },
+    {
+      "id": "adn-great-eng-dub-he-walks-in-rags-he-strikes-like-fire-season-2-31001405171",
+      "type": "series",
+      "name": "[ENG DUB] He Walks in Rags, He Strikes Like Fire: Season 2",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-1d2IiEqlSF.jpg"
+    },
+    {
+      "id": "adn-bamcle-yarali-kocamla-yeni-hayat",
+      "type": "series",
+      "name": "Yaralı Kocamla Yeni Hayat",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/90987f6f33ffc88ea3aad8bff5966946/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-vampir-bagimi-koparmak",
+      "type": "series",
+      "name": "Vampir Bağımı Koparmak",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c7553a29db4db75c42e76c01cdde364b/vertical.webp"
+    },
+    {
+      "id": "adn-great-i-seduced-the-mad-eunuch-31001416490",
+      "type": "series",
+      "name": "I Seduced the Mad Eunuch",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-F0JcAWzEfX.jpg"
+    },
+    {
+      "id": "adn-great-the-scheming-heiress-survival-guide-31001372513",
+      "type": "series",
+      "name": "The Scheming Heiress' Survival Guide",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202604/cover-uQAv5Res1Z.jpg"
+    },
+    {
+      "id": "adn-great-veil-of-treachery-crown-of-power-31001322321",
+      "type": "series",
+      "name": "Veil of Treachery, Crown of Power",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-rg9th9CUwF.jpg"
+    },
+    {
+      "id": "adn-great-a-recipe-for-the-marquis-heart-31001664700",
+      "type": "series",
+      "name": "A Recipe for the Marquis' Heart",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202608/cover-Fqqa8K9guT.jpg"
+    },
+    {
+      "id": "adn-great-everyone-wants-the-royal-healer-31001331450",
+      "type": "series",
+      "name": "Everyone Wants the Royal Healer",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-qTTk4FR2nJ.jpg"
+    },
+    {
+      "id": "adn-great-tiny-magistrate-big-justice-31001381104",
+      "type": "series",
+      "name": "Tiny Magistrate, Big Justice",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202604/cover-DvB0aJQYoK.jpg"
+    },
+    {
+      "id": "adn-great-empress-at-peak-who-cares-about-rules-31001331516",
+      "type": "series",
+      "name": "Empress at Peak, Who Cares About Rules?",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-xf165OTsIZ.jpg"
+    },
+    {
+      "id": "adn-bamcle-sahte-prens-gercek-yildirim-varisi",
+      "type": "series",
+      "name": "SAHTE PRENS, GERÇEK YILDIRIM VARİSİ",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/86da5900c3ad43d182e821ec622fc096/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ejderhaya-hukmeden-prenses",
+      "type": "series",
+      "name": "Ejderhaya Hükmeden Prenses",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3ef6bd35dcd966f222844d27f166f440/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yasak-yeminler",
+      "type": "series",
+      "name": "Yasak Yeminler",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gerilim",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/673cd82f44b095872c40ac0b84bd816e/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-isimsiz-varis",
+      "type": "series",
+      "name": "İsimsiz Varis",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Gizem",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c7e71eac3295acfa9958ad13e019dd65/vertical.webp"
     }
   ]
 }
