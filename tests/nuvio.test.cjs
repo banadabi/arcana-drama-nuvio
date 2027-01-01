@@ -174,3 +174,27 @@ test('DramaVakti resolves a relative media path and rejects off-site substitutes
       assert.deepEqual(await play(),[]);
   } finally {global.fetch=original;}
 });
+test('DramaBox follows only the selected title and exposes only explicitly unlocked MP4 chapters',async()=>{
+  const original=global.fetch;
+  const key="42000041442";
+  const first={unlock:true,index:0,chapterPrice:0,m3u8Flag:false,mp4:"https://hwvideoseo.dramaboxdb.com/free.mp4"};
+  const payload={bookInfo:{bookId:key,bookName:"Dizi",simpleLanguage:"tr"},
+    chapterList:[first,{...first,index:1,unlock:false},{...first,index:2,chapterPrice:2},
+      {...first,index:3,mp4:"https://other.invalid/f.mp4"},{...first,index:4,m3u8Flag:true},{...first,index:5}]};
+  let dest="/tr/drama/"+key+"/Dizi";
+  try {
+    global.fetch=async url=>{
+      if(url.endsWith("/"+key))return new Response(null,{status:301,headers:{location:dest}});
+      assert.equal(url,"https://www.dramabox.com/tr/drama/"+key+"/Dizi");
+      return new Response('<script id="__NEXT_DATA__">'+JSON.stringify({props:{pageProps:payload}})+'</script>');
+    };
+    const id="adn-box-"+key;
+    assert.deepEqual((await js.catalogDetail("box",{key})).rows.map(r=>r.e),[1,6]);
+    assert.equal((await js.getStreams(id,"tv",1,1))[0].url,first.mp4);
+    assert.deepEqual(await js.getStreams(id,"tv",1,2),[]);
+    payload.bookInfo.bookId="42100000000";
+    assert.deepEqual(await js.getStreams(id,"tv",1,1),[]);
+    dest="https://other.invalid/";
+    await assert.rejects(js.catalogDetail("box",{key}),/redirect/);
+  } finally {global.fetch=original;}
+});

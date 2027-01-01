@@ -4,7 +4,7 @@ import {join} from "node:path";
 import {mkdir} from "node:fs/promises";
 import {json,write,readShelf,publishPages} from "./pages.mjs";
 
-const poster=u=>typeof u==="string" && /^https:\/\/[a-z0-9.-]+\/[^?#\s]+$/i.test(u)?u:undefined;
+const poster=u=>typeof u==="string" && /^https:\/\/[a-z0-9.-]+\/[^?#&\s]+$/i.test(u)?u:undefined;
 export function makeMeta(id,label,item) {
   if(!item?.title?.trim() || !item.rows?.length) return null;
   const uid=id+"-"+item.key;

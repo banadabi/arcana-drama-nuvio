@@ -1,6 +1,6 @@
 // Arcana Drama Nuvio. Shared by Nuvio's on-device JS runtime and the catalogue builder.
 const NAME = "Arcana Drama Nuvio";
-const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort"};
+const LABELS = {bamcle:"Bamcle", great:"GreatDrama", muse:"MuseDrama", my:"MyDrama",net:"NetShort",full:"FullDrama",vakti:"DramaVakti",mini:"MiniDiziİzle",any:"AnyShort",box:"DramaBox"};
 const FIREBASE = {muse:"books-340e5", my:"dashdramas"};
 const BAM = "https://api.bamcle.com";
 const GREAT = "https://www.goodshort.com";
@@ -19,6 +19,28 @@ async function request(url, options) {
 }
 
 async function json(url, options) { return (await request(url, options)).json(); }
+const BOX="https://www.dramabox.com";
+async function boxPage(path) {
+  let res=await fetch(BOX+path,{redirect:"manual"});
+  if ([301,302,307,308].includes(res.status)) {
+    const dest=res.headers?.get("location")||"";
+    if (!dest.startsWith(path+"/") || /[\\?#\s]/.test(dest)) throw Error("Unexpected DramaBox redirect");
+    res=await request(BOX+dest);
+  }
+  if (!res.ok) throw Object.assign(Error("DramaBox unavailable"),{status:res.status});
+  const raw=(await res.text()).match(/<script\b[^>]*\bid=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/);
+  if (!raw) throw Error("DramaBox page missing");
+  return JSON.parse(raw[1]).props.pageProps;
+}
+async function boxDetail(key) {
+  if (!/^\d{8,16}$/.test(key))return null;
+  const {bookInfo:b,chapterList}=await boxPage("/tr/drama/"+key);
+  if (String(b?.bookId)!==key || b.simpleLanguage!=="tr" || !Array.isArray(chapterList))return null;
+  const rows=chapterList.filter(c=>c.unlock===true && c.chapterPrice===0 && c.m3u8Flag===false &&
+    Number.isSafeInteger(c.index) && c.index>=0 && publicMedia(c.mp4,["hwvideoseo.dramaboxdb.com"]))
+    .map(c=>({s:1,e:c.index+1,url:c.mp4,headers:{Referer:BOX+"/"}}));
+  return {key,title:b.bookName,poster:b.cover?.replace(/@w=\d+&h=\d+$/,""),genres:b.typeTwoNames,rows};
+}
 function goodState(html) {
   const start = "window.__INITIAL_STATE__=";
   const idx = html.indexOf(start);
@@ -268,6 +290,11 @@ function seriesCard(d) {
     poster:str(d.fields,"coverUrl") || str(d.fields,"clearCover")};
 }
 async function catalogPage(source,page,cursor) {
+  if (source==="box") {
+    const data=await boxPage(page===1?"/tr/browse":"/tr/browse/0/"+page);
+    if(data.pageNo!==page || !Number.isInteger(data.pages)) throw Error("Invalid DramaBox page");
+    return {items:data.bookList.filter(b=>b.simpleLanguage==="tr").map(b=>({key:String(b.bookId)})),more:page<data.pages};
+  }
   if (source==="mini" || source==="vakti") {
     const mini=source==="mini";
     const path=mini?"/yeni-eklenenler/"+(page===1?"":"page/"+page+"/"):"/diziler"+(page===1?"":"?page="+page);
@@ -318,6 +345,7 @@ async function catalogPage(source,page,cursor) {
 
 async function catalogDetail(source,item) {
   if (!validKey(item.key) || item.excluded) return null;
+  if (source==="box")return boxDetail(item.key);
   if (source==="mini" || source==="vakti") return siteDetail(source,item.key);
   if (source==="full") return fullDetail(item);
   if (source==="net") {
@@ -359,6 +387,7 @@ function firestoreRows(data, source) {
 }
 
 async function episodes(source,key,details={}) {
+  if (source==="box")return (await boxDetail(key))?.rows || [];
   if (source==="any") return anyEpisodes(key);
   if (!validKey(key)) return [];
   if (source==="net") {
@@ -401,7 +430,7 @@ async function episodes(source,key,details={}) {
   return normalize(rows);
 }
 function parseId(raw, season, episode) {
-  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
+  const match=/^adn-(bamcle|great|muse|my|net|full|any|vakti|mini|box)-([A-Za-z0-9][A-Za-z0-9_-]{0,189})(?::([1-9]\d*):([1-9]\d*))?$/.exec(String(raw));
   if (!match) return null;
   const s=Number(season || match[3] || 1), e=Number(episode || match[4]);
   if (![s,e].every(n=>Number.isSafeInteger(n) && n>=1)) return null;

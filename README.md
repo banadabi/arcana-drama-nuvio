@@ -24,7 +24,7 @@ Dizi kartları ve bölümler görünüyor ama oynatma düğmesi pasifse **Profil
 
 ## Katalog
 
-**Dokuz kaynak, yeni eklenen diziler, dil ve tür rafları.** [Güncel dizi ve bölüm sayıları](catalog/summary.json) · [Yenileme geçmişi](https://github.com/banadabi/arcana-drama-nuvio/actions/workflows/catalog-refresh.yml)
+**On kaynak, yeni eklenen diziler, dil ve tür rafları.** [Güncel dizi ve bölüm sayıları](catalog/summary.json) · [Yenileme geçmişi](https://github.com/banadabi/arcana-drama-nuvio/actions/workflows/catalog-refresh.yml)
 
 Resmî Nuvio 1.1.0 (172) Android uygulamasında ana sayfadaki yatay önizleme en fazla 18 kart gösteriyor. Rafın sağındaki **Tümünü gör** düğmesine dokunun ve aşağı kaydırın. Sonraki sayfa, sonuna yaklaşınca yüklenir. Sayfalar 24 kartlık gruplar halinde gelir. MiniDiziİzle ana rafında grup boyutu 12 karttır. Toplam kart sayısına sınır uygulanmaz.
 
@@ -34,13 +34,17 @@ GitHub Actions her saat yenileme çalıştırmak üzere ayarlandı. Önce günce
 
 Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Başka kataloglardaki aynı adlı diziler otomatik eşleştirilmez. Erişim yayıncıya ve bölgeye göre değişebilir.
 
+DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretlediği, doğrudan oynatılabilir bölümler yer alır. Bölüm numaraları korunur. Yayıncıda bulunan toplam bölüm sayısı daha yüksek olabilir.
+
 ## Android oynatma kontrolü
+
+1.6.0 adayı Android Nuvio Debug üzerinde test edildi. DramaBox rafında **Aşka Yenik Düşen Ejderha Kralı** ve **(Dublajlı) Düşmanımın İkizi Beni Sahiplendi!** dizilerinin ilk bölümünde dikey görüntü ve ilerleyen süre doğrulandı.
 
 1 Ocak 2027'de resmî Nuvio 1.1.0 (172) Android sürümünde hesapsız profille GitHub bağlantıları kuruldu. 1.3.0 sürümünün yeni rafları aynı JavaScript dosyasıyla cihazda hazırlık aşamasında sınandı. Seçilen örneklerin ilk bölümünde görüntü ve oynatma süresi ilerledi. Test bu örneklerle sınırlıdır.
 
 1.4.0 sayfalama kontrolünde Android Nuvio, Bamcle rafında kaydırma ile 24, 48, 72 ve 96 numaralı başlangıçlardan kartları aldı. 108 karttan sonra boş sayfayı okuyup durdu. Son sayfadaki bir dizinin bölüm listesi açıldı.
 
-Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. Yeni raflar için her iki sürüm de en az 1.5.0 olmalı. Kurulum adresleri değişmedi.
+Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. DramaBox için her iki sürüm de en az 1.6.0 olmalı. Kurulum adresleri değişmedi.
 
 ## Geliştirme
 

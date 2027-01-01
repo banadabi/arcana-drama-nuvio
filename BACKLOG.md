@@ -2,7 +2,6 @@
 
 ## Açık
 
-- [ ] 2027-01-01 · Bamcle, MiniDiziİzle ve FullDrama arşivlerinin sonraki başarılı yenilemesini izle. İlk Actions çalışmasında erişim veya hız kısıtı nedeniyle önceki kayıtlar korundu.
 
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
@@ -14,6 +13,10 @@
   - MicroDrama için JavaScript eklentisinde desteklenen açık medya akışı bulunamadı.
 
 ## Tamamlananlar
+
+- [x] 2027-01-01 · Bamcle, MiniDiziİzle ve FullDrama arşivlerinin sonraki başarılı yenilemesini izle. İlk Actions çalışmasında erişim veya hız kısıtı nedeniyle önceki kayıtlar korundu. Sonraki taramada Bamcle +185, MiniDiziİzle +21 ve FullDrama +38 dizi.
+
+- [x] 2027-01-01 · DramaBox 1.6.0 adayı, 126 dizi ve 1.152 ücretsiz bölüm. İki dizide Android Debug görüntüsü ve süre ilerledi. On kaynaktan toplam 20 ilk bölüm için HLS veya MP4 verisi alındı. 23 test geçti.
 
 - [x] 2027-01-01 · 1.5.0 katalog üretimi. Dokuz kaynak, 38 raf, 1.704 dizi ve 37.895 bölüm doğrulandı. Yeni eklenenler, doğrulanmış dublaj ve altyazı, türler ve kaynak rafları için tüm sayfa zincirleri ve 22 test geçti. Resmî Android 1.1.0 yatay önizleme sınırı ve Tümünü gör yolu README’de açıklandı.
 
