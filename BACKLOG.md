@@ -2,7 +2,7 @@
 
 ## Açık
 
-- [ ] 2027-01-01 · Katalogdaki 12 dizi sınırı kaldırıldı. İlk tarama 1.224 dizi ve 23.292 bölüm kaydı üretti. Android kaydırma ve son sayfa kontrolü geçti. Otomatik GitHub yenilemesinin ilk çalışmasını doğrula.
+- [ ] 2027-01-01 · Bamcle, MiniDiziİzle ve FullDrama arşivlerinin sonraki başarılı yenilemesini izle. İlk Actions çalışmasında erişim veya hız kısıtı nedeniyle önceki kayıtlar korundu.
 
 - [ ] 2027-01-01 · Dokuz Nuvio rafında ikişer diziyle cihaz kabulünü tamamla. Katalog ve JavaScript sağlayıcısı ayrı kurulmalı.
 
@@ -14,6 +14,8 @@
   - MicroDrama için JavaScript eklentisinde desteklenen açık medya akışı bulunamadı.
 
 ## Tamamlananlar
+
+- [x] 2027-01-01 · 12 dizi sınırı kaldırıldı. Dokuz raf için sayfalama, bölüm güncellemesi ve saatlik tarama 8a98fe3 ile yayımlandı. Nuvio Android 1.1.0 üzerinde Bamcle 108 karta ulaştı ve son sayfadaki detay açıldı. 18 test geçti. [İlk otomatik yenileme](https://github.com/banadabi/arcana-drama-nuvio/actions/runs/53118809615) elle tetiklendi, 7ca34ce ile 1.224 diziden 1.486 diziye ve 23.292 bölümden 27.099 bölüm kaydına ulaştı. Arşiv taraması sürüyor.
 
 - [x] 2027-01-01 · JavaScript deposu ile dört raflık statik katalog hazırlandı. 48 dizi, 1083 bölüm. Dört otomatik test geçti.
 
