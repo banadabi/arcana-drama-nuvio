@@ -1,9 +1,49 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-uc-kocayla-tahta",
+      "id": "adn-bamcle-canavar-a-verdikleri-gelin",
       "type": "series",
-      "name": "Üç Kocayla Tahta",
+      "name": "Canavar'a Verdikleri Gelin",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "İntikam",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/230bbb40a32be116ca9e1c188cb1a029/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ringe-cikana-kadar-bana-inek-dediler",
+      "type": "series",
+      "name": "Ringe Çıkana Kadar Bana İnek Dediler",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Yeniden Doğuş",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/12342ae1f148e0828639ecbb0a3e26f6/vertical.webp"
+    },
+    {
+      "id": "adn-great-when-we-pretended-not-to-love-31001888415",
+      "type": "series",
+      "name": "When We Pretended Not to Love",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-tiLrLHqezC.jpg"
+    },
+    {
+      "id": "adn-bamcle-hadimdan-sarayin-efendisine",
+      "type": "series",
+      "name": "Hadımdan Sarayın Efendisine",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -13,227 +53,261 @@
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/324404159fb32877235b2b7e0156eed5/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/697fba96f5fb593a71b22dea9505c283/vertical.webp"
     },
     {
-      "id": "adn-bamcle-aradigim-alfa",
+      "id": "adn-great-underestimated-unmatched-unstoppable-dubbed-31001884710",
       "type": "series",
-      "name": "Aradığım Alfa",
+      "name": "Underestimated, Unmatched, Unstoppable (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-EsCNS8NwHB.jpg"
+    },
+    {
+      "id": "adn-great-where-love-dies-vengeance-blooms-31001887258",
+      "type": "series",
+      "name": "Where Love Dies, Vengeance Blooms",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-RZCxtwHrjq.jpg"
+    },
+    {
+      "id": "adn-great-absolute-sovereign-the-world-in-my-hands-31001885744",
+      "type": "series",
+      "name": "Absolute Sovereign: The World in My Hands",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-JuI6NS5n5s.jpg"
+    },
+    {
+      "id": "adn-bamcle-ruhum-affetmez",
+      "type": "series",
+      "name": "Ruhum Affetmez",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/49db50a074131e450c9ee377ad635640/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-suikastci",
+      "type": "series",
+      "name": "Suikastçı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Romantik",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/23df0055e465e676b9211eebb688854d/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kader-tahtima-cikiyor",
+      "type": "series",
+      "name": "Kader Tahtıma Çıkıyor",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/427163aa25e4c34755dd1dd2981b0600/vertical.webp"
+    },
+    {
+      "id": "adn-great-one-sword-for-revenge-and-redemption-31001887559",
+      "type": "series",
+      "name": "One Sword for Revenge and Redemption",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-lIp5nn9q7c.jpg"
+    },
+    {
+      "id": "adn-bamcle-hamile-kulkedisi-kayip-taht-varisi",
+      "type": "series",
+      "name": "Hamile Külkedisi: Kayıp Taht Varisi",
       "genres": [
         "Bamcle",
         "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ff2150a0a8014a1276c6e01b21d83109/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yildiz-tarhan-yildizlararasi-komutanin-evlilik-krizi",
+      "type": "series",
+      "name": "Yıldız Tarhan: Yıldızlararası Komutanın Evlilik Krizi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/72b05a0dbf3cfc7f4de88c4f9453d575/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-space-cowboy-s-royal-gizemli-kadin",
+      "type": "series",
+      "name": "Space Cowboy's Royal gizemli kadın",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5ec791889f51ce98ad636e37e4e343b2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-zamani-asan-diyalog",
+      "type": "series",
+      "name": "Zamanı Aşan Diyalog",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5d8fb162d4bb576ae9327d9321099b3f/vertical.webp"
+    },
+    {
+      "id": "adn-great-he-who-shaped-the-empire-31001874687",
+      "type": "series",
+      "name": "He Who Shaped the Empire",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-LchSXgSEBl.jpg"
+    },
+    {
+      "id": "adn-bamcle-sirlarla-dolu-prenses",
+      "type": "series",
+      "name": "Sırlarla Dolu Prenses",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/85000bde4fbec1dd476f48bfcad3abb8/vertical.webp"
+    },
+    {
+      "id": "adn-great-return-of-his-majesty-31001867527",
+      "type": "series",
+      "name": "Return of His Majesty",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-Z8UYDxA976.jpg"
+    },
+    {
+      "id": "adn-great-farewell-for-i-am-your-forever-regret-dubbed-31001885436",
+      "type": "series",
+      "name": "Farewell, For I Am Your Forever Regret(DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-wZWRVm5F7d.jpg"
+    },
+    {
+      "id": "adn-great-heir-of-the-hidden-flame-dubbed-31001877869",
+      "type": "series",
+      "name": "Heir of the Hidden Flame (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-8kIxWdRFra.jpg"
+    },
+    {
+      "id": "adn-great-blade-of-destiny-31001875225",
+      "type": "series",
+      "name": "Blade of Destiny",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-OkrM090pMM.jpg"
+    },
+    {
+      "id": "adn-bamcle-babanin-ofkesi-hicbir-tac-seni-kurtaramaz",
+      "type": "series",
+      "name": "Babanin Ofkesi Hicbir Tac Seni Kurtaramaz",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
         "İntikam",
         "Aile",
         "Fantastik",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f6712471d0096e57ba9a09927b896f23/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/77452f4132115d358a288e231ab8a7de/vertical.webp"
     },
     {
-      "id": "adn-bamcle-beta-kocam-lycan-krali",
+      "id": "adn-bamcle-maskeli-imparatorice",
       "type": "series",
-      "name": "Beta Kocam Lycan Kralı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/18a581e64f3a1624e74cd27048ef8bf1/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-varissiz-alfa-kralin-kayip-sevgilisinin-iki-kurt-yavrusu",
-      "type": "series",
-      "name": "Varissiz Alfa Kralın Kayıp Sevgilisinin İki Kurt Yavrusu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/fa6481bf9f60d3129d7d3067b2a24f5a/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-onlari-cucelere-donusturdum",
-      "type": "series",
-      "name": "Onları Cücelere Dönüştürdüm",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3e952131fc89afb9376fc216b2dc8873/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ejderha-prensinin-alti-varisi",
-      "type": "series",
-      "name": "Ejderha Prensinin Altı Varisi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/dc9699a1038593ffad00782aa9efe13f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-uyanis-ayaz-olarak-yukseliyor",
-      "type": "series",
-      "name": "Uyanış: Ayaz Olarak Yükseliyor",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3e65e6ad401eecb62d71314d460474fd/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-bebek-ejderhalari-duyabilen-dadi",
-      "type": "series",
-      "name": "Bebek Ejderhaları Duyabilen Dadı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/099796d397bbcd08460d19d193bc215c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sahte-varis-akademide",
-      "type": "series",
-      "name": "Sahte Varis Akademide",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3d4c171a2ed7b0b1d419693ef143f88c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-umutsuzluk-duvari-nin-artik-korumama-ihtiyaci-yok",
-      "type": "series",
-      "name": "Umutsuzluk Duvarı'nın Artık Korumama İhtiyacı Yok",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aksiyon",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/751f9efff9da56955334c308a8dc807a/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sirlarimi-duyan-prenses",
-      "type": "series",
-      "name": "SIRLARIMI DUYAN PRENSES",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/89e9b02e15bfa7012b2e25bd1647bfb9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-prenslere-af-yok",
-      "type": "series",
-      "name": "Prenslere Af Yok",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e59977f8036d97301eea55b0a4cef7a6/vertical.webp"
-    },
-    {
-      "id": "adn-great-shedding-the-pounds-claiming-her-crown-dubbed-31001885092",
-      "type": "series",
-      "name": "Shedding the Pounds, Claiming Her Crown（DUBBED）",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-AD7BwEJwVh.jpg"
-    },
-    {
-      "id": "adn-bamcle-yavrulari-duyan-dadi",
-      "type": "series",
-      "name": "Yavruları Duyan Dadı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/879f25cb5a392ae748af1d688b0face6/vertical.webp"
-    },
-    {
-      "id": "adn-great-shattered-lock-broken-vows-31001884616",
-      "type": "series",
-      "name": "Shattered Lock, Broken Vows",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-TtppQ2ErWc.jpg"
-    },
-    {
-      "id": "adn-bamcle-kucuk-ejderha-prens-i-terbiye-etmek",
-      "type": "series",
-      "name": "Küçük Ejderha Prens'i Terbiye Etmek",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Gerilim",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/aeac8819638d636839daa55d3c582ccc/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-evlilik-tuzagi",
-      "type": "series",
-      "name": "Evlilik Tuzağı",
+      "name": "Maskeli İmparatoriçe",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -241,104 +315,24 @@
         "Eng Lang",
         "Original",
         "Romantik",
-        "Aile",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d37c2974b9ae0967b300e3ec1f840d65/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/d4e7559afbfe71a04927b1705c6f3533/vertical.webp"
     },
     {
-      "id": "adn-great-rebirth-handbook-where-survival-becomes-revenge-31001884743",
+      "id": "adn-bamcle-lucifer-in-son-kivilcimi",
       "type": "series",
-      "name": "Rebirth Handbook: Where Survival Becomes Revenge",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-qPZGYgdR0f.jpg"
-    },
-    {
-      "id": "adn-great-from-killer-to-crown-31001887635",
-      "type": "series",
-      "name": "From Killer to Crown",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-MdEnWNuP0v.jpg"
-    },
-    {
-      "id": "adn-great-shedding-the-pounds-claiming-her-crown-31001884050",
-      "type": "series",
-      "name": "Shedding the Pounds, Claiming Her Crown",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-LdH1sr9jFC.jpg"
-    },
-    {
-      "id": "adn-bamcle-oglumun-sutannesiydim",
-      "type": "series",
-      "name": "Oğlumun Sütannesiydim",
+      "name": "Lucifer'ın Son Kıvılcımı",
       "genres": [
         "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
         "Eng Lang",
-        "Original",
         "Romantik",
-        "Aile",
-        "Fantastik",
+        "Gizem",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a89165c1cec3d0a1013aad07d65ec332/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tapinak-hizmetcisinin-sirri",
-      "type": "series",
-      "name": "Tapınak Hizmetçisinin Sırrı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/72bbc355e510e5b2d895b5c9817f818b/vertical.webp"
-    },
-    {
-      "id": "adn-great-touch-her-family-face-her-wrath-31001885376",
-      "type": "series",
-      "name": "Touch Her Family, Face Her Wrath",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-1fXJqFLRyJ.jpg"
-    },
-    {
-      "id": "adn-great-the-spartan-war-god-returns-31001977343",
-      "type": "series",
-      "name": "The Spartan War God Returns",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-rBec5ZapGA.jpg"
+      "poster": "https://api.bamcle.com/poster/97f2bc30a9ca47944138c03804f35d01/vertical.webp"
     }
   ]
 }

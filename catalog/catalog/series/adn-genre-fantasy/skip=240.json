@@ -1,38 +1,62 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-kurt-kralin-sifacisi",
+      "id": "adn-bamcle-cocuklarin-yine-kavgada",
       "type": "series",
-      "name": "Kurt Kralın Şifacısı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c28f27e408787c80b1cd6c0c9858ef30/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-mafya-alfasinin-bebegini-tasimak",
-      "type": "series",
-      "name": "Mafya Alfasının Bebeğini Taşımak",
+      "name": "Çocukların Yine Kavgada",
       "genres": [
         "Bamcle",
         "Eng Lang",
         "Aile",
-        "Fantastik",
-        "Suç"
+        "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b86634cc82d5ea9cc556e4d0425782e8/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/ad511af3786a3fd3216c3b7d7d9e3351/vertical.webp"
     },
     {
-      "id": "adn-bamcle-ay-isiginda-canavar-ve-gul",
+      "id": "adn-bamcle-dogum-gunumu-yok-saydiniz-ben-de-kendimi-aileden-sildim",
       "type": "series",
-      "name": "Ay Işığında Canavar ve Gül",
+      "name": "Doğum Günümü Yok Saydınız, Ben de Kendimi Aileden Sildim",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e7c9b57d63b17fab1ece19fcb1b2ca45/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uzaklardaki-sevgi",
+      "type": "series",
+      "name": "Uzaklardaki Sevgi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gizem",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/05ab7c9e9c51ca830493a246671dac38/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-tamirci-babam-meka-tanrisi",
+      "type": "series",
+      "name": "Tamirci Babam Meka Tanrısı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d1611bd8cd4177137064e6081d151a06/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-vampir-askimin-gec-gelen-pismanligi",
+      "type": "series",
+      "name": "Vampir Aşkımın Geç Gelen Pişmanlığı",
       "genres": [
         "Bamcle",
         "Eng Lang",
@@ -40,291 +64,262 @@
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3bd947a72924ab0bad516b90b3b0defa/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/cbb8c031610e24dc7c35e589b7cb88b8/vertical.webp"
     },
     {
-      "id": "adn-great-the-monster-inn-my-disabled-employees-are-world-ending-demons-31001945576",
+      "id": "adn-bamcle-sen-nasil-kocam-olursun",
       "type": "series",
-      "name": "The Monster Inn: My Disabled Employees Are World-Ending Demons",
+      "name": "Sen Nasıl Kocam Olursun?",
       "genres": [
-        "GreatDrama",
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-DzmjOrx8Ww.jpg"
+      "poster": "https://api.bamcle.com/poster/a10fc1c052f9ebd2965793e681a6e369/vertical.webp"
     },
     {
-      "id": "adn-bamcle-yaverden-kral-arthur-a",
+      "id": "adn-bamcle-telafisi-imk-nsiz-borc",
       "type": "series",
-      "name": "Yaverden Kral Arthur'a",
+      "name": "Telafisi İmkânsız Borç",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8287ef4b8048b2c6ea556be3f840e879/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-asgard-in-sirri",
+      "type": "series",
+      "name": "Asgard'in Sirri",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c9d87e052317f96a2bc6c66cec8c87d1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-son-kumar",
+      "type": "series",
+      "name": "Son Kumar",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c7b16c2dace6e832d987bfa15ba021f2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yeniden-dogusun-intikami",
+      "type": "series",
+      "name": "Yeniden Doğuşun İntikamı",
       "genres": [
         "Bamcle",
         "Eng Lang",
         "İntikam",
+        "Yeniden Doğuş",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/2a895e8b4942c31c98e8f23b826d1b00/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-gizli-kimlik",
+      "type": "series",
+      "name": "Gizli Kimlik",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Gizem",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a4a05d6e3b49f45f8f2a49ad857090c7/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-golge-koruyucu",
-      "type": "series",
-      "name": "Gölge Koruyucu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ba9510c3a2c325e019482d0a9b06ac91/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-vampir-krala-gelin-oldum",
-      "type": "series",
-      "name": "Vampir Krala Gelin Oldum",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/13fa0834e88c121026d19ad6503ec82f/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-supreme-god-returns-cure-the-mute-wife-31001882971",
-      "type": "series",
-      "name": "The Supreme God Returns：Cure the mute wife",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-iyj3qxY4wm.jpg"
-    },
-    {
-      "id": "adn-great-ruling-over-all-i-see-dubbed-31001867168",
-      "type": "series",
-      "name": "Ruling Over All I See (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-KglSoh8wC6.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-deniz-tanrisi-kocam",
-      "type": "series",
-      "name": "(Dublajlı) Deniz Tanrısı Kocam",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/8bc13aa4c44afc3adf8dd9514deb3a43/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yeniden-dogan-mirasci-eski-kocam-yaptiklarina-pisman",
-      "type": "series",
-      "name": "Yeniden Doğan Mirasçı: Eski Kocam Yaptıklarına Pişman",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b81015825dc2c3b2239f80e679475246/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kanlarindan-dovuldum-kiyametleri-benim",
-      "type": "series",
-      "name": "Kanlarından Dövüldüm, Kıyametleri Benim",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/029755cf9d998ee5ffe7d895c80a8507/vertical.webp"
-    },
-    {
-      "id": "adn-great-he-walked-out-of-exile-and-into-dominance-dubbed-31001884309",
-      "type": "series",
-      "name": "He Walked Out of Exile and Into Dominance(DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Hlt90lAb4c.jpg"
-    },
-    {
-      "id": "adn-bamcle-kayinpederim-eski-kocam",
-      "type": "series",
-      "name": "Kayınpederim Eski Kocam!",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Fantastik",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d7848066500fa59316ff3d1f93950df8/vertical.webp"
-    },
-    {
-      "id": "adn-great-sold-as-a-breeder-31001867416",
-      "type": "series",
-      "name": "Sold as a Breeder",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-iVJ2ygoB9Y.jpg"
-    },
-    {
-      "id": "adn-bamcle-buyu-akademisinin-cirkin-ordek-yavrusu",
-      "type": "series",
-      "name": "Büyü Akademisinin Çirkin Ördek Yavrusu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/7854a218e51007abed86825041805ac9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-planlar-degisti-kocam-bir-mafya",
-      "type": "series",
-      "name": "Planlar Değişti, Kocam Bir Mafya!",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Fantastik",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e5026157d4864a99790865f01bab3c3c/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-saved-a-dying-dragon-and-became-his-only-hope-31002041382",
-      "type": "series",
-      "name": "I Saved a Dying Dragon, and Became His Only Hope",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-LL2Yxys66Z.jpg"
-    },
-    {
-      "id": "adn-great-over-100-000-years-i-return-supreme-dubbed-31001885490",
-      "type": "series",
-      "name": "Over 100,000 Years, I Return Supreme (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-I6Sy6EosCZ.jpg"
-    },
-    {
-      "id": "adn-bamcle-ruh-esim-bir-mafya-ejderhasi",
-      "type": "series",
-      "name": "Ruh Eşim Bir Mafya Ejderhası",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Fantastik",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6115af2caf969188dd8f0a7cd9163d24/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sanal-sevgili-ozel-ders",
-      "type": "series",
-      "name": "Sanal Sevgili: Özel Ders",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gerilim",
         "Fantastik",
         "Gençlik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/133d01a2cfef90fd77d574b2f03c77e8/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/66966b92a1552297e1b63e4794605a3b/vertical.webp"
     },
     {
-      "id": "adn-great-i-walk-in-shadows-i-rule-in-fire-31001891002",
+      "id": "adn-great-abyss-of-betrayal-the-throne-of-darkness-31001887489",
       "type": "series",
-      "name": "I Walk in Shadows, I Rule in Fire",
+      "name": "Abyss of Betrayal: The Throne of Darkness",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Ete0a580E3.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-cXjUV9yKPm.jpg"
     },
     {
-      "id": "adn-bamcle-kralin-ugurlu-kucuk-kizi",
+      "id": "adn-great-princess-rowena-lance-31001877384",
       "type": "series",
-      "name": "KRALIN UĞURLU KÜÇÜK KIZI",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/cfe847416f8a9e536ec62b20ac3133ea/vertical.webp"
-    },
-    {
-      "id": "adn-great-turns-out-olympus-god-of-war-is-a-woman-31002004454",
-      "type": "series",
-      "name": "Turns Out, Olympus' God of War Is a Woman",
+      "name": "Princess Rowena Lance",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-nDzGVecOew.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-45WRiUNbrs.jpg"
+    },
+    {
+      "id": "adn-great-when-suns-burn-rise-of-the-chosen-31001879562",
+      "type": "series",
+      "name": "When Suns Burn: Rise of the Chosen",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-FF8gavg2SU.jpg"
+    },
+    {
+      "id": "adn-great-my-wife-is-a-valkyrie-31001879988",
+      "type": "series",
+      "name": "My Wife Is a Valkyrie",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-ScMzUdAydN.jpg"
+    },
+    {
+      "id": "adn-great-a-shattered-fate-a-new-beginning-31002052843",
+      "type": "series",
+      "name": "A Shattered Fate, A New Beginning",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-6git9avttn.jpg"
+    },
+    {
+      "id": "adn-great-from-embers-to-empire-31001887520",
+      "type": "series",
+      "name": "From Embers to Empire",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-vpb89BOCC0.jpg"
+    },
+    {
+      "id": "adn-great-the-untamed-his-fury-of-retribution-31001878681",
+      "type": "series",
+      "name": "The Untamed: His Fury of Retribution",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-onKJp0PhGE.jpg"
+    },
+    {
+      "id": "adn-great-wrath-from-ashes-three-lifetimes-of-vengeance-31001891467",
+      "type": "series",
+      "name": "Wrath from Ashes: Three Lifetimes of Vengeance",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-1SYTHPiMHr.jpg"
+    },
+    {
+      "id": "adn-great-forged-in-death-wraith-without-equal-31001889364",
+      "type": "series",
+      "name": "Forged in Death, Wraith Without Equal",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-S2v9aHwofT.jpg"
+    },
+    {
+      "id": "adn-great-the-year-of-surprise-31001891060",
+      "type": "series",
+      "name": "The Year of Surprise",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-ixxJmEwR6K.jpg"
+    },
+    {
+      "id": "adn-great-i-run-eternity-all-bow-to-me-31001882533",
+      "type": "series",
+      "name": "I Run Eternity, All Bow to Me",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-pzXRny5rsF.jpg"
+    },
+    {
+      "id": "adn-great-i-hunt-in-their-hide-and-seek-31001900503",
+      "type": "series",
+      "name": "I Hunt in Their Hide and Seek",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-TWqkBunlKF.jpg"
+    },
+    {
+      "id": "adn-great-death-answers-to-me-dubbed-31001875641",
+      "type": "series",
+      "name": "Death Answers to Me (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-xIbpR4Yjvj.jpg"
     }
   ]
 }
