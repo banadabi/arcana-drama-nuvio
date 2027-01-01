@@ -175,3 +175,19 @@ test("language choices distinguish Turkish dub, Turkish subtitles, source audio 
   assert(dubbed.includes("Turkish Dub")&&!dubbed.includes("Original"));
   assert(!tags({languages:["tr","tur","tr_TR"]}).includes("Multi Lang"));
 });
+
+test("every multi-language provider has a source-audio shelf and a known dub is excluded",async()=>{
+  const addon=await json("catalog/manifest.json");
+  const ids=new Set(addon.catalogs.map(c=>c.id));
+  for(const id of ids){
+    if(!id.endsWith("-multi"))continue;
+    const original=id.replace(/-multi$/,"-original");
+    const eligible=(await readShelf("catalog",id)).filter(c=>c.genres.includes("Original"));
+    if(!eligible.length)continue;
+    assert(ids.has(original));
+    const raw=await readShelf("catalog",original);
+    assert(raw.every(c=>!c.genres.includes("Turkish Dub")));
+    const originals=new Set(raw.map(c=>c.id));
+    assert(eligible.every(c=>originals.has(c.id)));
+  }
+});

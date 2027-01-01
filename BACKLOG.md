@@ -14,6 +14,8 @@
 
 ## Tamamlananlar
 
+- [x] 2027-01-01 · 1.7.1 tüm çoklu altyazı sağlayıcılarında kaynak sesini de ayrı raf olarak gösterir. Beş kaynak çifti, 61 raf ve 29 otomatik test doğrulandı.
+
 - [x] 2027-01-01 · MinuteDrama ve dil rafları. 93 ilk bölüm önizlemesi, 73 çoklu altyazı seçeneği sunan dizi. 28 test ve iki dizi için İngilizce, Fransızca, Arapça WebVTT kontrolü geçti.
 
 - [x] 2027-01-01 · DramaBox, GreatDrama ve NetShort için izinli kalıcı adres değişikliği. Üç canlı 301 → 200 denemesi, 26 test ve 10 kaynaktan 20 örnek medya yanıtı doğrulandı.

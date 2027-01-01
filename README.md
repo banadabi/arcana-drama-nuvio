@@ -39,7 +39,7 @@ Oynatma sırasında bölüm kaynağı tekrar sorgulanır. Başka kataloglardaki 
 - **Turkish Dub** ve **Turkish Sub** Türkçe dublajı ve Türkçe altyazıyı gösterir.
 - **Multi Lang** birden fazla altyazı dilini gösterir. Oynatıcıdaki altyazı menüsünden seçim yapabilirsiniz.
 - **Eng Lang** İngilizce sürüm veya İngilizce altyazı bulunduğunu belirtir. **Eng Sub** ayrı İngilizce altyazı izidir.
-- **Original** çok dilli altyazıyla birlikte sunulan, dublaj etiketi bulunmayan yayıncı sesini gösterir. Yapımın ilk çekildiği dil her kayıtta doğrulanamıyor.
+- **Original** ayrı altyazı seçeneğiyle sunulan, dublaj etiketi bulunmayan yayıncı sesini gösterir. Yapımın ilk çekildiği dil her kayıtta doğrulanamıyor.
 
 MinuteDrama'da 93 dizinin ilk bölümü **Önizleme** olarak sunuluyor. İlerleyen bölümler yayıncının kendi oynatıcısında. 73 önizlemede birden fazla altyazı seçeneği var.
 
@@ -57,7 +57,7 @@ DramaBox kataloğunda yalnız yayıncının ücretsiz ve açık olarak işaretle
 
 1.4.0 sayfalama kontrolünde Android Nuvio, Bamcle rafında kaydırma ile 24, 48, 72 ve 96 numaralı başlangıçlardan kartları aldı. 108 karttan sonra boş sayfayı okuyup durdu. Son sayfadaki bir dizinin bölüm listesi açıldı.
 
-Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. Dil rafları ve MinuteDrama için her iki sürüm de en az 1.7.0 olmalı. Kurulum adresleri değişmedi.
+Eski sürümden geçişte **Pluginler** bölümünden depoyu, ardından **Eklentiler** bölümünden kataloğu bir kez yenileyin. Dil rafları ve MinuteDrama için her iki sürüm de en az 1.7.1 olmalı. Kurulum adresleri değişmedi.
 
 ## Geliştirme
 

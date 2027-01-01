@@ -17,7 +17,8 @@ function languageTags(tags,source,data,streams) {
   if(codes.has("en"))tags.add("Eng Sub");
   if(codes.size>1)tags.add("Multi Lang");
   // Source audio with independent subtitle tracks; never label a known dub as original.
-  if(data.original===true || (codes.size>1 && !tags.has(DUB) && ["my","muse","net"].includes(source)))tags.add("Original");
+  if(tags.has(DUB) || data.original===false)tags.delete("Original");
+  else if(data.original===true || ((codes.size>0 || tags.has("Multi Lang")) && ["my","muse","net","bamcle","minute"].includes(source)))tags.add("Original");
 }
 const turkish=/^(?:tr|tur|türkçe)(?:[-_]|$)/i;
 const groups={
@@ -85,7 +86,7 @@ export async function generateRails(dir,signals={}) {
     for (let i=0;i<cards.length;i++) {
       const old=cards[i];
       const card=classify(source,old,signals[old.id]);
-      if(card.genres.length===old.genres.length)continue;
+      if(card.genres.length===old.genres.length && card.genres.every((g,j)=>g===old.genres[j]))continue;
       cards[i]=card;
       const path=join(dir,"meta/series",old.id+".json");
       const {meta}=await json(path);

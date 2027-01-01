@@ -1,7 +1,7 @@
 {
   "id": "org.banadabi.arcanadramanuvio",
   "name": "Arcana Drama Nuvio",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "Kısa dizi rafları. Video için Arcana Drama Nuvio JavaScript eklentisini de kurun.",
   "resources": [
     "catalog",
@@ -95,6 +95,17 @@
       "type": "series",
       "id": "adn-bamcle-sub",
       "name": "(Arcana Drama) Bamcle · Türkçe Altyazı",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-bamcle-original",
+      "name": "(Arcana Drama) Bamcle · Original",
       "extra": [
         {
           "name": "skip",
@@ -447,6 +458,17 @@
       "type": "series",
       "id": "adn-minute",
       "name": "(Arcana Drama) MinuteDrama · İlk bölüm önizlemeleri",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "adn-minute-original",
+      "name": "(Arcana Drama) MinuteDrama · Original",
       "extra": [
         {
           "name": "skip",
