@@ -1,66 +1,352 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-bes-muhur-izle",
+      "id": "adn-bamcle-yavrularin-sectigi-kralice",
       "type": "series",
-      "name": "Beş Mühür İzle",
+      "name": "Yavruların Seçtiği Kraliçe",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
-        "Tarihi",
-        "Turkish Sub",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/fd0a8bbc47b9e1ed49a6b4e451567626/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ezik-prensten-ejderha-kralina-izle",
-      "type": "series",
-      "name": "Ezik Prensten Ejderha Kralına İzle",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Tarihi",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
+        "Original",
+        "Aile",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/cb615b364deb939b57e544cf0d128a1a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/25cb0b6a2115e8d92d5d4dad24eebb5a/vertical.webp"
     },
     {
-      "id": "adn-bamcle-ejderha-lordunun-takintisi-izle",
+      "id": "adn-bamcle-sarayin-sildigi-kralice",
       "type": "series",
-      "name": "Ejderha Lordunun Takıntısı İzle",
+      "name": "Sarayın Sildiği Kraliçe",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b7a2f6ab089e224e6b27b780f6fdcda6/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kar-kralicesi",
+      "type": "series",
+      "name": "Kar Kraliçesi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d78e7381698d09d2974fe6f56d15cc80/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-britanya-nin-kayip-komutanlari",
+      "type": "series",
+      "name": "Britanya'nın Kayıp Komutanları",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c8c36499244bec649eeff890f622e722/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-hiclik-krali-kaderindeki-gelini-geri-aliyor",
+      "type": "series",
+      "name": "Hiçlik Kralı Kaderindeki Gelini Geri Alıyor",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Romantik",
         "Fantastik",
-        "Tarihi",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/440bb6cee8229eb7a867ecd5ad6b0369/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/2ea653a49d6cb53aa00fd2756d98df31/vertical.webp"
     },
     {
-      "id": "adn-great-gladiator-prince-unshackled-by-love-31001508384",
+      "id": "adn-bamcle-guclu-bakicim",
       "type": "series",
-      "name": "Gladiator Prince Unshackled by Love",
+      "name": "Güçlü Bakıcım",
       "genres": [
-        "GreatDrama",
-        "Tarihi",
-        "Eng Lang"
+        "Bamcle",
+        "Eng Lang",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202606/cover-kHhb24ZEia.jpg"
+      "poster": "https://api.bamcle.com/poster/0da6aa487e8fb14e89bf61c2576ea9e6/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-veliahtin-sifacisi",
+      "type": "series",
+      "name": "Veliahtın Şifacısı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c1202dba02d99b0191e59022adf7b708/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-intikam-pesinde",
+      "type": "series",
+      "name": "[Dublajlı]İntikam Peşinde",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Eng Lang",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/cf54fa3b0f83edea279a1fa620264598/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-zirha-donusen-slime",
+      "type": "series",
+      "name": "Zırha Dönüşen Slime",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/82639f271be7ddac1743c9662970ad23/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kizimin-calinan-taci",
+      "type": "series",
+      "name": "Kızımın Çalınan Tacı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0aed9db3df3562a0c188b909a75460a8/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uc-yillik-yemin",
+      "type": "series",
+      "name": "Üç Yıllık Yemin",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7fadc26e8ccfc3436340c43e7959e256/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bir-kenara-atilan-gelin",
+      "type": "series",
+      "name": "Bir Kenara Atılan Gelin",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c8bd6db94ec74e48432f4d8fb33374cb/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-prensesin-kalbini-kazandi",
+      "type": "series",
+      "name": "Prensesin Kalbini Kazandı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8a5092f9eb88b3972a515f9d817b3433/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-pencelerinde-taclanan",
+      "type": "series",
+      "name": "Pençelerinde Taçlanan",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0c12ef74aa44f8e726cd2b67c5f6c12a/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-konakta-soz-benim",
+      "type": "series",
+      "name": "Konakta Söz Benim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d9c7b78f743dbaad9b4beb8057aedca6/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bu-gece-asagilandi-yarin-tac-giyiyor",
+      "type": "series",
+      "name": "Bu Gece Aşağılandı, Yarın Taç Giyiyor",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/acae70ecddea7bc560cbfef56cd8f20e/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-duyulmayan-sirlar",
+      "type": "series",
+      "name": "Duyulmayan Sırlar",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Gerilim",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ec3c7eef137a6a5a0881d9b94b13fdd8/vertical.webp"
+    },
+    {
+      "id": "adn-great-miracle-baby-of-the-village-31001103426",
+      "type": "series",
+      "name": "Miracle Baby of the Village",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202508/cover-9E2wlNdNcP.jpg"
+    },
+    {
+      "id": "adn-great-yanxing-s-ascending-path-of-revenge-31000947095",
+      "type": "series",
+      "name": "Yanxing's Ascending Path of Revenge",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202502/cover-xMv3tQuJ86.jpg"
+    },
+    {
+      "id": "adn-bamcle-ilahi-kanin-bedeli",
+      "type": "series",
+      "name": "İlahi Kanın Bedeli",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/75117ee09aa8e5ca536f1fd38bb18b7b/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-exiled-goddess-who-founded-a-dynasty-31001224389",
+      "type": "series",
+      "name": "The Exiled Goddess Who Founded a Dynasty",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202512/cover-jg9cCZ1r0I.jpg"
+    },
+    {
+      "id": "adn-bamcle-hamile-muz-koca",
+      "type": "series",
+      "name": "Hamile Muz Koca",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/99ff1b4ef5a1f0ba80f5dd9e13223065/vertical.webp"
+    },
+    {
+      "id": "adn-great-married-to-a-wild-huntsman-31001209882",
+      "type": "series",
+      "name": "Married to a Wild Huntsman",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202511/cover-Cx3ClmdxjZ.jpg"
+    },
+    {
+      "id": "adn-bamcle-kuledeki-kralice-tahta-donuyor",
+      "type": "series",
+      "name": "Kuledeki Kraliçe Tahta Dönüyor",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/69922cc0a14ba3f05cdac479e0b0fc5f/vertical.webp"
     }
   ]
 }
