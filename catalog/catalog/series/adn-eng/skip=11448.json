@@ -1,244 +1,131 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-kanla-kurulan-yuva",
+      "id": "adn-bamcle-aslanlarin-varisi-kalbimin-varisi",
       "type": "series",
-      "name": "Kanla Kurulan Yuva",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/8e0ac4483044619e07c478b45f38210a/vertical.webp"
-    },
-    {
-      "id": "adn-great-eng-dub-deadly-deal-the-reversal-31001331492",
-      "type": "series",
-      "name": "[ENG DUB] Deadly Deal: The Reversal",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202603/cover-5l1uYclLZ9.jpg"
-    },
-    {
-      "id": "adn-bamcle-kader-guncellemesi",
-      "type": "series",
-      "name": "Kader Güncellemesi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/635cdedadbb40c04d057cfd316dad0d3/vertical.webp"
-    },
-    {
-      "id": "adn-great-love-once-forgotten-31001259390",
-      "type": "series",
-      "name": "Love, Once Forgotten",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202601/cover-ztVCsnFjYL.jpg"
-    },
-    {
-      "id": "adn-bamcle-kaderi-degistiren-olumsuz-imparator",
-      "type": "series",
-      "name": "KADERİ DEĞİŞTİREN ÖLÜMSÜZ İMPARATOR",
+      "name": "Aslanların Varisi, Kalbimin Varisi",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ecf452c22eb1e83d6a7b1ee0c576e5bf/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-day-i-forgot-her-she-chose-my-brother-31001957938",
-      "type": "series",
-      "name": "The Day I Forgot Her, She Chose My Brother",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-NOBsZ5aKSz.jpg"
-    },
-    {
-      "id": "adn-bamcle-hep-yanimda-kal",
-      "type": "series",
-      "name": "Hep Yanımda Kal",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/82cdac68567d56bea22429f41293f200/vertical.webp"
-    },
-    {
-      "id": "adn-great-her-brush-cuts-through-destiny-31001152849",
-      "type": "series",
-      "name": "Her Brush Cuts Through Destiny",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202509/cover-gKvy7su0OF.jpg"
-    },
-    {
-      "id": "adn-great-after-the-last-wire-was-cut-31001422533",
-      "type": "series",
-      "name": "After the Last Wire Was Cut",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202606/cover-oUy6zlmgnt.jpg"
-    },
-    {
-      "id": "adn-great-the-queen-who-bore-every-wound-31001982503",
-      "type": "series",
-      "name": "The Queen Who Bore Every Wound",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-EVMyvJdy9z.jpg"
-    },
-    {
-      "id": "adn-great-never-cross-the-stable-hand-31001675020",
-      "type": "series",
-      "name": "Never Cross the Stable Hand",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-RZ6fDbllmM.jpg"
-    },
-    {
-      "id": "adn-great-twin-switch-fixing-our-broken-family-31001999225",
-      "type": "series",
-      "name": "Twin Switch: Fixing Our Broken Family",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-7F2y9DgX8w.jpg"
-    },
-    {
-      "id": "adn-bamcle-tahtin-kayip-kizi",
-      "type": "series",
-      "name": "Tahtın Kayıp Kızı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/8ff31bbc9f4bc35015bc99b2ba883022/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/937a1a484989ed4a1ee376c5a4d1c165/vertical.webp"
     },
     {
-      "id": "adn-great-my-harmless-cat-eats-worlds-31001338222",
+      "id": "adn-great-eng-dub-the-world-shrank-and-i-grew-31001407739",
       "type": "series",
-      "name": "My 'Harmless' Cat Eats Worlds",
+      "name": "[ENG DUB] The World Shrank and I Grew",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202603/cover-UVNiXpBCxx.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-iTa8AYMbA9.jpg"
     },
     {
-      "id": "adn-bamcle-ihanetten-dogan-anka",
+      "id": "adn-bamcle-deniz-bebeginin-dilini-cozunce-herkesi-fethettim",
       "type": "series",
-      "name": "İhanetten Doğan Anka",
+      "name": "Deniz Bebeğinin Dilini Çözünce Herkesi Fethettim",
       "genres": [
         "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
         "Eng Lang",
-        "Original",
         "Romantik",
-        "Yeniden Doğuş"
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/351341dfe4b8eabc12f91ed4094539e7/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/0321f426c040dce58161b5c0ebde24ce/vertical.webp"
     },
     {
-      "id": "adn-great-from-shadows-to-throne-strike-me-and-bleed-31001316733",
+      "id": "adn-great-he-only-noticed-me-after-i-was-gone-31001366336",
       "type": "series",
-      "name": "From Shadows to Throne: Strike Me and Bleed",
+      "name": "He Only Noticed Me After I Was Gone",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Şehir"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202603/cover-20XenxUU4Y.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202604/cover-ETjcCvu8Bk.jpg"
     },
     {
-      "id": "adn-bamcle-terk-edilmis-ejderha-yukselen-ece",
+      "id": "adn-bamcle-yeniden-dogus-ve-intikam",
       "type": "series",
-      "name": "Terk Edilmiş Ejderha, Yükselen Ece",
+      "name": "Yeniden Doğuş ve İntikam",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/4cf33d3955f5e7d7bd3dc6f60d524913/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-conch-s-cry-for-help-31001720298",
+      "type": "series",
+      "name": "The Conch's Cry for Help",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-Bx4lNqOo5k.jpg"
+    },
+    {
+      "id": "adn-bamcle-siyah-gozluklerin-ardindaki-patron",
+      "type": "series",
+      "name": "Siyah Gözlüklerin Ardındaki Patron",
       "genres": [
         "Bamcle",
         "Eng Lang",
         "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3bcf9239f9eacb30f27fb8b673be0da7/vertical.webp"
+    },
+    {
+      "id": "adn-great-when-my-twin-sister-stole-my-mate-31001836718",
+      "type": "series",
+      "name": "When My Twin Sister Stole My Mate",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-J6v66CTMBv.jpg"
+    },
+    {
+      "id": "adn-bamcle-eski-esinde-yavrun-var-alfa",
+      "type": "series",
+      "name": "Eski Eşinde Yavrun Var, Alfa",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0f36c69642e73d163c0992bf4dc8a694/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/b5951cfb3cba6a269a10acebcf1e49cc/vertical.webp"
     },
     {
-      "id": "adn-great-kicked-out-then-i-ruled-the-ai-world-31001262006",
+      "id": "adn-great-the-fruit-vendor-who-ruled-the-dragon-temple-31001263362",
       "type": "series",
-      "name": "Kicked Out, Then I Ruled the AI World",
+      "name": "The Fruit Vendor Who Ruled the Dragon Temple",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202601/cover-zFKbgOM2IR.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202601/cover-483VnVtP7Y.jpg"
     },
     {
-      "id": "adn-bamcle-kocam-gizli-bir-buyuk-adam",
+      "id": "adn-bamcle-metres-sanilan-kiz-kardes",
       "type": "series",
-      "name": "Kocam Gizli Bir Büyük Adam",
+      "name": "Metres Sanılan Kız Kardeş",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -246,74 +133,176 @@
         "Eng Lang",
         "Original",
         "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/bcaa1e6a94e49aaeeac80a0b08e4daf8/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-seven-years-and-a-closed-door-31001407750",
+      "type": "series",
+      "name": "[ENG DUB] Seven Years and a Closed Door",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-6Y7G3VrD0q.jpg"
+    },
+    {
+      "id": "adn-bamcle-golgelerin-ajani",
+      "type": "series",
+      "name": "Gölgelerin Ajanı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aksiyon",
+        "Gizem",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0f126dae2760f3a24eafe82717d72137/vertical.webp"
+    },
+    {
+      "id": "adn-great-after-my-death-my-brothers-help-me-revenge-31001539904",
+      "type": "series",
+      "name": "After My Death, My Brothers Help Me Revenge",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-ugliQqDkKR.jpg"
+    },
+    {
+      "id": "adn-bamcle-alti-yasindaki-copcatan",
+      "type": "series",
+      "name": "Altı Yaşındaki Çöpçatan",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gizem",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ec27f226fa9debbdf57631dbf7a2299c/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/0563f14b92627b9a8f574e7a48659f44/vertical.webp"
     },
     {
-      "id": "adn-great-payback-in-a-poor-man-s-clothes-31001568411",
+      "id": "adn-great-divine-eyes-of-the-wild-west-31001991712",
       "type": "series",
-      "name": "Payback in a Poor Man's Clothes",
+      "name": "Divine Eyes of the Wild West",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-8Ev4ibC3rQ.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-UZPDP8rSFv.jpg"
     },
     {
-      "id": "adn-bamcle-evliligim-bir-tuzakmis",
+      "id": "adn-bamcle-luna-isaretimi-ona-verdi",
       "type": "series",
-      "name": "Evliliğim Bir Tuzakmış",
+      "name": "Luna İşaretimi Ona Verdi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c54c971e185ac8070281eeb9700686ad/vertical.webp"
+    },
+    {
+      "id": "adn-great-grain-of-eternity-31001562462",
+      "type": "series",
+      "name": "Grain of Eternity",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-LQ5eRiuoM0.jpg"
+    },
+    {
+      "id": "adn-bamcle-canavarin-ninnisi",
+      "type": "series",
+      "name": "Canavarın Ninnisi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/df4e7c285c05ec6f0c1cfc6de90b491d/vertical.webp"
+    },
+    {
+      "id": "adn-great-i-fell-for-the-boy-i-took-in-31001038046",
+      "type": "series",
+      "name": "I Fell For The Boy I Took In",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202506/cover-w1mW5Ptklh.jpg"
+    },
+    {
+      "id": "adn-bamcle-kacis-hizi",
+      "type": "series",
+      "name": "Kaçış Hızı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a445bfd358273a52925f5fc83cbfa8d6/vertical.webp"
+    },
+    {
+      "id": "adn-great-always-you-never-anyone-else-31001563004",
+      "type": "series",
+      "name": "Always You, Never Anyone Else",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-Avz9IPoc3S.jpg"
+    },
+    {
+      "id": "adn-bamcle-alfanin-sirri-ay-yavrusu",
+      "type": "series",
+      "name": "Alfanın Sırrı: Ay Yavrusu",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
         "Original",
         "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/7bf2127acb33edf544dec60bf9856f01/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/23c7ba1d183cd71f5c40802a4b877832/vertical.webp"
     },
     {
-      "id": "adn-great-the-love-that-time-remembered-31000999564",
+      "id": "adn-great-the-immortal-system-among-superpowers-31001275085",
       "type": "series",
-      "name": "The Love That Time Remembered",
+      "name": "The Immortal System Among Superpowers",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Romantik"
+        "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202504/cover-JpHtS9Hnpu.jpg"
-    },
-    {
-      "id": "adn-great-i-became-my-husband-s-stepmother-31001925568",
-      "type": "series",
-      "name": "I Became My Husband’s Stepmother",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-F2XOqaVuZc.jpg"
-    },
-    {
-      "id": "adn-bamcle-sahteyi-gercege-donusturen-sistemim-var",
-      "type": "series",
-      "name": "Sahteyi Gerçeğe Dönüştüren Sistemim Var",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/361177bb9c7b4cc6898fdd402814bf9d/vertical.webp"
+      "poster": "https://acf.goodshort.com/videobook/202601/cover-eXXoEuQ78Z.jpg"
     }
   ]
 }

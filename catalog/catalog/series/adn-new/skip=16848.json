@@ -1,9 +1,82 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-kizimin-babasi-yildiz",
+      "id": "adn-bamcle-ihanetle-baslayan-intikam",
       "type": "series",
-      "name": "Kızımın Babası Yıldız",
+      "name": "İhanetle Başlayan İntikam",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b06af19ec6997fad256035dad75e705f/vertical.webp"
+    },
+    {
+      "id": "adn-great-moonfall-over-the-river-31001316684",
+      "type": "series",
+      "name": "Moonfall Over the River",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-BQ0izgW1I8.jpg"
+    },
+    {
+      "id": "adn-bamcle-evlilik-teklifinden-ayriliga-gercekleri-gordum",
+      "type": "series",
+      "name": "Evlilik Teklifinden Ayrılığa: Gerçekleri Gördüm",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1d5efc56504e4bfef4af50b6bd5553a3/vertical.webp"
+    },
+    {
+      "id": "adn-great-my-pets-turn-into-goddesses-31001346258",
+      "type": "series",
+      "name": "My Pets Turn Into Goddesses",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-3Yk0zB6P4F.jpg"
+    },
+    {
+      "id": "adn-bamcle-yeniden-dogan-super-modelin-donusu",
+      "type": "series",
+      "name": "Yeniden Doğan Süper Modelin Dönüşü",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6ff0c56b55716297158f66bce4ce80aa/vertical.webp"
+    },
+    {
+      "id": "adn-great-when-my-ex-alpha-stole-me-from-the-wolf-king-31001788557",
+      "type": "series",
+      "name": "When My Ex Alpha Stole Me from the Wolf King",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-aWnwLe9ibR.jpg"
+    },
+    {
+      "id": "adn-bamcle-suskun-cocuga-dokunan-gelin",
+      "type": "series",
+      "name": "Suskun Çocuğa Dokunan Gelin",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -14,308 +87,239 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/125dfd91ec535089e1ca54262368cfbb/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/ba635cfe0580c56b2d2c5bf1688290ed/vertical.webp"
     },
     {
-      "id": "adn-great-escape-with-my-alpha-s-baby-31001967531",
+      "id": "adn-great-eng-dub-reborn-with-my-parents-i-went-bold-31001397468",
       "type": "series",
-      "name": "Escape with my Alpha's baby",
+      "name": "[ENG DUB] Reborn With My Parents, I Went Bold",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-OeL7Xt3YwY.jpg"
+    },
+    {
+      "id": "adn-bamcle-wall-street-kurdu-nun-eski-esi",
+      "type": "series",
+      "name": "Wall Street Kurdu'nun Eski Eşi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/40c5b8e0220d15b776dcd13354d5da04/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-alchemy-of-love-31000919941",
+      "type": "series",
+      "name": "The Alchemy of Love",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202501/cover-HGeBRzxYTl.jpg"
+    },
+    {
+      "id": "adn-bamcle-ustan-burada",
+      "type": "series",
+      "name": "Ustan Burada!",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aksiyon",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d778c7612819c8d1c5af456017350f0c/vertical.webp"
+    },
+    {
+      "id": "adn-great-he-entered-the-city-and-accidentally-set-it-to-hard-mode-31001395944",
+      "type": "series",
+      "name": "He Entered the City and Accidentally Set It to Hard Mode",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-83YenwCEJ3.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-GifON3yAEe.jpg"
     },
     {
-      "id": "adn-bamcle-kurtlarin-tavsanlarina-duydugu-pismanlik",
+      "id": "adn-bamcle-esir-denizadamim",
       "type": "series",
-      "name": "Kurtların Tavşanlarına Duyduğu Pişmanlık",
+      "name": "ESİR DENİZADAMIM",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d39ee0fed9061bfa847a6c559e0f5baf/vertical.webp"
+    },
+    {
+      "id": "adn-great-my-husband-doesn-t-hide-it-anymore-31001314906",
+      "type": "series",
+      "name": "My Husband Doesn't Hide It Anymore",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-3bWM6hjHCH.jpg"
+    },
+    {
+      "id": "adn-bamcle-the-birth-that-broke-the-alpha",
+      "type": "series",
+      "name": "The Birth That Broke The Alpha",
       "genres": [
         "Bamcle",
         "Eng Lang",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/92081dce72a745b49a36a1431f4ab710/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/4e9b1a87039bc12c776345caff48372f/vertical.webp"
     },
     {
-      "id": "adn-great-eng-dub-rise-of-the-stay-abyss-overlord-31001639963",
+      "id": "adn-great-moon-judgement-forever-loyalty-31001415185",
       "type": "series",
-      "name": "[ENG DUB] Rise of the Stay Abyss Overlord",
+      "name": "Moon Judgement, Forever Loyalty",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Aksiyon"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202607/cover-8zCEN0sdbm.jpg"
-    },
-    {
-      "id": "adn-bamcle-konusan-hayvanlar-ordusu",
-      "type": "series",
-      "name": "Konuşan Hayvanlar Ordusu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ea8c911b7d92ec7a73f08a17fdb89877/vertical.webp"
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-958RIlDxjN.jpg"
     },
     {
-      "id": "adn-great-the-christmas-child-who-died-31001850731",
+      "id": "adn-bamcle-stockpiling-to-feed-my-16th-century-boyfriend",
       "type": "series",
-      "name": "The Christmas Child Who Died",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-BBNrxbIQHG.jpg"
-    },
-    {
-      "id": "adn-bamcle-kocam-olamazsin",
-      "type": "series",
-      "name": "Kocam Olamazsın",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/daaaeea0ff2b6011ca052be8101c3917/vertical.webp"
-    },
-    {
-      "id": "adn-great-mandatory-mission-seduction-31001882979",
-      "type": "series",
-      "name": "Mandatory Mission: Seduction",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-dmefbrRxgz.jpg"
-    },
-    {
-      "id": "adn-bamcle-koca-kotu-baba-yakalandin",
-      "type": "series",
-      "name": "Koca Kötü Baba, Yakalandın!",
+      "name": "Stockpiling to Feed My 16th-Century Boyfriend",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "Romantik",
-        "Aile"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1ca798514e29002b8757825b8cd91946/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/e253bcb68b1e3c511a72d4b194608fd8/vertical.webp"
     },
     {
-      "id": "adn-great-sister-s-shield-protecting-the-family-31000914451",
+      "id": "adn-great-my-pilot-husband-chose-a-dog-over-our-daughter-31001815736",
       "type": "series",
-      "name": "Sister's Shield: Protecting the Family",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202501/cover-2yRboMG8Mu.jpg"
-    },
-    {
-      "id": "adn-bamcle-kartimi-calan-sahte-mirasci",
-      "type": "series",
-      "name": "Kartımı Çalan Sahte Mirasçı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/2310811015a3fae9a3cdd701505b29a8/vertical.webp"
-    },
-    {
-      "id": "adn-great-too-wild-to-be-just-a-rose-31001243224",
-      "type": "series",
-      "name": "Too Wild to Be Just a Rose",
+      "name": "My Pilot Husband Chose a Dog Over Our Daughter",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202512/cover-yfgUEgt5S3.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-siIpSyVRj7.jpg"
     },
     {
-      "id": "adn-bamcle-kara-kart-kesildi",
+      "id": "adn-bamcle-sehirli-ceo-tasra-dertleri",
       "type": "series",
-      "name": "Kara Kart Kesildi",
+      "name": "Şehirli CEO, Taşra Dertleri",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Original"
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/bc58dee7c0c20949267d1be7cb991856/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/886b3a295e61a4757c824a8661a2670f/vertical.webp"
     },
     {
-      "id": "adn-great-my-golden-prisoner-of-time-31001119542",
+      "id": "adn-great-the-dragon-s-chosen-mate-31001740707",
       "type": "series",
-      "name": "My Golden Prisoner of Time",
+      "name": "The Dragon's Chosen Mate",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202508/cover-EdAwZVCpTp.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-4BY4QR8Stj.jpg"
     },
     {
-      "id": "adn-bamcle-kanla-kurulan-yuva",
+      "id": "adn-bamcle-buyucunun-bes-hukumdari",
       "type": "series",
-      "name": "Kanla Kurulan Yuva",
+      "name": "Büyücünün Beş Hükümdarı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/8e0ac4483044619e07c478b45f38210a/vertical.webp"
-    },
-    {
-      "id": "adn-great-eng-dub-deadly-deal-the-reversal-31001331492",
-      "type": "series",
-      "name": "[ENG DUB] Deadly Deal: The Reversal",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202603/cover-5l1uYclLZ9.jpg"
-    },
-    {
-      "id": "adn-bamcle-kader-guncellemesi",
-      "type": "series",
-      "name": "Kader Güncellemesi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/635cdedadbb40c04d057cfd316dad0d3/vertical.webp"
-    },
-    {
-      "id": "adn-great-love-once-forgotten-31001259390",
-      "type": "series",
-      "name": "Love, Once Forgotten",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202601/cover-ztVCsnFjYL.jpg"
-    },
-    {
-      "id": "adn-bamcle-kaderi-degistiren-olumsuz-imparator",
-      "type": "series",
-      "name": "KADERİ DEĞİŞTİREN ÖLÜMSÜZ İMPARATOR",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ecf452c22eb1e83d6a7b1ee0c576e5bf/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-day-i-forgot-her-she-chose-my-brother-31001957938",
-      "type": "series",
-      "name": "The Day I Forgot Her, She Chose My Brother",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-NOBsZ5aKSz.jpg"
-    },
-    {
-      "id": "adn-bamcle-hep-yanimda-kal",
-      "type": "series",
-      "name": "Hep Yanımda Kal",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
         "Romantik",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/82cdac68567d56bea22429f41293f200/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/8fe7ce59f7f46daefc9a6504a6dda266/vertical.webp"
     },
     {
-      "id": "adn-great-her-brush-cuts-through-destiny-31001152849",
+      "id": "adn-great-too-late-to-love-his-substitute-slave-31001741329",
       "type": "series",
-      "name": "Her Brush Cuts Through Destiny",
+      "name": "Too Late To Love His Substitute Slave",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202509/cover-gKvy7su0OF.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-sKpY5I1grj.jpg"
     },
     {
-      "id": "adn-bamcle-dublajli-golgedeki-ask",
+      "id": "adn-bamcle-alfa-kralin-kacak-gelini",
       "type": "series",
-      "name": "(Dublajlı) Gölgedeki Aşk",
+      "name": "Alfa Kralın Kaçak Gelini",
       "genres": [
         "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
         "Romantik",
-        "Gençlik"
+        "Aile",
+        "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/4898784bd256ea66b6647575afefae82/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/f58361d905c7e0acc8ad3f0d5dc4dc48/vertical.webp"
     },
     {
-      "id": "adn-great-after-the-last-wire-was-cut-31001422533",
+      "id": "adn-great-money-minded-and-plot-aware-31001090584",
       "type": "series",
-      "name": "After the Last Wire Was Cut",
+      "name": "Money-Minded and Plot-Aware",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202606/cover-oUy6zlmgnt.jpg"
+      "poster": "https://acf.goodshort.com/aicover/31001090584/cover_d2_1788171277531.png"
     }
   ]
 }

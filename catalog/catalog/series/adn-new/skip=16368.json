@@ -1,193 +1,274 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-ihanete-ugrayan-ejderha-kralicesi",
+      "id": "adn-full-alt-ligden-zirveye-netshort-11526",
       "type": "series",
-      "name": "İhanete Uğrayan Ejderha Kraliçesi",
+      "name": "Alt Ligden Zirveye",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/9ce6344f456293b1954d0ed4b59dc506.webp"
+    },
+    {
+      "id": "adn-mini-2890334_altyazi_21-2",
+      "type": "series",
+      "name": "Çağlar Arası Hesap",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/53fb852d7852bc445acda4c0a15a5c4c891dbf1e67dcff7709e6d210a4479e90.webp"
+    },
+    {
+      "id": "adn-any-237397511",
+      "type": "series",
+      "name": "Yılanın yemini: Rehberin yeniden doğuşu",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/237397511/tr/the-serpent-s-vow-rebirth-of-the-scorned-guide-852d404f.webp"
+    },
+    {
+      "id": "adn-bamcle-bosanalim-asla-arkana-bakma",
+      "type": "series",
+      "name": "Boşanalım! Asla Arkana Bakma",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/187b20445d047b21cfd4db33a3bdac6c/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-revert-to-rule-31001340845",
+      "type": "series",
+      "name": "[ENG DUB] Revert to Rule",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-bAxEN0h15z.jpg"
+    },
+    {
+      "id": "adn-full-yerine-gecen-es-netshort-11525",
+      "type": "series",
+      "name": "Yerine Geçen Eş",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/2a31301fb71d634182c8a6676c152e0b.webp"
+    },
+    {
+      "id": "adn-mini-2890292_altyazi_ceonun-yedek-sevgilisi-degil",
+      "type": "series",
+      "name": "CEO’nun yedek sevgilisi değil",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/7d610f756b9f9ee597d5eb868552750986a230b94bfc5d8caf4215478f301c47.webp"
+    },
+    {
+      "id": "adn-any-197554804",
+      "type": "series",
+      "name": "Eski sevgiliye karşı intikam",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/197554804/tr/eski-sevgiliye-karsi-intikam-6a8c12f0.webp"
+    },
+    {
+      "id": "adn-bamcle-benim-terimle-onun-serveti",
+      "type": "series",
+      "name": "Benim Terimle, Onun Serveti",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/606f7f11b7aa2abdf46b655ae61417ab/vertical.webp"
+    },
+    {
+      "id": "adn-great-my-brother-s-contract-girlfriend-is-my-mermaid-bride-31001722078",
+      "type": "series",
+      "name": "My Brother's Contract Girlfriend is My Mermaid Bride",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-BM0lcy6MFk.jpg"
+    },
+    {
+      "id": "adn-full-nisanlim-eserimi-caldi-netshort-11524",
+      "type": "series",
+      "name": "Nişanlım Eserimi Çaldı",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/b569f630ee14c8115c9a861f9a7143b3.webp"
+    },
+    {
+      "id": "adn-mini-2890251_altyazi_anne-diye-seslendi",
+      "type": "series",
+      "name": "Anne Diye Seslendi",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/a49de1cb305c8fc35ed284a62277c05528bf4f6406036ed5540e4a1b1e3d48d9.webp"
+    },
+    {
+      "id": "adn-any-184779136",
+      "type": "series",
+      "name": "Renascida: rejeitei meu Alfa",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/184779136/tr/renascida-rejeitei-meu-alfa-ffa33515.webp"
+    },
+    {
+      "id": "adn-bamcle-benim-atesli-dusmus-tanrim-bir-hindi",
+      "type": "series",
+      "name": "Benim Ateşli Düşmüş Tanrım Bir Hindi",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
         "Original",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
+        "Romantik",
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9367d319221fb7011d134a202af5c6cd/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/1667a33859fbf709460d49fc439db152/vertical.webp"
     },
     {
-      "id": "adn-great-the-holy-joy-king-31000529941",
+      "id": "adn-great-the-knockout-odd-job-worker-31000529944",
       "type": "series",
-      "name": "The Holy Joy King",
+      "name": "The Knockout Odd-job Worker",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202305/cover-DbRFZ8YkxC.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202306/cover-Yul4i4oPJJ.jpg"
     },
     {
-      "id": "adn-bamcle-olu-sanilan-mirasci",
+      "id": "adn-full-nankor-nisanli-netshort-11523",
       "type": "series",
-      "name": "Ölü Sanılan Mirasçı",
+      "name": "Nankör Nişanlı",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/e6733dbd52bdbe1ae217702f4f11d4f5.webp"
+    },
+    {
+      "id": "adn-mini-2890192_altyazi_kocam-beni-sakladi",
+      "type": "series",
+      "name": "Kocam Beni Sakladı",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/a84ee85bd4bc2fae56434a1b841330306ade577014effec461ad1ab46141802e.webp"
+    },
+    {
+      "id": "adn-any-211587561",
+      "type": "series",
+      "name": "Altı ejder doğurdum kraliçe oldum",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/211587561/tr/alti-ejder-dogurdum-kralice-oldum-ad2b9ebe.webp"
+    },
+    {
+      "id": "adn-bamcle-bayan-swan-bana-sevgiyi-ogret",
+      "type": "series",
+      "name": "Bayan Swan, Bana Sevgiyi Öğret",
       "genres": [
         "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
         "Eng Lang",
-        "Original",
+        "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f740e9cb7f7473148b19f633fbfb3206/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/2a449295bfa74d4c82f89d3a6c6bde30/vertical.webp"
     },
     {
-      "id": "adn-great-beauty-is-hers-to-define-31002007328",
+      "id": "adn-great-eng-dub-the-student-who-built-a-war-machine-31001350435",
       "type": "series",
-      "name": "Beauty Is Hers to Define",
+      "name": "[ENG DUB] The Student Who Built a War Machine",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-fr6pJ3KOxv.jpg"
-    },
-    {
-      "id": "adn-bamcle-ejderha-tahtina-donus",
-      "type": "series",
-      "name": "Ejderha Tahtına Dönüş",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ca9fb2f19e8aceff1feafc9d49a50f8b/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-donna-seat-he-gave-away-31001829946",
-      "type": "series",
-      "name": "The Donna Seat He Gave Away",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-p0sE1Py26y.jpg"
-    },
-    {
-      "id": "adn-bamcle-aileme-dokunan-yanacak",
-      "type": "series",
-      "name": "Aileme Dokunan Yanacak",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/21f4962c3c8c4309f7044de90b36e9c7/vertical.webp"
+      "poster": "https://acf.goodshort.com/videobook/202604/cover-qEJ92xjj62.jpg"
     },
     {
-      "id": "adn-great-returning-with-the-elf-heir-after-betrayal-31001845356",
+      "id": "adn-full-amcasiyla-evlendim-netshort-11522",
       "type": "series",
-      "name": "Returning with the Elf Heir After Betrayal",
+      "name": "Amcasıyla Evlendim",
       "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
+        "FullDrama"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-TdCt2L4GKF.jpg"
+      "poster": "https://fulldrama.xyz/assets/cache_img/dbdf19881299fb4e3f449476e9f3ade5.webp"
     },
     {
-      "id": "adn-bamcle-ceo-nun-olmeyi-reddeden-karisi",
+      "id": "adn-mini-2890130_altyazi_30-16",
       "type": "series",
-      "name": "CEO'nun Ölmeyi Reddeden Karısı",
+      "name": "Otuz Yılın Son Tanığı",
       "genres": [
-        "Bamcle",
-        "Eng Lang"
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/29204d24f685ed183dfa4775c7f3f4b0/vertical.webp"
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/d6e58d91fa23fb73f085a5e546b21471255fb9e30b5d00dfb397ab5b73fdf927.webp"
     },
     {
-      "id": "adn-great-crash-crush-cash-31001237110",
+      "id": "adn-any-200762127",
       "type": "series",
-      "name": "Crash, Crush, Cash",
+      "name": "Gizli milyoner ile kör evlilik",
       "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
+        "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202512/cover-PhSCTa8AX6.jpg"
+      "poster": "https://media1.anyshort.net/200762127/tr/gizli-milyoner-ile-kor-evlilik-52ff27d2.webp"
     },
     {
-      "id": "adn-bamcle-ares-in-donusu",
+      "id": "adn-bamcle-bambu-ormaninda-saklanan-kralice",
       "type": "series",
-      "name": "Ares'in Dönüşü",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5d8116f5928c1585f7861c30716e1219/vertical.webp"
-    },
-    {
-      "id": "adn-great-eng-dub-the-engagement-ended-the-legend-began-31001278494",
-      "type": "series",
-      "name": "[ENG DUB] The Engagement Ended, The Legend Began",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202601/cover-XgXAjC1qtu.jpg"
-    },
-    {
-      "id": "adn-bamcle-milyarder-mirasciyi-asagiladilar",
-      "type": "series",
-      "name": "Milyarder Mirasçıyı Aşağıladılar",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3f79169a5e559a915cc26837ff4ac37e/vertical.webp"
-    },
-    {
-      "id": "adn-great-vengeance-runs-deep-no-forgiveness-only-fire-31001275098",
-      "type": "series",
-      "name": "Vengeance Runs Deep: No Forgiveness, Only Fire",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202601/cover-uW8mxL2DKf.jpg"
-    },
-    {
-      "id": "adn-bamcle-yarisci-uvey-kardesim-ve-aramizdaki-tehlikeli-ates",
-      "type": "series",
-      "name": "Yarışçı Üvey Kardeşim ve Aramızdaki Tehlikeli Ateş",
+      "name": "Bambu Ormanında Saklanan Kraliçe",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -195,126 +276,12 @@
         "Eng Lang",
         "Original",
         "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e529339551d9b838a37bbcc15098b081/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-abandoned-bride-strikes-back-31001920518",
-      "type": "series",
-      "name": "The Abandoned Bride Strikes Back",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-ynZOj5etR5.jpg"
-    },
-    {
-      "id": "adn-bamcle-patronice-geri-donuyor",
-      "type": "series",
-      "name": "Patroniçe Geri Dönüyor",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
         "Aile",
-        "Fantastik"
+        "Fantastik",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/99b35dd4ea392475d4fce9343983591f/vertical.webp"
-    },
-    {
-      "id": "adn-great-mask-and-vengeance-31001451099",
-      "type": "series",
-      "name": "Mask and Vengeance",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202606/cover-yU4q4Wailw.jpg"
-    },
-    {
-      "id": "adn-bamcle-yilan-klani-lideriyle-evlendim-ork-sevgilim-cok-pisman",
-      "type": "series",
-      "name": "Yılan Klanı Lideriyle Evlendim, Ork Sevgilim Çok Pişman",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/74b70c1d0be287334e4b6e3730c8dfd9/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-m-the-nanny-every-dragon-baby-wants-31001955986",
-      "type": "series",
-      "name": "I’m The Nanny Every Dragon Baby Wants",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-CO2xmCADwf.jpg"
-    },
-    {
-      "id": "adn-bamcle-evrim-ve-hayatta-kalma-mucadelesi",
-      "type": "series",
-      "name": "Evrim ve Hayatta Kalma Mücadelesi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c4784032941b3f2928b1a38790c103c8/vertical.webp"
-    },
-    {
-      "id": "adn-great-blood-and-bones-of-the-disowned-duchess-31001671573",
-      "type": "series",
-      "name": "Blood and Bones of the Disowned Duchess",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-ILxB9AdeqO.jpg"
-    },
-    {
-      "id": "adn-bamcle-beni-olume-birakanlar",
-      "type": "series",
-      "name": "Beni Ölüme Bırakanlar",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/98e2431aeecbb37477126250fb15358b/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-comments-said-he-loved-me-31001291609",
-      "type": "series",
-      "name": "The Comments Said He Loved Me",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202602/cover-3Au0NLXdYO.jpg"
+      "poster": "https://api.bamcle.com/poster/9bfc46bcfa7b3d3a68f7c4d50747bca8/vertical.webp"
     }
   ]
 }

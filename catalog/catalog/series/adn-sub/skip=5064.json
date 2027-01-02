@@ -1,9 +1,78 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-hesap-sorucu-varis",
+      "id": "adn-bamcle-rontgen-gorusum-beni-zengin-etti",
       "type": "series",
-      "name": "Hesap Sorucu Varis",
+      "name": "Röntgen Görüşüm Beni Zengin Etti",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e65dbad5e34ae62be908af7e86dd5326/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bensiz-cildir-alfa",
+      "type": "series",
+      "name": "BENSİZ ÇILDIR, ALFA!",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Gerilim",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/aa1287b71ce2cca420cf5ae45ae7f2bd/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dostumun-babasiyla-evlendim",
+      "type": "series",
+      "name": "Dostumun Babasıyla Evlendim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e47b676a7582daabbc8dd7ea88bbcfb7/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kirmizi-cizgide-ask",
+      "type": "series",
+      "name": "Kırmızı Çizgide Aşk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0c0a7ca12048a24208de0d7f69080540/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-eksik-gelen-para",
+      "type": "series",
+      "name": "Eksik Gelen Para",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -14,24 +83,254 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/eaf1dcb60de6802ed15b4eab68d1ccb1/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/4bb7ad5d8854b375cc7f6e9dc92b1cb0/vertical.webp"
     },
     {
-      "id": "adn-mini-2888268_altyazi_eski-tabut-siparisi-gizemi",
+      "id": "adn-mini-2887001_altyazi_never-reject-the-xxl-princess",
       "type": "series",
-      "name": "Eski tabut siparişi gizemi",
+      "name": "Büyük Beden Prensesi Asla Reddetme",
       "genres": [
         "MiniDiziİzle",
         "Türkçe Altyazı",
         "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/ec33941b76183510ab1c670e1db4f7fb07e35c82297ea4c9e9f582b2065732e1.webp"
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/b2281383ebb692130f2890719e5ce01b318e5483abbd26a6e3e73085288fc2a3.webp"
     },
     {
-      "id": "adn-bamcle-her-evlendigimde-sen",
+      "id": "adn-bamcle-hileli-kumar-masasi",
       "type": "series",
-      "name": "Her Evlendiğimde Sen",
+      "name": "Hileli Kumar Masası",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0cbc0f2f976fa10b5844c202a0aedd24/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886958_altyazi_she-saved-him-he-forgot",
+      "type": "series",
+      "name": "Onu Kurtardı, O Unuttu",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/b996262a340430c338d703d84449fa689fcb3da72f781eaea1b66cab35433484.webp"
+    },
+    {
+      "id": "adn-bamcle-hastaneye-sizan-patron",
+      "type": "series",
+      "name": "Hastaneye Sızan Patron",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/445ad5dbc1d2fd5aa45bdff146293bec/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886908_altyazi_kaderini-degistiren-opucuk",
+      "type": "series",
+      "name": "Kaderini değiştiren öpücük",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/19ded99bbc015abb3fff91226b3d525699e86e7224608028bbb64c4f83b769c0.webp"
+    },
+    {
+      "id": "adn-bamcle-hakkimi-geri-aldim",
+      "type": "series",
+      "name": "Hakkımı Geri Aldım",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/640ff93a55844a9bd819a24f0b7731ea/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886825_altyazi_onceki-hayatimdaki-kocam-2",
+      "type": "series",
+      "name": "Önceki hayatımdaki kocam",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/8182fd2d4255d90c1e8fcd395c7a4a139a417d1b00bbca7781d3cab69f2a4f5e.webp"
+    },
+    {
+      "id": "adn-bamcle-evlilik-sozlesmesini-imzalattim",
+      "type": "series",
+      "name": "Evlilik Sözleşmesini İmzalattım",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/75a26d7d6d4c53066d79481fc194d66b/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886787_altyazi_kara-ejderhanin-uyanisi",
+      "type": "series",
+      "name": "Kara Ejderhanın Uyanışı",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/8b3bfdf6bddf2a8ebffdb6845f15bdf041f4704263cb1e89a3e5876e35ae2b13-688x1024.webp"
+    },
+    {
+      "id": "adn-mini-2886750_altyazi_hepsi-yasayacak",
+      "type": "series",
+      "name": "Hepsi Yaşayacak",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/0b129fa683ff373631c215b96dac9a6b55d74e0834fe46140e5a057121227e7b.webp"
+    },
+    {
+      "id": "adn-bamcle-bos-arazi-altin-oldu",
+      "type": "series",
+      "name": "Boş Arazi Altın Oldu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6dd446f2edca59e6a8419967c2f26676/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886714_altyazi_issiz-adada-7-kadin-ve-1-adam-2",
+      "type": "series",
+      "name": "Issız adada 7 kadın ve 1 adam",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/f7fe354cb7b5f60169afc7360a8c1afe54a537b5a78d39524986c1e0344fba67-1.webp"
+    },
+    {
+      "id": "adn-bamcle-bella-nin-intikami",
+      "type": "series",
+      "name": "Bella'nın İntikamı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/544b570568a6c6f60e9af2b5ff9cdcf3/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886679_altyazi_issiz-adada-7-kadin-ve-1-adam",
+      "type": "series",
+      "name": "Issız adada 7 kadın ve 1 adam",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/f7fe354cb7b5f60169afc7360a8c1afe54a537b5a78d39524986c1e0344fba67.webp"
+    },
+    {
+      "id": "adn-mini-2886638_altyazi_sinif-arkadasinin-annesine-asik-oldu-2",
+      "type": "series",
+      "name": "Sınıf Arkadaşının Annesine Aşık Oldu",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/743f8c511702367b562eaebbdbb9c6ff6c784fbe66eab52a121ad79f952778d3-1.webp"
+    },
+    {
+      "id": "adn-bamcle-annemi-zehirden-kurtardim",
+      "type": "series",
+      "name": "Annemi Zehirden Kurtardım",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/99b6f7d547fbbfb1042f68a6b2a2bfd1/vertical.webp"
+    },
+    {
+      "id": "adn-mini-2886597_altyazi_sinif-arkadasinin-annesine-asik-oldu",
+      "type": "series",
+      "name": "Sınıf Arkadaşının Annesine Aşık Oldu",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/743f8c511702367b562eaebbdbb9c6ff6c784fbe66eab52a121ad79f952778d3.webp"
+    },
+    {
+      "id": "adn-mini-2886560_altyazi_the-wild-assistant-taming-the-heir",
+      "type": "series",
+      "name": "Hırçın Asistan ve İnatçı Varis",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/ad53cc49d9e0449e4d91b02241673eb71e869394b7ec57c8fa3a85b29c823eda.webp"
+    },
+    {
+      "id": "adn-bamcle-ailem-beni-oldurdu",
+      "type": "series",
+      "name": "Ailem Beni Öldürdü",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -41,301 +340,7 @@
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/239bc6b122c39851c1b119e5782a86ba/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2888214_altyazi_noelde-beni-olume-terk-ettiler",
-      "type": "series",
-      "name": "Noel’de Beni Ölüme Terk Ettiler",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/a2ee2b24949dbf9c3bd98c4da063d5e3daadf72cabe60ca6d9cf718e5ef92efc.webp"
-    },
-    {
-      "id": "adn-bamcle-hanedanlarin-kader-borcu",
-      "type": "series",
-      "name": "Hanedanların Kader Borcu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0a3e2b42c4676ed835c2ea7b5a294e79/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2888152_altyazi_the-invisible-wifes-revenge",
-      "type": "series",
-      "name": "Görünmez Eşin İntikamı",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/189d952dca7526e9e18d676d3b14093ad30cc4c8cf6073e7199881f8b876696e.webp"
-    },
-    {
-      "id": "adn-bamcle-guvenlik-kelimesi-ask",
-      "type": "series",
-      "name": "Güvenlik Kelimesi Aşk",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Gerilim",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/dc137ecbc4a055ec4667159e589787fc/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2888099_altyazi_the-pharaohs-doomed-bride",
-      "type": "series",
-      "name": "Firavunun Lanetli Gelini",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/4fdbe907a54593b198dd5cfcddf61cce6e3d92a480df8490a3c76864884fcd17.webp"
-    },
-    {
-      "id": "adn-bamcle-gec-kaldin-kaptan",
-      "type": "series",
-      "name": "Geç Kaldın Kaptan",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/701ab7cd6135e38448e6a9fc4f0302e5/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2888057_altyazi_tek-bir-lambayla-cin-kraliyla-evlendim",
-      "type": "series",
-      "name": "Tek Bir Lambayla Cin Kralıyla Evlendim",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/b8fe894795e61273e831410eb91b35354556c1cd08198264b9f36e4243c2d304.webp"
-    },
-    {
-      "id": "adn-bamcle-farelerle-katil-avi",
-      "type": "series",
-      "name": "Farelerle Katil Avı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ed05ab3a4bb63071d51aef85d0b6bfba/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2887995_altyazi_mafya-babasi-ve-kucuk-melek",
-      "type": "series",
-      "name": "Mafya Babası ve Küçük Melek",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/712ccca29eb05630c49d8d14ea99da8d7ac6877ad9005732ab8fbab95af4dc7a.webp"
-    },
-    {
-      "id": "adn-bamcle-evden-atildim-adam-oldum",
-      "type": "series",
-      "name": "Evden Atıldım Adam Oldum",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e59c94db794d61d1381c007b7ac3f479/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2887913_altyazi_ten-years-of-secret-love-2",
-      "type": "series",
-      "name": "On yıllık gizli aşk tamamlandı",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/374291a18d95a4b9906146fdde50b9a40bb52d5e623b810d03cf493286b9d17f.webp"
-    },
-    {
-      "id": "adn-bamcle-dahi-kizin-intikam-plani-dublajli",
-      "type": "series",
-      "name": "Dahi Kızın İntikam Planı(Dublajlı)",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Turkish Dub",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b58bdfecf92462e14b0a9f3a6bebdfdf/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2887871_altyazi_beyaz-kurdun-intikami",
-      "type": "series",
-      "name": "Beyaz kurdun intikamı",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/ca0cc2a571864c54f24a232ded62a58f40c28681761aa029487adc5bbde1dd45.webp"
-    },
-    {
-      "id": "adn-mini-2887747_altyazi_mikrofona-geri-dondu",
-      "type": "series",
-      "name": "Mikrofona Geri Döndü",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/b4eaeb6d830b3782f5a058a94ea388719406f14f751711ad6b29d368169996ec.webp"
-    },
-    {
-      "id": "adn-bamcle-bir-gunde-copten-milyarder-kizina",
-      "type": "series",
-      "name": "Bir Günde Çöpten Milyarder Kızına",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d8efbcbbe2be1d6e7bc69aee72d375c8/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2887709_altyazi_on-dokuz-dakikada-bitti",
-      "type": "series",
-      "name": "On Dokuz Dakikada Bitti",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/4c4a2851ef83c6c5d36884271ef56a16d013633adac30b3c7c2d4366f3aed6a7.webp"
-    },
-    {
-      "id": "adn-mini-2887640_altyazi_his-fake-girlfriend-called-the-winning-play-2",
-      "type": "series",
-      "name": "Sahte Sevgilinin Kazandıran Hamlesi",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/0065fc421f8edd8b56c63f4853ac8c6e770b9c123ed36b9a1bb1fc111e835556.webp"
-    },
-    {
-      "id": "adn-mini-2887598_altyazi_the-runaway-bride-is-my-sworn-knight-2",
-      "type": "series",
-      "name": "Kaçak Gelin Benim Yeminli Şövalyem",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/59b475dd1702e0823475743e83b747bf5c099619b566654f73fb87293e707640.webp"
-    },
-    {
-      "id": "adn-bamcle-babasini-kral-yapan-kucuk-prenses",
-      "type": "series",
-      "name": "BABASINI KRAL YAPAN KÜÇÜK PRENSES",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/af55e5939f5da240c0957501ef490cdf/vertical.webp"
-    },
-    {
-      "id": "adn-mini-2887556_altyazi_the-heaviest-girl-owns-this-camp-2",
-      "type": "series",
-      "name": "The Heaviest Girl Owns This Camp",
-      "genres": [
-        "MiniDiziİzle",
-        "Türkçe Altyazı",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/b5d489fee3154bca27026ef3020ae3a642cbd506adbb066ea5d2fdded8a69f84.webp"
-    },
-    {
-      "id": "adn-bamcle-atesi-dokunusu-acligi",
-      "type": "series",
-      "name": "Ateşi, Dokunuşu, Açlığı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/49a23e1eb12a0fc62cdef09c23b1a8c3/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/618b901db9e3383f88370fae7537487e/vertical.webp"
     }
   ]
 }
