@@ -1,321 +1,389 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-efsane-baba-geri-dondu",
+      "id": "adn-net-hesap-burada-kesilir-2135223001848238081",
       "type": "series",
-      "name": "Efsane Baba Geri Döndü",
+      "name": "Hesap Burada Kesilir",
       "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/09cc0292d3b0b5bc0ff8ecc636669211/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-beni-kovmanin-bedeli",
-      "type": "series",
-      "name": "Beni Kovmanın Bedeli",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1660f7442e85722f1ad7768e6b6e552c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yeni-milyarder-anne-ve-kiz",
-      "type": "series",
-      "name": "Yeni Milyarder: Anne ve Kız",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/bfc0e86780beef5ff3352d056cba74da/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-terk-edilen-koca-gizli-kraldi",
-      "type": "series",
-      "name": "Terk Edilen Koca, Gizli Kraldı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
         "Gizem",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a82de676d9a81ffda1faef7cbe67c075/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-dogustan-yetenek-asi-yakup",
-      "type": "series",
-      "name": "Doğuştan Yetenek, Asi Yakup",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c9e172576a838beb9e0366e6c7f446b9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-intikam-vurusu",
-      "type": "series",
-      "name": "İntikam Vuruşu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ecc914e7bcecb5d47f4ca86b765434eb/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-annem-gizli-patron-cikarsa",
-      "type": "series",
-      "name": "Annem Gizli Patron Çıkarsa",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1c110a0da645a07885fbf562be25d57f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-muhtesem-imparator",
-      "type": "series",
-      "name": "Muhteşem İmparator",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3885e800e25bf1f09ad7b9f0e1610379/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-varisin-intikami",
-      "type": "series",
-      "name": "Varisin İntikamı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0b812d1a880c1d2fc47f7bd6485de6e4/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-gizli-ejder-sarayi-nin-efendisi",
-      "type": "series",
-      "name": "Gizli Ejder Sarayı'nın Efendisi",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0a0580c8114e9dea1e104da5c7423f42/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ejderhalarin-savasi",
-      "type": "series",
-      "name": "Ejderhaların Savaşı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c364777eee9cafbf0e33ee0dec829826/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-tempest-mech-krali",
-      "type": "series",
-      "name": "Tempest: Mech Kralı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Gizem"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/65c0c134f1e9cb7ff406e06e1041b084/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-elli-yasindaki-usta",
-      "type": "series",
-      "name": "Elli Yaşındaki Usta",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Gizem",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c1c71b8b885a3ff939bc0443960c5202/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-efsane-baba-geri-dondu",
-      "type": "series",
-      "name": "Efsane Baba Geri Döndü",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/32bc3fbf06e3a7524ce18824ba7d3802/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-olumlegeleniktidar",
-      "type": "series",
-      "name": "ÖlümleGelenİktidar",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/67a2395e8230af2573e1688e84dff7bf/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-uc-yillik-bos-umut",
-      "type": "series",
-      "name": "Üç Yıllık Boş Umut",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/18e33d188a28743777b934448d1a74c6/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-buz-devri-ndeki-guvenli-siginagim",
-      "type": "series",
-      "name": "Buz Devri'ndeki Güvenli Sığınağım",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "İntikam",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/08432154d758de36c045061ec8f11885/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-hapisten-cikinca-herkesi-sasirtacak",
-      "type": "series",
-      "name": "Hapisten Çıkınca, Herkesi Şaşırtacak",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a4874468caf93fbc50a2905007465892/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sessiz-olun-patronunuz-konusuyor",
-      "type": "series",
-      "name": "Sessiz Olun! Patronunuz Konuşuyor",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Gizem"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/cebf57d7d234c31773b9133cef742c21/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sokaklardan-gelen-kahraman",
-      "type": "series",
-      "name": "Sokaklardan Gelen Kahraman",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b5cdb7319ffe36bf58c3ada84cb59843/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ben-gittikten-sonra",
-      "type": "series",
-      "name": "Ben Gittikten Sonra",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b65b9ef31fb99d6ee12dca5033fea4fe/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublaj-ejderha-kralicesinin-yeniden-dogusu",
-      "type": "series",
-      "name": "Ejderha Kraliçesinin Yeniden Doğuşu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3fb2b742188fe853718df9d8e0e08154/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-sozlesmeyle-baslayan-ask",
-      "type": "series",
-      "name": "Sözleşmeyle Başlayan Aşk",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
         "İntikam"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b0ec179ad3ef906740a4c23e36856f84/vertical.webp"
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135222997821706241/c06b81eaa1b241558c10ea29e039cb60/2135767473707421698_composed.jpg~tplv-vod-noop.image"
     },
     {
-      "id": "adn-bamcle-ejderha-kralicesinin-yeniden-dogusu",
+      "id": "adn-net-d_C3_BC_C4_9F_C3_BCn-tuza_C4_9F_C4_B1-2135221720006025217",
       "type": "series",
-      "name": "Ejderha Kraliçesinin Yeniden Doğuşu",
+      "name": "Düğün Tuzağı",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135221716071768065/b14fe2e7707a4b39a5dfcebb48f26071/2135767471656411137_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-vesayet-tuza_C4_9F_C4_B1-2135221183416131586",
+      "type": "series",
+      "name": "Vesayet Tuzağı",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135221179540594690/c72c43e7058f4d34aa8af02e7ba46867/2135364818040393730_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-uzaktan-kumanda",
+      "type": "series",
+      "name": "Uzaktan Kumanda",
       "genres": [
         "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/395439a8fb3aa7ab9c6e5899ed89fbb6/vertical.webp"
+    },
+    {
+      "id": "adn-net-h_C4_B1rs_C4_B1z-damgas_C4_B1-2135217825351491586",
+      "type": "series",
+      "name": "Hırsız Damgası",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Aile",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135217820767117313/f6603d0b5af54939b4bd9d0b96f8d0dd/2135767493311598594_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-k_C4_B1smetten-tahta-2135216133922922497",
+      "type": "series",
+      "name": "Kısmetten Tahta",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135216130177409025/8f50499590214a9fb5b916be949545a9/2135364797777715201_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-bedel-odeten-anne",
+      "type": "series",
+      "name": "Bedel Ödeten Anne",
+      "genres": [
+        "Bamcle",
+        "İntikam",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f9711d8305712fa43f826c8003b862bf/vertical.webp"
+    },
+    {
+      "id": "adn-net-maskeli-koca-2135208101092573185",
+      "type": "series",
+      "name": "Maskeli Koca",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135208097078624258/797f70d0ae7c4fdbb65703b98ef8797f/2135367293539586049_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-miras_C3_A7_C4_B1-geri-d_C3_B6nd_C3_BC-2135259825882841090",
+      "type": "series",
+      "name": "Mirasçı Geri Döndü",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2135259821772423170/1798012005700-9074408594032967-3比4jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-g_C3_B6lge-varis-2135259287799762946",
+      "type": "series",
+      "name": "Gölge Varis",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135259287250309121/a5eccb47f8e94130b22b27bf7f39f445/2135772505198694402_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-beni-hizmet_C3_A7i-sand_C4_B1lar-2135258677268496386",
+      "type": "series",
+      "name": "Beni Hizmetçi Sandılar",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135258669769080834/10959a789d8f447f9e61cd8c4869ecc0/2135770008782508035_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-olimpiyat-kazasi",
+      "type": "series",
+      "name": "Olimpiyat Kazası",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/9baf2cb140c0c4eafda38bd4bf74c5e5/vertical.webp"
+    },
+    {
+      "id": "adn-net-kilit-oy-bende-2135256025155538946",
+      "type": "series",
+      "name": "Kilit Oy Bende",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135256021405831170/317d69287c3643bf87a53a5549b19fa0/2135772505102229506_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-maskeli-_C5_9Fampiyon-2135255534254211074",
+      "type": "series",
+      "name": "Maskeli Şampiyon",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135255529405595649/4542664be7b240a4b3a270ea7e01cace/2135772484554334209_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-cehennem-atesi-alfa",
+      "type": "series",
+      "name": "Cehennem Ateşi Alfa",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Gizem",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5ceca29ac76b27c30a0ebd2ae114c706/vertical.webp"
+    },
+    {
+      "id": "adn-net-mafya-babas_C4_B1-kap_C4_B1mda-2135255125603168257",
+      "type": "series",
+      "name": "Mafya Babası Kapımda",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135255121756991490/e70d02dd0aca425c83dcf2c0aa53134e/2135772505160945665_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-eski-kocam_C4_B1n-patronu-2135251486067150850",
+      "type": "series",
+      "name": "Eski Kocamın Patronu",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135251482195808257/c564bdae9cd941a79e91eee0c2480854/2135772483572867074_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-alay-ettikleri-patron-2135251009350950914",
+      "type": "series",
+      "name": "Alay Ettikleri Patron",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2135251002862362625/1798103472280-5237447320090749-3比4jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-zimmet-tuza_C4_9F_C4_B1-2135238934725701633",
+      "type": "series",
+      "name": "Zimmet Tuzağı",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135238930674003969/0c7a7fe4c3f14babbd81d57fdf459562/2135367315098308609_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-gazap-ejderinin-yukselisi",
+      "type": "series",
+      "name": "Gazap Ejderinin Yükselişi​",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e0a9b1ae608856298925e00e0bc7abf3/vertical.webp"
+    },
+    {
+      "id": "adn-net-kanl_C4_B1-ay_C4_B1n-bedeli-2135238425268740097",
+      "type": "series",
+      "name": "Kanlı Ayın Bedeli",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Gizem",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2135238421187682305/1798081915661-6530858493551301-3比4jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-net-sesimi-geri-ald_C4_B1m-2135235086342725634",
+      "type": "series",
+      "name": "Sesimi Geri Aldım",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "Yeniden Doğuş",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135235082186170369/071daa95bc884d8ea7bba18271f90fea/2135767472759513089_composed.jpg~tplv-vod-noop.image"
+    },
+    {
+      "id": "adn-bamcle-kanla-kirilan-muhur",
+      "type": "series",
+      "name": "Kanla Kırılan Mühür",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
         "İntikam",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/520ec459523008fc55da884197150d00/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/103c266d61bd1d8aeebeeaa1d0f7e72b/vertical.webp"
+    },
+    {
+      "id": "adn-net-ni_C5_9Fan_C4_B1mda-hesapla_C5_9Fma-2135232206747512834",
+      "type": "series",
+      "name": "Nişanımda Hesaplaşma",
+      "genres": [
+        "NetShort",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Multi Lang",
+        "Original",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/ai_poster/2135232202611929090/2ea207843dee48f7aa11421e8a5bc45f/2135364818707292162_composed.jpg~tplv-vod-noop.image"
     }
   ]
 }

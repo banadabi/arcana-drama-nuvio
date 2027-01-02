@@ -1,164 +1,264 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-agabeyimin-sahte-sevgilisi",
+      "id": "adn-mini-2888656_altyazi_resifin-incisi",
       "type": "series",
-      "name": "Ağabeyimin Sahte Sevgilisi",
+      "name": "Resifin İncisi",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/21b0e7ea2e9dc824520f17d8c9226f414f98456b435423b97635c9f570fc344c.webp"
+    },
+    {
+      "id": "adn-any-213695241",
+      "type": "series",
+      "name": "Saçma rüya bitti, hayatım onunla",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/213695241/tr/sacma-ruya-bitti-hayatim-onunla-ffaf557b.webp"
+    },
+    {
+      "id": "adn-bamcle-kayinbiraderimle-olumcul-iliski",
+      "type": "series",
+      "name": "Kayınbiraderimle Ölümcül İlişki",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f8250b747be5c1656bb6ae4904735edb/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-lion-queen-who-hears-every-thought-31001389983",
+      "type": "series",
+      "name": "[ENG DUB] Lion Queen Who Hears Every Thought",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-oP1Ai3vETX.jpg"
+    },
+    {
+      "id": "adn-full-olu-kocamin-laneti-netshort-11322",
+      "type": "series",
+      "name": "Ölü Kocamın Laneti",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/0979a3b8d4e894698c96af0cc89b2b42.webp"
+    },
+    {
+      "id": "adn-mini-2888595_altyazi_the-tide-brought-us-lily",
+      "type": "series",
+      "name": "Dalgalar Lily’yi Getirdi",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/e796cf97fbed5763c5bcfba16574ba05460ef4b88bce9117078da1af095ec532.webp"
+    },
+    {
+      "id": "adn-any-199126625",
+      "type": "series",
+      "name": "Tekrar açan bahar çiçekleri",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/199126625/tr/morta-para-se-vingar-0ac3e005.webp"
+    },
+    {
+      "id": "adn-bamcle-kara-kart-hesaplasma",
+      "type": "series",
+      "name": "Kara Kart: Hesaplaşma",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aksiyon",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e123a13d2393bebc89002db58db88f40/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-switched-daughters-31001371624",
+      "type": "series",
+      "name": "[ENG DUB] Switched Daughters",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202604/cover-dSaOTUaj5W.jpg"
+    },
+    {
+      "id": "adn-full-arka-koltuk-gunahi-netshort-11321",
+      "type": "series",
+      "name": "Arka Koltuk Günahı",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/ee0efaf8a8619147b34920441517fb48.webp"
+    },
+    {
+      "id": "adn-mini-2888553_altyazi_under-the-fur",
+      "type": "series",
+      "name": "Kürkün Altında",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/86e7de7d454d70962694f793c52f363d0f8f83b488fd777998677afc315b476e.webp"
+    },
+    {
+      "id": "adn-any-191794177",
+      "type": "series",
+      "name": "Mafya kocam benim İtalyanca konuştuğumu bilmiyor",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/191794177/tr/mafya-kocam-benim-italyanca-konustugumu-bilmiyor-2d851a9e.webp"
+    },
+    {
+      "id": "adn-bamcle-kantinde-hesaplasma",
+      "type": "series",
+      "name": "Kantinde Hesaplaşma",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c77ca099aebb224ec73c3f4275b4d9af/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-cursed-alpha-s-only-touch-31001882960",
-      "type": "series",
-      "name": "The Cursed Alpha's Only Touch",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-dnfzUTYGDj.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-ucakta-hesaplasma",
-      "type": "series",
-      "name": "(Dublajlı) Uçakta Hesaplaşma",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0668bba794a75a10dc7fe35d75f78d33/vertical.webp"
-    },
-    {
-      "id": "adn-great-stealing-his-heirs-31001677516",
-      "type": "series",
-      "name": "Stealing His Heirs",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-BPJB1s7ghs.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-tahti-sarsan-prens",
-      "type": "series",
-      "name": "(Dublajlı) Tahtı Sarsan Prens",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c5978090cdd4e8c13482ea65bc3c4693/vertical.webp"
-    },
-    {
-      "id": "adn-great-he-s-poor-or-is-he-31001362258",
-      "type": "series",
-      "name": "He's Poor... Or Is He?",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-ixSwxPTqpd.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-ruzg-ri-biraktim-kaderi-yazdim",
-      "type": "series",
-      "name": "(Dublajlı) Rüzgârı Bıraktım, Kaderi Yazdım",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Aksiyon"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5b7816f568fc0a9389f3dcd01065f897/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-last-of-99-goodbyes-2-31001406704",
-      "type": "series",
-      "name": "The Last of 99 Goodbyes 2",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202605/cover-NaTExA0ux2.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-kurtsuz-sanilan-kralice",
-      "type": "series",
-      "name": "(Dublajlı) Kurtsuz Sanılan Kraliçe",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Gerilim",
-        "İntikam",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/af68643668ea1c77f68dfbe161a75ef1/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-cropped-out-girl-31001922810",
-      "type": "series",
-      "name": "The Cropped-Out Girl",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-RUmDZlcXXj.jpg"
-    },
-    {
-      "id": "adn-bamcle-dublajli-kocama-inanmadim",
-      "type": "series",
-      "name": "(Dublajlı) Kocama İnanmadım",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
+        "Original",
         "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0ecc55994b30425dd310f1d55e6a80b7/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/53004edc566f431747fb520ad34d0e7f/vertical.webp"
     },
     {
-      "id": "adn-great-twin-fates-the-price-of-a-gift-31001725630",
+      "id": "adn-great-the-burden-and-last-fae-king-31001935749",
       "type": "series",
-      "name": "Twin Fates: The Price of a Gift",
+      "name": "The Burden and Last Fae King",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-WZYbXAKpor.jpg"
+    },
+    {
+      "id": "adn-full-kanimin-bedeli-netshort-11320",
+      "type": "series",
+      "name": "Kanımın Bedeli",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/bbad316525057d21dda686e2ca3b39ed.webp"
+    },
+    {
+      "id": "adn-mini-2888511_altyazi_the-lost-heiress-who-commands-the-storm",
+      "type": "series",
+      "name": "Fırtınaya Hükmeden Kayıp Varis",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/7492e08a95fe3d1e40ca32daf1b6b7428b663ad2481e11ce5e8f3370ccdc3b03.webp"
+    },
+    {
+      "id": "adn-any-206665859",
+      "type": "series",
+      "name": "Eşlerimle Viking kralı oldum",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/206665859/tr/eslerimle-viking-krali-oldum-ffbe25ee.webp"
+    },
+    {
+      "id": "adn-bamcle-kanatsiz-tanri",
+      "type": "series",
+      "name": "Kanatsız Tanrı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/086a82bdb51df627108eb806e766da63/vertical.webp"
+    },
+    {
+      "id": "adn-great-ice-dragon-s-thoughts-drive-her-husbands-obsessed-31001748088",
+      "type": "series",
+      "name": "Ice Dragon's Thoughts Drive Her Husbands Obsessed",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-byEnr32Eed.png"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-4gAf77XGXd.jpg"
     },
     {
-      "id": "adn-bamcle-dokuz-kuyruklu-tilkiyle-ask-oyunu",
+      "id": "adn-full-dublajli-sanal-sevgilim-uvey-kardesim-netshort-11319",
       "type": "series",
-      "name": "Dokuz Kuyruklu Tilkiyle Aşk Oyunu",
+      "name": "(Dublajlı) Sanal Sevgilim Üvey Kardeşim",
+      "genres": [
+        "FullDrama",
+        "Türkçe Dublaj",
+        "Turkish Dub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/7181679a50e6be7d8f9318d93ff8105c.webp"
+    },
+    {
+      "id": "adn-mini-2888446_altyazi_yetiskinlerin-olgun-asklari",
+      "type": "series",
+      "name": "Yetişkinlerin olgun aşkları",
+      "genres": [
+        "MiniDiziİzle",
+        "Türkçe Altyazı",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://minidiziizle.com/wp-content/uploads/2026/12/c8bcd5a06e21e17579cbc964ccb2b46bb26107f9fb5ad369172a0863e72f2787.webp"
+    },
+    {
+      "id": "adn-any-172578303",
+      "type": "series",
+      "name": "Bekçi Issız Adada Yeniden Doğdu",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/172578303/tr/bekci-issiz-adada-yeniden-dogdu-827d8e61.webp"
+    },
+    {
+      "id": "adn-bamcle-kafesteki-gelin",
+      "type": "series",
+      "name": "Kafesteki Gelin",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -166,155 +266,22 @@
         "Eng Lang",
         "Original",
         "Romantik",
-        "Aile",
-        "Fantastik"
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/584a763e0bc350da74ce0c6e2fbc2a32/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/534d648518516e0476695f5c2a4e6793/vertical.webp"
     },
     {
-      "id": "adn-great-dine-my-vampire-lord-31001945931",
+      "id": "adn-great-mech-fortress-rise-of-the-doomsday-king-31001338226",
       "type": "series",
-      "name": "Dine, My Vampire Lord",
+      "name": "Mech Fortress: Rise of the Doomsday King",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-bNwjcMToD0.jpg"
-    },
-    {
-      "id": "adn-bamcle-vampir-kizin-kan-avi",
-      "type": "series",
-      "name": "Vampir Kızın Kan Avı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/680901950412130c2d5d72d435ced83b/vertical.webp"
-    },
-    {
-      "id": "adn-great-dr-lucifer-31001282910",
-      "type": "series",
-      "name": "Dr. Lucifer",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202602/cover-jct1K04qnZ.jpg"
-    },
-    {
-      "id": "adn-bamcle-destegimi-cektim-coktuler",
-      "type": "series",
-      "name": "Desteğimi Çektim Çöktüler",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a0fd23f01894343fb953cccb76898736/vertical.webp"
-    },
-    {
-      "id": "adn-great-my-hearing-beat-the-odds-31001855470",
-      "type": "series",
-      "name": "My Hearing Beat the Odds",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Ah5voup4On.jpg"
-    },
-    {
-      "id": "adn-bamcle-borca-bagli-kralice",
-      "type": "series",
-      "name": "Borca Bağlı Kraliçe",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f0cc70a88d9cbdd2b8bc19f9647d42d5/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-gave-up-the-luna-position-2-31001700546",
-      "type": "series",
-      "name": "I Gave Up the Luna Position 2",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-ojXXoXC87h.png"
-    },
-    {
-      "id": "adn-bamcle-bize-yeni-bir-baba-lazim",
-      "type": "series",
-      "name": "Bize Yeni Bir Baba Lazım",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f7d938c35da40e5036fc3af320e0450f/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-so-called-deadbeat-s-underworld-vengeance-31001990009",
-      "type": "series",
-      "name": "The So-Called Deadbeat's Underworld Vengeance",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-PoYhhmZOUM.jpg"
-    },
-    {
-      "id": "adn-bamcle-kardesim-kazandigini-sandi",
-      "type": "series",
-      "name": "Kardeşim Kazandığını Sandı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b49af0b13902ae685c1faad2f5fbc997/vertical.webp"
-    },
-    {
-      "id": "adn-great-my-revenge-after-alpha-mate-chose-bastard-over-our-son-31001695042",
-      "type": "series",
-      "name": "My Revenge After Alpha Mate Chose Bastard Over Our Son",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-Ovd1nmvgFU.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-8YNTe4sCiJ.jpg"
     }
   ]
 }
