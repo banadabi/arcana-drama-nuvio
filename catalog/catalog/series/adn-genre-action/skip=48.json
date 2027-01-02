@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-gizli-ajan-kocam",
+      "type": "series",
+      "name": "Gizli Ajan Kocam",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aksiyon",
+        "Romantik",
+        "Gerilim",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a9923d502be36a4831713e3eb98d9ede/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-gizli-lider",
+      "type": "series",
+      "name": "(Dublajlı) Gizli Lider",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Aksiyon",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e73c8ed754752856d1c7786c21d44112/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-tahtakurusundan-dunya-fethine",
       "type": "series",
       "name": "TAHTAKURUSUNDAN DÜNYA FETHİNE",
@@ -328,36 +358,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d202a1bd517468f138bf08ab91bbfd24/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-ceo-baba-ve-gizli-ikizler",
-      "type": "series",
-      "name": "CEO Baba ve Gizli İkizler",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aksiyon",
-        "Aile",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0ee7ccbd92f9683b88a5aa9605a01436/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublajli-ask-para-ve-kung-fu",
-      "type": "series",
-      "name": "(Dublajlı) Aşk, Para ve Kung Fu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Aksiyon",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/026f06dc936a24d4d7ab02f653021bc1/vertical.webp"
     }
   ]
 }

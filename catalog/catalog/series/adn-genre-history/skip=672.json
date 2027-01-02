@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-veliahtin-sifacisi",
+      "type": "series",
+      "name": "Veliahtın Şifacısı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c1202dba02d99b0191e59022adf7b708/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-dublajli-intikam-pesinde",
       "type": "series",
       "name": "[Dublajlı]İntikam Peşinde",
@@ -326,25 +342,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/409c11578405b91c1f830653e8d6c5ab/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-aslan-prens-ve-kayip-tavsani",
-      "type": "series",
-      "name": "ASLAN PRENS VE KAYIP TAVŞANI",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/7077bf423ad8e9552f8bb60bad022354/vertical.webp"
     }
   ]
 }

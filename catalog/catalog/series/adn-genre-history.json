@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-surpriz-kahraman",
+      "type": "series",
+      "name": "Sürpriz Kahraman",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Original",
+        "İntikam",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/339351ab7fbfeac408e1092388107269/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-firavun-un-gercek-varisi",
       "type": "series",
       "name": "Firavun'un Gerçek Varisi",
@@ -357,20 +372,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/9d1139e80d3e040892af2109995d432f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-uzayli-kralin-bebek-fisildayicisi",
-      "type": "series",
-      "name": "Uzaylı Kralın Bebek Fısıldayıcısı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/cd7ff8e275e533dfd8f2938c93064954/vertical.webp"
     }
   ]
 }

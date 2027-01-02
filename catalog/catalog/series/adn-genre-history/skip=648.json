@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kurban-degilim",
+      "type": "series",
+      "name": "Kurban Değilim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/11985b607f800360f43f9d915d753588/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-onu-yuz-defa-yuzustu-birakti",
       "type": "series",
       "name": "Onu Yüz Defa Yüzüstü Bıraktı",
@@ -340,22 +356,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/0da6aa487e8fb14e89bf61c2576ea9e6/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-veliahtin-sifacisi",
-      "type": "series",
-      "name": "Veliahtın Şifacısı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c1202dba02d99b0191e59022adf7b708/vertical.webp"
     }
   ]
 }

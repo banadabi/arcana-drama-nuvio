@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-dilenciye-gelin",
+      "type": "series",
+      "name": "Dilenciye Gelin",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/29fb0805e3f16d793db8c8cb3f77f1fe/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-kaderin-imparatoricesi-degistirilen-varis",
       "type": "series",
       "name": "Kaderin İmparatoriçesi: Değiştirilen Varis",
@@ -335,23 +351,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/00904718f1463f4ade97a184c95af214/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tahti-calinan-hizmetci",
-      "type": "series",
-      "name": "Tahtı Çalınan Hizmetçi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/286c880e19f7b53b21c643a5e0a54a67/vertical.webp"
     }
   ]
 }

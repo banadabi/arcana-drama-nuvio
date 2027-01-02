@@ -1,357 +1,361 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-ejder-kralin-gelini-izle",
+      "id": "adn-vakti-yanlis-bebek-turkce-dublaj-izle",
       "type": "series",
-      "name": "Ejder Kralın Gelini​ İzle",
+      "name": "Yanlış Bebek (Türkçe Dublaj)",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Dram",
+        "Fantastik",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-VEJgChrFjd.jpg"
+    },
+    {
+      "id": "adn-vakti-kucumsedigi-kocasi-bir-elf-prensi-altyazili-izle",
+      "type": "series",
+      "name": "Küçümsediği Kocası Bir Elf Prensi",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Fantastik",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-6DFVmMcqN0.jpg"
+    },
+    {
+      "id": "adn-vakti-ben-gidince-tukendin-altyazili-izle",
+      "type": "series",
+      "name": "Ben Gidince Tükendin",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Gerilim",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-yHdB2cnZnc.jpg"
+    },
+    {
+      "id": "adn-vakti-bir-cocugu-kurtardi-milyarlar-kazandi-altyazili-izle",
+      "type": "series",
+      "name": "Bir Çocuğu Kurtardı, Milyarlar Kazandı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202609/cover-kj2PVSIGZV.jpg"
+    },
+    {
+      "id": "adn-vakti-nisan-oncesi-felaket-31001884422-turkce-dublaj-izle",
+      "type": "series",
+      "name": "Nişan Öncesi Felaket (Türkçe Dublaj)",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Dublaj",
+        "Dram",
+        "Gerilim",
+        "Turkish Dub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-RBMzopPv25.jpg"
+    },
+    {
+      "id": "adn-vakti-nisan-oncesi-felaket-31001875816-altyazili-izle",
+      "type": "series",
+      "name": "Nişan Öncesi Felaket",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-GTfzt8IiON.jpg"
+    },
+    {
+      "id": "adn-vakti-kayip-mirascinin-donusu-31001875086-altyazili-izle",
+      "type": "series",
+      "name": "Kayıp Mirasçının Dönüşü",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Gizem",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-xNaAZCkgLw.jpg"
+    },
+    {
+      "id": "adn-vakti-baskin-babacigin-uslu-kizi-31001874965-altyazili-izle",
+      "type": "series",
+      "name": "Baskın Babacığın Uslu Kızı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-3cqxO6slU2.jpg"
+    },
+    {
+      "id": "adn-vakti-tehlikeli-oyun-31001874771-altyazili-izle",
+      "type": "series",
+      "name": "Tehlikeli Oyun",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-uMvdwOgUz3.jpg"
+    },
+    {
+      "id": "adn-vakti-yalan-soyleyen-gelinlik-31001874758-altyazili-izle",
+      "type": "series",
+      "name": "Yalan Söyleyen Gelinlik",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-6QMnI1V47d.jpg"
+    },
+    {
+      "id": "adn-vakti-tamirci-cocuk-dogru-kadini-buluyor-turkce-dublaj-izle",
+      "type": "series",
+      "name": "Tamirci Çocuk Doğru Kadını Buluyor (Türkçe Dublaj)",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Dub",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-UARt6J9rIm.jpg"
+    },
+    {
+      "id": "adn-bamcle-son-noel-hediyesi-izle",
+      "type": "series",
+      "name": "Son Noel Hediyesi İzle",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
+        "Romantik",
         "Gerilim",
         "Turkish Sub",
-        "Original",
-        "Eng Lang"
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/06e10d12a11b7d85c339cfa0b0d47c50/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/a50ef4bc1a5eea44a28f647782ce3d4e/vertical.webp"
     },
     {
-      "id": "adn-great-jailed-bird-31000644003",
+      "id": "adn-vakti-don-un-kralicesi-olmak-icin-yer-degistirdi-altyazili-izle",
       "type": "series",
-      "name": "Jailed Bird",
+      "name": "Don&#039;un Kraliçesi Olmak İçin Yer Değiştirdi",
       "genres": [
-        "GreatDrama",
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
         "Gerilim",
-        "Eng Lang"
+        "Suç",
+        "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202311/cover-AtFnxOrRkJ.jpg"
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-S4cEzxKwPD.jpg"
     },
     {
-      "id": "adn-bamcle-iki-afacan-tek-gorev-anne-babayi-birlestir",
+      "id": "adn-vakti-mafya-kizinin-yeni-anneye-ihtiyaci-yok-turkce-dublaj-izle",
       "type": "series",
-      "name": "İki Afacan, Tek Görev: Anne Babayı Birleştir",
+      "name": "Mafya Kızının Yeni Anneye İhtiyacı Yok (Türkçe Dublaj)",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Suç",
+        "Turkish Dub",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202611/cover-5airKfgfbk.jpg"
+    },
+    {
+      "id": "adn-vakti-yavas-yavas-sensiz-bir-omur-altyazili-izle",
+      "type": "series",
+      "name": "Yavaş Yavaş Sensiz Bir Ömür",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-JXzdazvr5C.jpg"
+    },
+    {
+      "id": "adn-vakti-dunyaya-hukmeden-kadin-altyazili-izle",
+      "type": "series",
+      "name": "Dünyaya Hükmeden Kadın",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-r010rLSN3A.jpg"
+    },
+    {
+      "id": "adn-vakti-gercek-varis-bir-ders-canavari-altyazili-izle",
+      "type": "series",
+      "name": "Gerçek Varis, Bir Ders Canavarı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Gizem",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-sUqYF5FJKc.jpg"
+    },
+    {
+      "id": "adn-vakti-ulkeme-donunce-karimin-yalanlarini-ifsa-ettim-altyazili-izle",
+      "type": "series",
+      "name": "Ülkeme Dönünce Karımın Yalanlarını İfşa Ettim",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Gizem",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-AnwpkDne2G.jpg"
+    },
+    {
+      "id": "adn-vakti-gizli-kumar-krali-31001848609-altyazili-izle",
+      "type": "series",
+      "name": "Gizli Kumar Kralı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-GVDGoT3wQf.jpg"
+    },
+    {
+      "id": "adn-vakti-ask-olunce-gozyasi-kalmaz-altyazili-izle",
+      "type": "series",
+      "name": "Aşk Ölünce Gözyaşı Kalmaz",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-98OxZWgX3h.jpg"
+    },
+    {
+      "id": "adn-vakti-kimsenin-tanimadigi-altyazili-izle",
+      "type": "series",
+      "name": "Kimsenin Tanımadığı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Romantik",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-e7eqkezYwO.jpg"
+    },
+    {
+      "id": "adn-vakti-ogluma-atilan-iftira-altyazili-izle",
+      "type": "series",
+      "name": "Oğluma Atılan İftira",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Dram",
+        "Gerilim",
+        "Suç",
+        "Turkish Sub"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-copb1P0hHG.jpg"
+    },
+    {
+      "id": "adn-bamcle-the-ceo-fell-for-his-intern-izle",
+      "type": "series",
+      "name": "The CEO Fell for His Intern İzle",
       "genres": [
         "Bamcle",
-        "Gerilim",
-        "Aile",
-        "Fantastik"
+        "Gerilim"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/93765e409d02e105a5681aaa62765e2a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/23bcd243e3bcad18e9075abde159dbb5/vertical.webp"
     },
     {
-      "id": "adn-great-how-i-see-through-you-31000676834",
+      "id": "adn-vakti-dahi-genc-dunyanin-kaderini-degistiriyor-altyazili-izle",
       "type": "series",
-      "name": "How I See Through You",
-      "genres": [
-        "GreatDrama",
-        "Gerilim",
-        "Eng Lang"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202401/cover-MqWBZZLYcA.jpg"
-    },
-    {
-      "id": "adn-vakti-ogluma-atilan-iftira-turkce-dublaj-izle",
-      "type": "series",
-      "name": "Oğluma Atılan İftira (Türkçe Dublaj)",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Dublaj",
-        "Dram",
-        "Gerilim",
-        "Gizem",
-        "Turkish Dub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202611/cover-CYcc99NbrU.jpg"
-    },
-    {
-      "id": "adn-vakti-jinekologum-mafya-babasiymis-altyazili-izle",
-      "type": "series",
-      "name": "Jinekoloğum Mafya Babasıymış",
+      "name": "Dahi Genç, Dünyanın Kaderini Değiştiriyor",
       "genres": [
         "DramaVakti",
         "Türkçe Altyazı",
         "Dram",
-        "Gerilim",
-        "Suç",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-F4ieV1tU7m.jpg"
-    },
-    {
-      "id": "adn-vakti-elli-yasindaki-usta-31001888702-turkce-dublaj-izle",
-      "type": "series",
-      "name": "Elli Yaşındaki Usta (Türkçe Dublaj)",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Dublaj",
-        "Dram",
-        "Gerilim",
-        "Gizem",
-        "Turkish Dub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-VquNmrBxat.jpg"
-    },
-    {
-      "id": "adn-vakti-bin-yil-oncesinden-gelen-gercek-kiz-evlat-31001888648-altyazili-izle",
-      "type": "series",
-      "name": "Bin Yıl Öncesinden Gelen Gerçek Kız Evlat",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Bilim Kurgu",
-        "Dram",
+        "Fantastik",
         "Gerilim",
         "Turkish Sub"
       ],
       "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-0VuA6hWru2.jpg"
-    },
-    {
-      "id": "adn-vakti-intikam-aski-31001888207-altyazili-izle",
-      "type": "series",
-      "name": "İntikam Aşkı",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-9iNokKalXC.jpg"
-    },
-    {
-      "id": "adn-vakti-hor-gorulen-damat-ve-gercekler-31001888182-altyazili-izle",
-      "type": "series",
-      "name": "Hor Görülen Damat ve Gerçekler",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-XMsS56wHVN.jpg"
-    },
-    {
-      "id": "adn-vakti-gozyaslarinda-acan-cicek-31001888034-altyazili-izle",
-      "type": "series",
-      "name": "Gözyaşlarında Açan Çiçek",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-xGjk2Oawef.jpg"
-    },
-    {
-      "id": "adn-vakti-boks-sampiyonunun-intikami-2-31001887835-altyazili-izle",
-      "type": "series",
-      "name": "Boks Şampiyonunun İntikamı 2",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Gerilim",
-        "Gizem",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-fAIM2GdvzI.jpg"
-    },
-    {
-      "id": "adn-vakti-son-el-31001887503-altyazili-izle",
-      "type": "series",
-      "name": "Son El",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Suç",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-D7zMHzLi9T.jpg"
-    },
-    {
-      "id": "adn-vakti-yarim-kalan-masal-31001887155-altyazili-izle",
-      "type": "series",
-      "name": "Yarım Kalan Masal",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Romantik",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-MPWSejVspF.jpg"
-    },
-    {
-      "id": "adn-vakti-vefasiz-ask-31001887068-altyazili-izle",
-      "type": "series",
-      "name": "Vefasız Aşk",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Romantik",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-mFZl36VdGd.jpg"
-    },
-    {
-      "id": "adn-vakti-kaderin-sessiz-intikami-31001886866-altyazili-izle",
-      "type": "series",
-      "name": "Kaderin Sessiz İntikamı",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Suç",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-h44YPYGwRa.jpg"
-    },
-    {
-      "id": "adn-vakti-sakli-mutluluk-31001886586-altyazili-izle",
-      "type": "series",
-      "name": "Saklı Mutluluk",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Romantik",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-hBPSE7gAv2.jpg"
-    },
-    {
-      "id": "adn-vakti-efsane-koruma-oyunu-bozdu-31001886121-altyazili-izle",
-      "type": "series",
-      "name": "Efsane Koruma Oyunu Bozdu",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Gerilim",
-        "Romantik",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-z01bBSrzwu.jpg"
-    },
-    {
-      "id": "adn-vakti-boks-sampiyonunun-intikami-31001885749-altyazili-izle",
-      "type": "series",
-      "name": "Boks Şampiyonunun İntikamı",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Dram",
-        "Gerilim",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-zlMVuVnfRu.jpg"
-    },
-    {
-      "id": "adn-vakti-kaderin-sessiz-intikami-31001884576-turkce-dublaj-izle",
-      "type": "series",
-      "name": "Kaderin Sessiz İntikamı (Türkçe Dublaj)",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Dublaj",
-        "Dram",
-        "Gerilim",
-        "Suç",
-        "Turkish Dub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-KlZYXtzrVV.jpg"
-    },
-    {
-      "id": "adn-vakti-sonsuz-un-donusu-golgedeki-tanri-31001884496-turkce-dublaj-izle",
-      "type": "series",
-      "name": "Sonsuz&#039;un Dönüşü: Gölgedeki Tanrı (Türkçe Dublaj)",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Dram",
-        "Gerilim",
-        "Turkish Dub",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-CbLsRP5vEX.jpg"
-    },
-    {
-      "id": "adn-vakti-don-un-kralicesi-olmak-icin-yer-degistirdi-turkce-dublaj-izle",
-      "type": "series",
-      "name": "Don&#039;un Kraliçesi Olmak İçin Yer Değiştirdi (Türkçe Dublaj)",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Gerilim",
-        "Suç",
-        "Turkish Dub",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-n7pFXS1lOk.jpg"
-    },
-    {
-      "id": "adn-vakti-aldatan-karima-olum-oyunu-altyazili-izle",
-      "type": "series",
-      "name": "Aldatan Karıma Ölüm Oyunu",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Gizem",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202612/cover-eDCOekVYIc.jpg"
-    },
-    {
-      "id": "adn-vakti-buyuk-beden-gelin-bitmeyen-ihanetler-altyazili-izle",
-      "type": "series",
-      "name": "Büyük Beden Gelin, Bitmeyen İhanetler",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Dram",
-        "Gerilim",
-        "Suç",
-        "Turkish Sub"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202612/cover-GU5MAJpF3F.jpg"
+      "poster": "https://acfs1.goodreels.com/videobook/202610/cover-NJOgZ3QFPn.jpg"
     }
   ]
 }
