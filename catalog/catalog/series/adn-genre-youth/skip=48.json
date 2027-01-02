@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kurnaz-ogrenci-dublajli",
+      "type": "series",
+      "name": "Kurnaz Öğrenci(Dublajlı)",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Turkish Dub",
+        "Turkish Sub",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1afc29dc09fa9e222dc903ddc7a38e5a/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-aldatilmis-vekil-gelin-den-milyardere",
+      "type": "series",
+      "name": "Aldatılmış Vekil Gelin'den Milyardere",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/eb83747a676a438d9bff43f83892d7b9/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-yarim-kalan-masal",
       "type": "series",
       "name": "Yarım Kalan Masal",
@@ -340,35 +374,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/e56b05ecf31a00f3ccc2e76e9d6e92fb/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-rakibinin-kollarinda",
-      "type": "series",
-      "name": "Rakibinin Kollarında",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/59abb1015ec153b1fb2c1f4f2f0f7407/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-o-kadin-benim",
-      "type": "series",
-      "name": "O Kadın Benim",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/4a5221dec5704cd23cc1457bc53ca753/vertical.webp"
     }
   ]
 }

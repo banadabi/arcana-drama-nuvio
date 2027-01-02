@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-mirascinin-hesabi",
+      "type": "series",
+      "name": "Mirasçının Hesabı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/dc86c51d7556ddabea24c0350ecd7210/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-savas-tanrilarinin-annesi",
       "type": "series",
       "name": "Savaş Tanrılarının Annesi",
@@ -329,18 +345,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/af55e5939f5da240c0957501ef490cdf/vertical.webp"
-    },
-    {
-      "id": "adn-great-reborn-from-ashes-i-command-the-palace-31001291729",
-      "type": "series",
-      "name": "Reborn From Ashes, I Command the Palace",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202602/cover-7qyekMDl7X.jpg"
     }
   ]
 }

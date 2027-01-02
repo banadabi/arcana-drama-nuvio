@@ -1,9 +1,51 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-trap-for-his-heart",
+      "id": "adn-bamcle-alfa-prensinin-yasak-aski-dublajli",
       "type": "series",
-      "name": "Trap for His Heart",
+      "name": "ALFA PRENSİNİN YASAK AŞKI(Dublajlı)",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Turkish Dub",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Romantik",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1f98f205dde9fb10f2ecf81627935670/vertical.webp"
+    },
+    {
+      "id": "adn-great-route-to-ruin-the-reckoning-awaits-dubbed-31001874188",
+      "type": "series",
+      "name": "Route to Ruin: The Reckoning Awaits (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-fY4wL0rINv.jpg"
+    },
+    {
+      "id": "adn-any-190161372",
+      "type": "series",
+      "name": "Çiftçi nadir hayvan kurtarıyor",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/190161372/tr/ciftci-nadir-hayvan-kurtariyor-01fe7627.webp"
+    },
+    {
+      "id": "adn-bamcle-aldatanin-amcasiyla-ask",
+      "type": "series",
+      "name": "Aldatanın Amcasıyla Aşk",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -12,151 +54,193 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
-        "Romantik"
+        "Romantik",
+        "İntikam",
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6a3e99ded4aced3d1dc03042c6ed802e/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/f605d6df082a12e2c7aa25d6a6e970d1/vertical.webp"
     },
     {
-      "id": "adn-great-re-rewriting-my-destiny-from-zero-31001885317",
+      "id": "adn-great-the-landlord-who-stirred-my-world-31001890933",
       "type": "series",
-      "name": "Re: Rewriting My Destiny from Zero",
+      "name": "The Landlord Who Stirred My World",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-8DU9WFedAq.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-xgSUS83wv9.jpg"
     },
     {
-      "id": "adn-any-248161332",
+      "id": "adn-any-96208688",
       "type": "series",
-      "name": "Sadece beni seven soğuk güzel",
+      "name": "Prens aslında kılıç tanrısı",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248161332/tr/sadece-beni-seven-soguk-guzel-f86ab2eb.webp"
+      "poster": "https://media1.anyshort.net/96208688/tr/prens-aslinda-kilic-tanrisi-dcfc4fae.webp"
     },
     {
-      "id": "adn-bamcle-kizim-icin-dunyayi-yiktim",
+      "id": "adn-bamcle-o-kadin-benim",
       "type": "series",
-      "name": "Kızım İçin Dünyayı Yıktım",
+      "name": "O Kadın Benim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/4a5221dec5704cd23cc1457bc53ca753/vertical.webp"
+    },
+    {
+      "id": "adn-great-if-only-you-loved-me-more-31001867407",
+      "type": "series",
+      "name": "If Only You Loved Me More",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-KSxtAI0iRO.jpg"
+    },
+    {
+      "id": "adn-any-246789148",
+      "type": "series",
+      "name": "Düğün gecesi değişen kocalar",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246789148/tr/dugun-gecesi-degisen-kocalar-ca4612b0.webp"
+    },
+    {
+      "id": "adn-bamcle-karsilikli-ask",
+      "type": "series",
+      "name": "Karşılıklı Aşk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c130bf6b727bc14e301db5d09d377821/vertical.webp"
+    },
+    {
+      "id": "adn-great-beware-i-m-back-and-dangerous-31001876204",
+      "type": "series",
+      "name": "Beware, I'm Back and Dangerous",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-YJxY0rZou4.jpg"
+    },
+    {
+      "id": "adn-any-110995244",
+      "type": "series",
+      "name": "Vekilin öfkesi",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/110995244/tr/vekilin-ofkesi-bcaf14f7.webp"
+    },
+    {
+      "id": "adn-bamcle-hatali-karsilasmadan-dolasik-ask",
+      "type": "series",
+      "name": "Hatalı Karşılaşmadan Dolaşık Aşk",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "İntikam",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/92dc0a3243c0b9552f17ef5b73a13028/vertical.webp"
+    },
+    {
+      "id": "adn-great-our-love-once-perfect-shattered-dubbed-31001874091",
+      "type": "series",
+      "name": "Our Love, Once Perfect, Shattered (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-uzBIbhE7Xf.jpg"
+    },
+    {
+      "id": "adn-any-206470164",
+      "type": "series",
+      "name": "Kaos dünyasında mutlu yolculuk",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/206470164/tr/kaos-dunyasinda-mutlu-yolculuk-4819bcd3.webp"
+    },
+    {
+      "id": "adn-bamcle-dusmus-mirasci",
+      "type": "series",
+      "name": "Düşmüş Mirasçı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0f92030533cd75e0c054d33afe58e4c6/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/184f993a3d1ff418d099d428965e2f4d/vertical.webp"
     },
     {
-      "id": "adn-great-every-color-is-a-step-out-of-his-shadow-31001886226",
+      "id": "adn-great-her-betrayal-his-hidden-crown-31001876371",
       "type": "series",
-      "name": "Every Color Is a Step Out of His Shadow",
+      "name": "Her Betrayal, His Hidden Crown",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-2isS7AW1Dx.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-q79zDfUtnb.jpg"
     },
     {
-      "id": "adn-any-248162009",
+      "id": "adn-any-99670676",
       "type": "series",
-      "name": "Beş hayvan kralıyla kader eşi",
+      "name": "Sahte Aptal Nişanlım",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248162009/tr/bes-hayvan-kraliyla-kader-esi-716f2d96.webp"
+      "poster": "https://media1.anyshort.net/99670676/tr/sahte-aptal-nisanlim-8118eed0.webp"
     },
     {
-      "id": "adn-bamcle-kaderi-degistiren-kiz",
+      "id": "adn-bamcle-kapali-kapi",
       "type": "series",
-      "name": "KADERİ DEĞİŞTİREN KIZ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5896ddb69a0d62f0d14973794ebd8417/vertical.webp"
-    },
-    {
-      "id": "adn-great-not-his-choice-not-his-ending-31001874633",
-      "type": "series",
-      "name": "Not His Choice, Not His Ending",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-uhSUtHKr6M.jpg"
-    },
-    {
-      "id": "adn-any-248167901",
-      "type": "series",
-      "name": "レンタル夫は御曹司",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248167901/tr/%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB%E5%A4%AB%E3%81%AF%E5%BE%A1%E6%9B%B9%E5%8F%B8-a111ebb0.webp"
-    },
-    {
-      "id": "adn-bamcle-babalik-iftirasi",
-      "type": "series",
-      "name": "Babalık İftirası",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/7b31b9602f54ce6820f2c82a73d66c93/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-chain-breaker-rise-against-fate-31001880151",
-      "type": "series",
-      "name": "The Chain Breaker: Rise Against Fate",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-YdgoYvMKSj.jpg"
-    },
-    {
-      "id": "adn-any-248161292",
-      "type": "series",
-      "name": "Kontun dokunabildiği tek kadın",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248161292/tr/kontun-dokunabildigi-tek-kadin-a7e3c913.webp"
-    },
-    {
-      "id": "adn-bamcle-iki-ates-bir-kadin",
-      "type": "series",
-      "name": "İki Ateş Bir Kadın",
+      "name": "Kapalı Kapı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -166,143 +250,64 @@
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/35adc26ffca8223f563099a853cc86d1/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/4d9c295f6c4c11e2437e3f622e8c59e0/vertical.webp"
     },
     {
-      "id": "adn-great-divorced-now-a-lycan-princess-31001867222",
+      "id": "adn-great-when-love-runs-out-dubbed-31001888109",
       "type": "series",
-      "name": "Divorced, Now a Lycan Princess",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-uLD6eKVGLL.jpg"
-    },
-    {
-      "id": "adn-any-248151437",
-      "type": "series",
-      "name": "Üç iblis, hepsi beni istiyor 2",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/248151437/tr/uc-iblis-hepsi-beni-istiyor-2-a6077f48.webp"
-    },
-    {
-      "id": "adn-bamcle-kiz-kardesim-icin-ellerimi-parcaladi",
-      "type": "series",
-      "name": "Kız Kardeşim İçin Ellerimi Parçaladı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "İntikam",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ef27f7345f56529ecfac276b91340ff0/vertical.webp"
-    },
-    {
-      "id": "adn-great-divorce-no-big-deal-31001875377",
-      "type": "series",
-      "name": "Divorce? No Big Deal",
+      "name": "When Love Runs Out (DUBBED)",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-CVlugkRzJm.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-Ha2SA8OuAm.jpg"
     },
     {
-      "id": "adn-any-178440279",
+      "id": "adn-any-187212815",
       "type": "series",
-      "name": "Kör gelinin intikamı",
+      "name": "Çirkin eşim gerçek Luna'dır",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/178440279/tr/kor-gelinin-intikami-791e4234.webp"
+      "poster": "https://media1.anyshort.net/187212815/tr/cirkin-esim-gercek-lunadir-998ff959.webp"
     },
     {
-      "id": "adn-bamcle-calinan-zafer",
+      "id": "adn-bamcle-patronumla-evlendim-ve-ucuz-cocuk-sahibi-oldum",
       "type": "series",
-      "name": "Çalınan Zafer",
+      "name": "Patronumla Evlendim ve Üçüz Çocuk Sahibi Oldum",
       "genres": [
         "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
         "Eng Lang",
-        "Original",
         "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/03286b6c42040311aa959e9413bad1ce/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/6fa481b91679efe9336c86ed0436834c/vertical.webp"
     },
     {
-      "id": "adn-great-at-sunset-he-took-his-life-back-31001889256",
+      "id": "adn-great-breaking-the-narrative-i-own-my-fate-31001891140",
       "type": "series",
-      "name": "At Sunset, He Took His Life Back",
+      "name": "Breaking the Narrative: I Own My Fate",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Şehir"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-hWH818Kiof.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-k7lA45GzV9.jpg"
     },
     {
-      "id": "adn-any-25582",
+      "id": "adn-any-124630427",
       "type": "series",
-      "name": "Shaolin Savaşçısının İntikamı",
+      "name": "Mirasçıdan Mafya Kraliçesine",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/25582/tr/shaolin-savascisinin-intikami-61aed9ea.webp"
-    },
-    {
-      "id": "adn-bamcle-married-to-my-lady-boss-the-mechanic-king-returns",
-      "type": "series",
-      "name": "Married to My Lady Boss: The Mechanic King Returns",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/17843be9e29f2db88f25fe00eb888feb/vertical.webp"
-    },
-    {
-      "id": "adn-great-my-hockey-alpha-31001874247",
-      "type": "series",
-      "name": "My Hockey Alpha",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-cndT7Q1RMx.jpg"
-    },
-    {
-      "id": "adn-any-188636203",
-      "type": "series",
-      "name": "Vahşi dünyada sahte zengin kız",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/188636203/tr/vahsi-dunyada-sahte-zengin-kiz-74924caa.webp"
+      "poster": "https://media1.anyshort.net/124630427/tr/mirascidan-mafya-kralicesine-3afc6aa1.webp"
     }
   ]
 }

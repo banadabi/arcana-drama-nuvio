@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-sectigi-tek-kadin",
+      "type": "series",
+      "name": "Seçtiği Tek Kadın",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3f2ab16bac7bdf7859678324b7546ada/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-ihanet-ve-bedel",
+      "type": "series",
+      "name": "(Dublajlı) İhanet ve Bedel",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "İntikam",
+        "Aile",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d8d69205d86f2c7f0213072555c4dba5/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-gizli-kimlik",
       "type": "series",
       "name": "Gizli Kimlik",
@@ -332,37 +366,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/b48384c3d29fd6f1826e89353589c413/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-beni-nazikce-isir-vampir-varisi",
-      "type": "series",
-      "name": "Beni Nazikçe Isır, Vampir Varisi",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e24b2f163f249a8fdf37b6acbfb23b7b/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tehlikeli-persona",
-      "type": "series",
-      "name": "Tehlikeli Persona",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9c1770dcef7cf15efff7fbaf31c64a31/vertical.webp"
     }
   ]
 }

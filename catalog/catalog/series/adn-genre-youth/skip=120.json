@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-beni-nazikce-isir-vampir-varisi",
+      "type": "series",
+      "name": "Beni Nazikçe Isır, Vampir Varisi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e24b2f163f249a8fdf37b6acbfb23b7b/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-tehlikeli-persona",
+      "type": "series",
+      "name": "Tehlikeli Persona",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/9c1770dcef7cf15efff7fbaf31c64a31/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-servetle-gelen-genclik",
       "type": "series",
       "name": "Servetle Gelen Gençlik",
@@ -320,34 +351,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d63ce48b2c0950a9ddd1339e0d4e72c5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-profesorum-yeralti-dunyasi-krali",
-      "type": "series",
-      "name": "Profesörüm Yeraltı Dünyası Kralı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gizem",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/77a09bfd51669097fe656e4c021689e2/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-onunla-gordugum-gelecekten-kacis",
-      "type": "series",
-      "name": "Onunla Gördüğüm Gelecekten Kaçış",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gerilim",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5b141b7d2aa22492aa851224897cc7fc/vertical.webp"
     }
   ]
 }
