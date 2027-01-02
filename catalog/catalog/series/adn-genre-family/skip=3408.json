@@ -1,6 +1,87 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kalpleri-goren-yetim",
+      "type": "series",
+      "name": "Kalpleri Gören Yetim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/956f99caf85f18148993e8dba376e0e2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-hurda-zirhla-zafer",
+      "type": "series",
+      "name": "Hurda Zırhla Zafer",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/cb79ba9819d95da3b33f3eac196e9da9/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ev-arkadasim-beni-soydu",
+      "type": "series",
+      "name": "Ev Arkadaşım Beni Soydu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e91b4526acd479244dcf1dd0678bc701/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ejderha-tanrisi-nin-ikiz-varisleri",
+      "type": "series",
+      "name": "Ejderha Tanrısı'nın İkiz Varisleri",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/dd06cd00a75b204b3e8d2195cac82905/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-avukat-annenin-hesabi",
+      "type": "series",
+      "name": "Avukat Annenin Hesabı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6c1165b1cf71363f69d23d101c44866a/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-anne-kar-durmayacak",
       "type": "series",
       "name": "Anne, Kar Durmayacak",
@@ -273,85 +354,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/023a3475d460e45f12a12ad595602db5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-olu-sandigin-kadin",
-      "type": "series",
-      "name": "Ölü Sandığın Kadın",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/615cff8ba223bca9db30cdfe72172e56/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-olu-gelinin-esiri",
-      "type": "series",
-      "name": "Ölü Gelinin Esiri",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0e039879547695aa4899cc5cb0e28bda/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-odunc-alinan-hayat",
-      "type": "series",
-      "name": "Ödünç Alınan Hayat",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0d8e38b481b9ea1eb0a3df0b5ca3b3e7/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yavrularin-sectigi-kralice",
-      "type": "series",
-      "name": "Yavruların Seçtiği Kraliçe",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/25cb0b6a2115e8d92d5d4dad24eebb5a/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yarim-kalan-dugun",
-      "type": "series",
-      "name": "Yarım Kalan Düğün",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a7d97da1180017f83f553b0a6bdf93d0/vertical.webp"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-beni-isirma-prensim",
+      "type": "series",
+      "name": "BENİ ISIRMA, PRENSİM",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Gerilim",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d2ee9cc22cec32e05afdade282ca9cd5/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-imdat-patronumun-elinde-ozel-fotograflarim-var",
       "type": "series",
       "name": "İmdat! Patronumun Elinde Özel Fotoğraflarım Var!",
@@ -329,23 +348,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/b7746f6bcc409e8ad66ba79b03ff6221/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dort-ayakli-taniklar",
-      "type": "series",
-      "name": "Dört Ayaklı Tanıklar",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Gerilim",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a65ab002fb9f9a1baace2e058ac1ad4e/vertical.webp"
     }
   ]
 }

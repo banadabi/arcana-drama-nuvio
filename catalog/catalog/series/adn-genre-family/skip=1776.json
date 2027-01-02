@@ -1,6 +1,85 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-yanlis-secim",
+      "type": "series",
+      "name": "Yanlış Seçim",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/97abe05a7c2cb0fdd547f8a3bb59f5c2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-tahti-calan-ihanet",
+      "type": "series",
+      "name": "Tahtı Çalan İhanet",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/36c6d9f398b593f3fac0b305fc1e9ab4/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ihaneti-ortaya-cikardi",
+      "type": "series",
+      "name": "Ihaneti Ortaya Çikardi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/4e0c1c42aeafd4a4e46cde9c6ca7c682/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-paladin-tanrisina-ihanet-ediyor",
+      "type": "series",
+      "name": "PALADIN, TANRISINA İHANET EDİYOR",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5576787e20f416605c7e1ac0a429d536/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-uc-kovboyun-ciftliginde-yeniden-dogus",
+      "type": "series",
+      "name": "Üç Kovboyun Çiftliğinde Yeniden Doğuş",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Yeniden Doğuş",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fa2e6b866f8567c1b5c0d569e5069e07/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-altin-dantel",
       "type": "series",
       "name": "ALTIN DANTEL",
@@ -316,86 +395,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/0d514ab5f09e029147b7ed8d3bf96f7e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dublajli-seninle-bir-omur",
-      "type": "series",
-      "name": "(Dublajlı) Seninle Bir Ömür",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Turkish Dub",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/158e792ebb8cf1a97aff5ec6dd7bf7f8/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-nisan-yildonumunde-ihanet",
-      "type": "series",
-      "name": "Nişan Yıldönümünde İhanet",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9a085b9d17bffd39f2a192a7bdd95cc1/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kurdu-kaybettim-tilkiyi-buldum",
-      "type": "series",
-      "name": "Kurdu Kaybettim, Tilkiyi Buldum",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gerilim",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/b81c6f4cad7c570170d3c0aeda8f3356/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-farkli-kader",
-      "type": "series",
-      "name": "Farklı Kader",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e4ef9ba447e050d81fcdada98eb79cfd/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kocamin-ihaneti-benim-zaferim",
-      "type": "series",
-      "name": "Kocamın İhaneti, Benim Zaferim",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c3e84fc8b7e82202137ca2f508d09b27/vertical.webp"
     }
   ]
 }

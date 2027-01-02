@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-guclu-bakicim",
+      "type": "series",
+      "name": "Güçlü Bakıcım",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0da6aa487e8fb14e89bf61c2576ea9e6/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-veliahtin-sifacisi",
       "type": "series",
       "name": "Veliahtın Şifacısı",
@@ -327,21 +339,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d687c5c7e2f19f6ce1579dc6b389c670/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dugunde-es-degisti",
-      "type": "series",
-      "name": "Düğünde Eş Değişti",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/409c11578405b91c1f830653e8d6c5ab/vertical.webp"
     }
   ]
 }

@@ -1,38 +1,95 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-yegenlerimle-gelen-servet",
+      "id": "adn-vakti-evsiz-degil-kraliceyim-altyazili-izle",
       "type": "series",
-      "name": "Yeğenlerimle Gelen Servet",
+      "name": "Evsiz Değil, Kraliçeyim",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202607/cover-fDb4Em5V0f.jpg"
+    },
+    {
+      "id": "adn-any-161096262",
+      "type": "series",
+      "name": "Varisi Baştan Çıkarmak İçin İşe Alındı",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/161096262/tr/varisi-bastan-cikarmak-icin-ise-alindi-a062df07.webp"
+    },
+    {
+      "id": "adn-bamcle-ejderhayi-kurtaran-gelin",
+      "type": "series",
+      "name": "Ejderhayı Kurtaran Gelin",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Original",
-        "Romantik",
-        "Aile",
-        "Gençlik"
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/82b4ca7c02b9a0849af6b979f472328a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/04a97fc5279fbef6fbe3430fe9b258c7/vertical.webp"
     },
     {
-      "id": "adn-great-twins-of-deceit-the-wife-s-revenge-31001840340",
+      "id": "adn-great-you-can-live-well-alone-31000908292",
       "type": "series",
-      "name": "Twins of Deceit: The Wife's Revenge",
+      "name": "You Can Live Well Alone",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-ES1QCTfQcd.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202501/cover-xAwXjABZCs.jpg"
     },
     {
-      "id": "adn-bamcle-sampiyonun-yitik-kizi",
+      "id": "adn-full-poker-masasinda-intikam-netshort-11627",
       "type": "series",
-      "name": "Şampiyonun Yitik Kızı",
+      "name": "Poker Masasında İntikam",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/7f2b075b5ac1dd0c85af6dd52857ada6.webp"
+    },
+    {
+      "id": "adn-vakti-bas-adli-tip-uzmani-isi-birakti-altyazili-izle",
+      "type": "series",
+      "name": "Baş Adli Tıp Uzmanı İşi Bıraktı",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Fantastik",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202607/cover-99lcYPVvyF.jpg"
+    },
+    {
+      "id": "adn-any-79563029",
+      "type": "series",
+      "name": "Kölenin Kızı: Ejderha Kraliçesi'nin İntikamı",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/79563029/tr/kolenin-kizi-ejderha-kralicesinin-intikami-4f55837d.webp"
+    },
+    {
+      "id": "adn-bamcle-dislanan-ogulun-uyanisi",
+      "type": "series",
+      "name": "Dışlanan Oğulun Uyanışı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -43,97 +100,184 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/34cbbbd3f2c08b566816fa5c368864e4/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/e9bbc862416173348776ce101b1d733c/vertical.webp"
     },
     {
-      "id": "adn-great-eng-dub-resurgence-of-a-genius-31001146115",
+      "id": "adn-great-eng-dub-crash-crush-cash-31001263404",
       "type": "series",
-      "name": "[ENG DUB] Resurgence of a Genius",
+      "name": "[ENG DUB] Crash, Crush, Cash",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202601/cover-ujPd4bbDPP.jpg"
+    },
+    {
+      "id": "adn-full-sahte-masumiyet-netshort-11626",
+      "type": "series",
+      "name": "Sahte Masumiyet",
+      "genres": [
+        "FullDrama"
+      ],
+      "posterShape": "poster",
+      "poster": "https://fulldrama.xyz/assets/cache_img/f8d81fb6ca3750dc19b45571813a77f1.webp"
+    },
+    {
+      "id": "adn-vakti-oha-kizimin-babasiyla-evlenmisim-altyazili-izle",
+      "type": "series",
+      "name": "Oha! Kızımın Babasıyla Evlenmişim!",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202607/cover-V36IQNbY5Z.jpg"
+    },
+    {
+      "id": "adn-any-25177",
+      "type": "series",
+      "name": "Bilinçsiz Damat",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/25177/tr/komadaki-damatla-nikah-73d1db64.webp"
+    },
+    {
+      "id": "adn-bamcle-dagdan-inen-usta-olaganustu-koruma",
+      "type": "series",
+      "name": "Dağdan İnen Usta: Olağanüstü Koruma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/eee4a722a8254060dff94ac056badb36/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-one-nobody-knew-31001665312",
+      "type": "series",
+      "name": "The One Nobody Knew",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202509/cover-m7pBjx7ZV8.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202608/cover-XT70bVV41o.jpg"
     },
     {
-      "id": "adn-bamcle-guclu-bakicim",
+      "id": "adn-full-muzayedede-satilan-kizim-netshort-11625",
       "type": "series",
-      "name": "Güçlü Bakıcım",
+      "name": "Müzayedede Satılan Kızım",
       "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Tarihi"
+        "FullDrama"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0da6aa487e8fb14e89bf61c2576ea9e6/vertical.webp"
+      "poster": "https://fulldrama.xyz/assets/cache_img/edb642bb66d7add0938431aa869be7ac.webp"
     },
     {
-      "id": "adn-great-forbidden-love-brother-s-cage-31001662872",
+      "id": "adn-vakti-kahramanin-donusu-8-yasindaki-kaptan-altyazili-izle",
       "type": "series",
-      "name": "Forbidden Love: Brother’s Cage",
+      "name": "Kahramanın Dönüşü: 8 Yaşındaki Kaptan",
       "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Aksiyon",
+        "Gerilim",
+        "Macera"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-PeaYPEVHKc.jpg"
+      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-YaJT2dH8Zy.jpg"
     },
     {
-      "id": "adn-bamcle-kurt-kral-in-gizli-ikizleri",
+      "id": "adn-any-231383174",
       "type": "series",
-      "name": "Kurt Kral'ın Gizli İkizleri",
+      "name": "Hiç istemediğin eş",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/231383174/tr/hic-istemedigin-es-11b6c88d.webp"
+    },
+    {
+      "id": "adn-bamcle-batakliktan-inci",
+      "type": "series",
+      "name": "Bataklıktan İnci",
       "genres": [
         "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
+        "Original",
+        "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/69983e5f4aba6ce36ac0c7694619851a/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/099dc476635e75323d0107b25c46fa21/vertical.webp"
     },
     {
-      "id": "adn-great-falling-for-the-wrong-reason-31001075314",
+      "id": "adn-great-the-leopard-s-forbidden-love-with-fox-31001562459",
       "type": "series",
-      "name": "Falling for the Wrong Reason",
+      "name": "The Leopard's Forbidden Love with Fox",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202507/cover-Y1MEFSakvD.jpg"
-    },
-    {
-      "id": "adn-bamcle-iki-kez-kaybettigi-es",
-      "type": "series",
-      "name": "İki Kez Kaybettiği Eş",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/feca92e6dde0eb99d5120e2e22d5f6b9/vertical.webp"
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-AeEumcMYtN.jpg"
     },
     {
-      "id": "adn-great-the-dragon-king-s-captive-31001747655",
+      "id": "adn-full-nankor-koyun-bedeli-netshort-11624",
       "type": "series",
-      "name": "The Dragon King's Captive",
+      "name": "Nankör Köyün Bedeli",
       "genres": [
-        "GreatDrama",
-        "Eng Lang"
+        "FullDrama"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-GnPZjEVRxm.jpg"
+      "poster": "https://fulldrama.xyz/assets/cache_img/bac79600a4433c823f226e164ca2fe0b.webp"
     },
     {
-      "id": "adn-bamcle-uc-kizla-gelen-servet",
+      "id": "adn-vakti-mafya-babasinin-hamile-rehinesi-altyazili-izle",
       "type": "series",
-      "name": "Üç Kızla Gelen Servet",
+      "name": "Mafya Babasının Hamile Rehinesi",
+      "genres": [
+        "DramaVakti",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Dram",
+        "Romantik",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acfs1.goodreels.com/videobook/202607/cover-prg59NIVRJ.jpg"
+    },
+    {
+      "id": "adn-any-133780783",
+      "type": "series",
+      "name": "Vahşi doğada tehlikeli sırlar",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/133780783/tr/vahsi-dogada-tehlikeli-sirlar-1d31aab9.webp"
+    },
+    {
+      "id": "adn-bamcle-annemin-aski-en-guclu-buyum",
+      "type": "series",
+      "name": "Annemin Aşkı, En Güçlü Büyüm",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -141,190 +285,23 @@
         "Eng Lang",
         "Original",
         "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ee3fcbadef5fd9ae493bd3ec8b186aa7/vertical.webp"
-    },
-    {
-      "id": "adn-great-married-to-trouble-and-he-can-hear-me-31001075395",
-      "type": "series",
-      "name": "Married to Trouble… And He Can Hear Me!",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202507/cover-r1c2sRGi8z.jpg"
-    },
-    {
-      "id": "adn-bamcle-olume-surulen-evlatlik",
-      "type": "series",
-      "name": "Ölüme Sürülen Evlatlık",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile",
+        "İntikam",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/64fa7a4cacd6a9dbf7c396356e85ce7b/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/4140f31a9ae4f10e6f5dc855390f0c80/vertical.webp"
     },
     {
-      "id": "adn-great-forbidden-desire-my-affair-with-father-in-law-31001721999",
+      "id": "adn-great-nice-to-marry-you-31001261830",
       "type": "series",
-      "name": "Forbidden Desire: My Affair with Father-in-Law",
+      "name": "Nice to Marry You",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-O5vXte1Xyu.jpg"
-    },
-    {
-      "id": "adn-bamcle-ilk-sahibimin-son-kabusu",
-      "type": "series",
-      "name": "İlk Sahibimin Son Kabusu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0db9eb3427eed9c24d8eae8fe634d063/vertical.webp"
-    },
-    {
-      "id": "adn-great-after-the-don-chose-to-save-the-bridesmaid-the-wedding-s-off-31001691456",
-      "type": "series",
-      "name": "After the Don Chose To Save the Bridesmaid, the Wedding's Off",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-diw6mDXym4.jpg"
-    },
-    {
-      "id": "adn-bamcle-uc-ihanet-bir-hesap",
-      "type": "series",
-      "name": "Üç İhanet Bir Hesap",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d7e72a7baf645c2bf680e768007d7556/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-agreed-to-the-divorce-why-is-he-crying-31001773829",
-      "type": "series",
-      "name": "I Agreed to the Divorce Why Is He Crying?",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-cRh4T6pYjR.jpg"
-    },
-    {
-      "id": "adn-bamcle-veliahtin-sifacisi",
-      "type": "series",
-      "name": "Veliahtın Şifacısı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c1202dba02d99b0191e59022adf7b708/vertical.webp"
-    },
-    {
-      "id": "adn-great-my-hockey-rival-under-me-31001689534",
-      "type": "series",
-      "name": "My Hockey Rival Under Me",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202608/cover-1AlvuRHmLn.jpg"
-    },
-    {
-      "id": "adn-bamcle-tahtimi-caldilar",
-      "type": "series",
-      "name": "Tahtımı Çaldılar",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c3b901f98235377f94e5e14c80857fbd/vertical.webp"
-    },
-    {
-      "id": "adn-great-once-mistaken-forever-his-31001231075",
-      "type": "series",
-      "name": "Once Mistaken, Forever His",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202512/cover-ecMQqtcd46.jpg"
-    },
-    {
-      "id": "adn-bamcle-reddedilen-kurtarici",
-      "type": "series",
-      "name": "Reddedilen Kurtarıcı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/08d21a42d911ca8a2bc5293a33d68f64/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-ceo-s-allowance-31001660008",
-      "type": "series",
-      "name": "The Heiress Who Fired Her Husband",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-JRCvT7NqJH.png"
+      "poster": "https://acf.goodshort.com/videobook/202601/cover-c2SGUXHdUS.jpg"
     }
   ]
 }

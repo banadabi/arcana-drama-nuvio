@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-odin-in-kayip-varisi",
+      "type": "series",
+      "name": "Odin'in Kayıp Varisi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Gerilim",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d17dfc7934ad52f13ffa0953c429255d/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-ikinci-sans",
       "type": "series",
       "name": "İkinci Şans",
@@ -379,20 +396,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/8fd075c34f727f6e2983c15fe992f825/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-muhtesem-damat",
-      "type": "series",
-      "name": "Muhteşem Damat",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gerilim",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a8870cafd3dbbf18f60fd3e433a86457/vertical.webp"
     }
   ]
 }

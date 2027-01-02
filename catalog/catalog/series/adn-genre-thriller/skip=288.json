@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-yedi-derece-vahsi",
+      "type": "series",
+      "name": "Yedi Derece Vahşi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Gerilim",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1051162bd16a0adf71cc17f80d8c3eb5/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-nisanlim-soydugum-mafya-babasiymis",
       "type": "series",
       "name": "Nişanlım Soyduğum Mafya Babasıymış",
@@ -346,23 +360,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/761434c5ee094f93ed72ab85c26021b0/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-onun-dunyasina-dusus",
-      "type": "series",
-      "name": "Onun Dünyasına Düşüş",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Gerilim",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/941c241563616ecb1bae085f06063bf2/vertical.webp"
     }
   ]
 }

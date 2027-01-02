@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-olumum-uyanisim-oldu",
+      "type": "series",
+      "name": "Ölümüm Uyanışım Oldu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b0c13ccbed27f10e9bd6dd1cc9e2521c/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-kurban-degilim",
       "type": "series",
       "name": "Kurban Değilim",
@@ -344,18 +359,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/2ea653a49d6cb53aa00fd2756d98df31/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-guclu-bakicim",
-      "type": "series",
-      "name": "Güçlü Bakıcım",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0da6aa487e8fb14e89bf61c2576ea9e6/vertical.webp"
     }
   ]
 }

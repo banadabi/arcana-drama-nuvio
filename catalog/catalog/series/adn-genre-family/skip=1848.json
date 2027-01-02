@@ -1,6 +1,88 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-mirasin-gercek-sahibi",
+      "type": "series",
+      "name": "Mirasin Gerçek Sahibi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1c156a62380597838ff74bb98aa479cf/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-zayif-sandilar",
+      "type": "series",
+      "name": "Zayıf Sandılar",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Gizem",
+        "Aile",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e8bfec9b73919dcd5756074b201ca465/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kulak-misafiri",
+      "type": "series",
+      "name": "Kulak Misafiri",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Yeniden Doğuş"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/44bdeeb6c22b8958f39550f6837a42e1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kaderin-oyunlari",
+      "type": "series",
+      "name": "Kaderin Oyunları",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7310e5900720a262265a59c97348ac85/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-firtinadan-sonra-parlayan-ay",
+      "type": "series",
+      "name": "Fırtınadan Sonra Parlayan Ay",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/dfb08d91e48a0051ae2b584ed9a953ce/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-kayip-kizin-geri-donusu",
       "type": "series",
       "name": "Kayıp Kızın Geri Dönüşü",
@@ -286,87 +368,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/ac93a98435b5666fc9886cded0995d3f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-silah-ve-gul-gecmisin-izleri",
-      "type": "series",
-      "name": "Silah ve Gül: Geçmişin İzleri",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gerilim",
-        "Aile",
-        "Suç"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/761434c5ee094f93ed72ab85c26021b0/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-uzun-gece-ve-ruzgarin-fisiltisi",
-      "type": "series",
-      "name": "Uzun Gece ve Rüzgarın Fısıltısı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/02733bb23aba02e7d4634b4931b9e10f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-idamlik-kralice",
-      "type": "series",
-      "name": "İdamlık Kraliçe",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/61b5432d0430370a3938ee221cec08de/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-eski-nisanlimin-sessiz-amcasiyla-evlendim",
-      "type": "series",
-      "name": "Eski Nişanlımın Sessiz Amcasıyla Evlendim",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5c76976d165a30948852861d19374d9b/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-pesimden-gelme-mirasci",
-      "type": "series",
-      "name": "Peşimden Gelme, Mirasçı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/97c4ee9673f872ca30039619185f02ee/vertical.webp"
     }
   ]
 }
