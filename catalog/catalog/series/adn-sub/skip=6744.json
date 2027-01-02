@@ -1,9 +1,41 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-yenilmez-mutasyon",
+      "id": "adn-bamcle-defne-golgesi",
       "type": "series",
-      "name": "Yenilmez Mutasyon",
+      "name": "Defne Gölgesi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b0805f96909d776dc3c967f16c7188d4/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-cocuguma-dokunma",
+      "type": "series",
+      "name": "Çocuğuma Dokunma",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/eec8bd7e4a8e8f061df75818c56b7fa3/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dogumda-degistirilen-mirasci",
+      "type": "series",
+      "name": "Doğumda Değiştirilen Mirasçı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -12,309 +44,33 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
-        "Fantastik"
+        "Romantik",
+        "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/db6af7a1f3e25560dc8886237ebedd5d/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/2a36521213912856dad4069d12a31943/vertical.webp"
     },
     {
-      "id": "adn-bamcle-kutsal-rahibe-olarak-yeniden-dogdum",
+      "id": "adn-bamcle-kralicenin-ihaneti",
       "type": "series",
-      "name": "KUTSAL RAHİBE OLARAK YENİDEN DOĞDUM",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a790d94598f14aeaec6e852c79ecc6ee/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-hamilelikle-baslayan-ask",
-      "type": "series",
-      "name": "HAMİLELİKLE BAŞLAYAN AŞK",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/20aa5920e81673cf3f9d0d0d2ecd40c0/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-teyzem-bir-zengin",
-      "type": "series",
-      "name": "Teyzem Bir Zengin",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/73123eb8fb9432f686881a51b6549304/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-onu-kaybetmek-buyuk-hata",
-      "type": "series",
-      "name": "Onu Kaybetmek Büyük Hata",
+      "name": "Kraliçenin İhaneti",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Original",
-        "İntikam",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/dccc340c03b56eb6227563bd44f2cbe5/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/a7d5c56d9c9ba21585b0e90db5ebb225/vertical.webp"
     },
     {
-      "id": "adn-bamcle-golge-krali-ve-prensesi",
+      "id": "adn-bamcle-kiralik-sevgili",
       "type": "series",
-      "name": "GÖLGE KRALI VE PRENSESİ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/78bb65e6cc1abd9a57b2fa78306622ea/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-goz-onundeki-kral",
-      "type": "series",
-      "name": "GÖZ ÖNÜNDEKİ KRAL",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/327eb66e44796f825265efc62c7b666c/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kitliktan-zirveye",
-      "type": "series",
-      "name": "KITLIKTAN ZİRVEYE",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/02b766099c8a2a74e842913e042db76b/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-canavari-sectim",
-      "type": "series",
-      "name": "Canavarı Seçtim",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c847cd8b0bd68e16637e8361247e0f5e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yuce-buyucu-yu-surgun-ettiniz",
-      "type": "series",
-      "name": "YÜCE BÜYÜCÜ'YÜ SÜRGÜN ETTİNİZ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/7fde88641ecb9134d9fb0aa733791bcf/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-they-cast-her-out-three-brothers-made-her-queen",
-      "type": "series",
-      "name": "They Cast Her Out, Three Brothers Made Her Queen",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ca72be1b691529e1c86d72f779010e79/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-gizli-varis-ortaya-cikiyor",
-      "type": "series",
-      "name": "GİZLİ VARİS ORTAYA ÇIKIYOR",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Gizem",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/bfd35840e105ae40eb5e10e6c601139a/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-tanrinin-cocugu",
-      "type": "series",
-      "name": "Tanrının Çocuğu",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ef1d957ce1205a9d8177540e5b0448db/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kadim-imparatorlugun-tanigi-iii",
-      "type": "series",
-      "name": "Kadim Imparatorluğun Taniği Iii",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Gerilim",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/73a78bd0855d38e3a71ac57998f754ff/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kurtarici-ask",
-      "type": "series",
-      "name": "Kurtarıcı Aşk",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d9ef608ace6cc85e5461ae0cf3cb7cea/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-dusmus-sehrin-intikami",
-      "type": "series",
-      "name": "Düşmüş Şehrin İntikamı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Gizem",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f6bb273cdd3c9cb99db6ff46f751fb58/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-borsa-d-hisi",
-      "type": "series",
-      "name": "BORSA DÂHİSİ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/20ef7c4d424aab94565a800eab839991/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-kocami-ben-yarattim",
-      "type": "series",
-      "name": "Kocamı Ben Yarattım",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c7a06f0ef38e29efa3f507edcfd5d4d9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-mafyanin-en-karanlik-sirriyla-evlendim",
-      "type": "series",
-      "name": "MAFYANIN EN KARANLIK SIRRIYLA EVLENDİM",
+      "name": "Kiralık Sevgili",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -325,16 +81,184 @@
         "Original",
         "Romantik",
         "Gerilim",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3fcd0961a46230026d9323ee24a3dd63/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-sisman-esin-gizli-gucu-dublajli",
+      "type": "series",
+      "name": "Şişman Eşin Gizli Gücü(Dublajlı)",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Turkish Dub",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3075fd604a4a469dca413994b7d9c6a7/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-yirmi-milyonluk-kadin-ceo",
+      "type": "series",
+      "name": "Yirmi Milyonluk Kadın CEO",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/192e00e35fa250a06079e2671dd6a706/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kurt-kralin-esiri",
+      "type": "series",
+      "name": "Kurt Kralın Esiri",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a2a2684a2b73b8a4b5b1403d12b8dd72/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/bc6b0c982c6062d86c92f3125476e55d/vertical.webp"
     },
     {
-      "id": "adn-bamcle-artik-senin-cuzdanin-degilim",
+      "id": "adn-bamcle-hesap-gunu",
       "type": "series",
-      "name": "Artık Senin Cüzdanın Değilim",
+      "name": "Hesap Günü",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "İntikam"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/67f9f0f4d4926e1c82d37b8b1ad8ede3/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-buzdaki-rakibim-dublajli",
+      "type": "series",
+      "name": "Buzdaki Rakibim(Dublajlı)",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Turkish Dub",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/118eae6ba245744affca40e3b626df99/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kara-yemin",
+      "type": "series",
+      "name": "Kara Yemin",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c5f701969235cb004232e5e9a2d470ff/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-secilmis-kisi-2",
+      "type": "series",
+      "name": "Seçilmiş Kişi 2",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a0313c0b7e08d346b9555d2d9fea9517/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-beni-sahiplendiler",
+      "type": "series",
+      "name": "Beni Sahiplendiler",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c6efe48272318c5b7b1e613301835ac2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-gelinleri-ben-degistirdim",
+      "type": "series",
+      "name": "Gelinleri Ben Değiştirdim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e879c9fa62b54dbb52d6a446848e2766/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-karnimdaki-vampir",
+      "type": "series",
+      "name": "Karnımdaki Vampir",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/01706d6e949dd28b568e5408df6401a1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dilencilikten-milyarderlige",
+      "type": "series",
+      "name": "DİLENCİLİKTEN MİLYARDERLİĞE",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -347,61 +271,12 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c463a1b1246ae3dc4049c53dfcc1f8d8/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/89546872171f7481ea06b697d7d00b05/vertical.webp"
     },
     {
-      "id": "adn-bamcle-tamirci-kahraman",
+      "id": "adn-bamcle-hizmetci-degil-alfa-kralice",
       "type": "series",
-      "name": "Tamirci Kahraman",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d714143acd1351e2158bc5ee891ba655/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-milyarderin-intikam-gelini",
-      "type": "series",
-      "name": "Milyarderin İntikam Gelini",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/ea120026afe74d118d2bdf09aa2bd19e/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-milyonluk-ameliyat-paha-bicilmez-ask",
-      "type": "series",
-      "name": "Milyonluk Ameliyat, Paha Biçilmez Aşk",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a68bc75361dfd032cb7d594c19a21d71/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-intikam-oyunlari",
-      "type": "series",
-      "name": "İntikam Oyunları",
+      "name": "HİZMETÇİ DEĞİL, ALFA KRALİÇE",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -410,12 +285,129 @@
         "Eng Sub",
         "Multi Lang",
         "Original",
-        "İntikam",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ca0a40de7855d5763f8207eb1cc5234e/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-suikastci-varis",
+      "type": "series",
+      "name": "Suikastçı Varis",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/871768e70bd4aaa815412bffc0d47f59/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kurnaz-ogrenci-dublajli",
+      "type": "series",
+      "name": "Kurnaz Öğrenci(Dublajlı)",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Türkçe Altyazı",
+        "Turkish Dub",
+        "Turkish Sub",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/1afc29dc09fa9e222dc903ddc7a38e5a/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-dusmanimin-kardesiyle-sozlesmeli-evlilik",
+      "type": "series",
+      "name": "DÜŞMANIMIN KARDEŞİYLE SÖZLEŞMELİ EVLİLİK",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/2d24e6aff3f5b1096e05fc05b6d1fba1/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-zihin-okuyan-bebek",
+      "type": "series",
+      "name": "Zihin Okuyan Bebek",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f2422dc090b4a359bab77250e1c89bd5/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-karanlik-tahtin-pesinde",
+      "type": "series",
+      "name": "KARANLIK TAHTIN PEŞİNDE",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/4ce28e880c0d75db80d4309fd5783041/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kucuk-soylunun-buyuk-savasi",
+      "type": "series",
+      "name": "Küçük Soylunun Büyük Savaşı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
         "Fantastik",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/591c8813387ad0ed14bdb818c6549891/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/a890b61f92090f05ace99ee7b6671229/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-gizli-ustaya-bulasmayin",
+      "type": "series",
+      "name": "Gizli Ustaya Bulaşmayın",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6c2a5c5a725650c76bb9b6fb2523a9a2/vertical.webp"
     }
   ]
 }

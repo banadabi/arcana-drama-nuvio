@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-patronun-ruhu-lisede",
+      "type": "series",
+      "name": "Patronun Ruhu Lisede",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d7d8d5faeaf11199509d094f080fdfd1/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-profesorume-teslimiyet",
       "type": "series",
       "name": "Profesörüme Teslimiyet",
@@ -357,19 +375,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/12862940433b6f4d8d56f5ffde1dc8e4/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-inek-kizla-serseri-cocugun-atesli-kimyasi",
-      "type": "series",
-      "name": "İnek Kızla Serseri Çocuğun Ateşli Kimyası",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d0c46c3551410d156ce42e841255b3bb/vertical.webp"
     }
   ]
 }
