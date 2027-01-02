@@ -1,19 +1,71 @@
 {
   "metas": [
     {
-      "id": "adn-any-58563853",
+      "id": "adn-any-246050392",
       "type": "series",
-      "name": "Yenilmez Kel",
+      "name": "Kitapta kötüyü atıp kazanıyorum",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/58563853/tr/yenilmez-kel-51c4fd9c.webp"
+      "poster": "https://media1.anyshort.net/246050392/tr/kitapta-kotuyu-atip-kazaniyorum-134f2836.webp"
     },
     {
-      "id": "adn-bamcle-yanlis-geline-iskence-etti-sonra-sik-oldu",
+      "id": "adn-bamcle-alfa-nin-kurtulusu",
       "type": "series",
-      "name": "Yanlış Geline İşkence Etti, Sonra Âşık Oldu",
+      "name": "Alfa'nın Kurtuluşu",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "İntikam",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/324d664a5f8e28d0fd9a5235556b7ea9/vertical.webp"
+    },
+    {
+      "id": "adn-any-246049419",
+      "type": "series",
+      "name": "Şanslı kız aileyi zengin eder",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246049419/tr/sansli-kiz-aileyi-zengin-eder-d9d5a97c.webp"
+    },
+    {
+      "id": "adn-bamcle-my-fiancee-is-secretly-a-man",
+      "type": "series",
+      "name": "My Fiancee Is Secretly a Man",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Gizem",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/555d59239a9bc37d6a504f5653a67663/vertical.webp"
+    },
+    {
+      "id": "adn-any-246049193",
+      "type": "series",
+      "name": "Kaynak ile kırlarda ailesi mutlu",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246049193/tr/kaynak-ile-kirlarda-ailesi-mutlu-b8339719.webp"
+    },
+    {
+      "id": "adn-bamcle-gunahimizin-meyvesi",
+      "type": "series",
+      "name": "Günahımızın Meyvesi",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -24,279 +76,232 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/feb298d1a3df3b5a6d3ed5f88190150d/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/d35ee03a74f620793385af60b6dfe20f/vertical.webp"
     },
     {
-      "id": "adn-great-when-the-table-turned-31001891832",
+      "id": "adn-any-246045137",
       "type": "series",
-      "name": "When the Table Turned",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-fnj58WeZ54.jpg"
-    },
-    {
-      "id": "adn-any-224089048",
-      "type": "series",
-      "name": "Poseidon'un gözleri",
+      "name": "Eu troquei de noivo no altar",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/224089048/tr/poseidonun-gozleri-3b576dcf.webp"
+      "poster": "https://media1.anyshort.net/246045137/tr/eu-troquei-de-noivo-no-altar-3e8c9304.webp"
     },
     {
-      "id": "adn-bamcle-sakin-milyarder-bir-kadina-meydan-okuma",
+      "id": "adn-bamcle-damatlar-karisinca",
       "type": "series",
-      "name": "Sakın Milyarder Bir Kadına Meydan Okuma",
+      "name": "Damatlar Karışınca",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/82b1fd8c4da1925b61f99df9d5506b5e/vertical.webp"
+    },
+    {
+      "id": "adn-any-246043797",
+      "type": "series",
+      "name": "Evimin sahibi benim",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246043797/tr/evimin-sahibi-benim-f06d98a8.webp"
+    },
+    {
+      "id": "adn-bamcle-kardesimin-ic-sesi",
+      "type": "series",
+      "name": "Kardeşimin İç Sesi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/8bd1a7b2f4d7d74ef2e49fe3e5fb02e1/vertical.webp"
+    },
+    {
+      "id": "adn-any-246047374",
+      "type": "series",
+      "name": "Madalya tüm varlığınızı kaybettirir",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246047374/tr/madalya-tum-varliginizi-kaybettirir-dde37ac9.webp"
+    },
+    {
+      "id": "adn-bamcle-kizimin-babasi-beni-tanimiyor",
+      "type": "series",
+      "name": "Kızımın Babası Beni Tanımıyor",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/686f03837fa6aee8a6ff52d5702ba313/vertical.webp"
+    },
+    {
+      "id": "adn-any-246046706",
+      "type": "series",
+      "name": "Bu gece yine beni ister misin, bey?",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246046706/tr/bu-gece-yine-beni-ister-misin-bey-cdca09e2.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-sessiz-ciglik",
+      "type": "series",
+      "name": "[Dublajlı] Sessiz Çığlık",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Eng Lang",
+        "Gerilim",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/79efae2eb6e3278ec5456f9cb32cde00/vertical.webp"
+    },
+    {
+      "id": "adn-any-246052281",
+      "type": "series",
+      "name": "Milyar stok ile kıyamette kazan",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246052281/tr/milyar-stok-ile-kiyamette-kazan-30f1f178.webp"
+    },
+    {
+      "id": "adn-bamcle-dahi-anne-nin-uzun-donus-yolu",
+      "type": "series",
+      "name": "Dahi Anne'nin Uzun Dönüş Yolu",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ce053a22ed377a17531268e18e58410b/vertical.webp"
+    },
+    {
+      "id": "adn-any-246065087",
+      "type": "series",
+      "name": "Issız adanın hükümdarı benim",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246065087/tr/issiz-adanin-hukumdari-benim-fa0be5b3.webp"
+    },
+    {
+      "id": "adn-bamcle-artik-donmeyecegim",
+      "type": "series",
+      "name": "Artık Dönmeyeceğim",
       "genres": [
         "Bamcle",
         "Eng Lang",
-        "İntikam",
-        "Gizem",
-        "Fantastik"
+        "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e151bb267f4e65cdee88ddd8a0c3ca50/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/e4bcfa419d5fc00a1ac36fe0182c1c16/vertical.webp"
     },
     {
-      "id": "adn-great-from-the-shadows-to-the-stage-31001891962",
+      "id": "adn-any-155932454",
       "type": "series",
-      "name": "From the Shadows to the Stage",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-oaszCf32oc.jpg"
-    },
-    {
-      "id": "adn-any-247519609",
-      "type": "series",
-      "name": "Sabah boşanıp gece milyoner eşi",
+      "name": "Yalanla evlenip Londra'yı aldık",
       "genres": [
         "AnyShort"
       ],
       "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/247519609/tr/sabah-bosanip-gece-milyoner-esi-316355a8.webp"
+      "poster": "https://media1.anyshort.net/155932454/tr/yalanla-evlenip-londrayi-aldik-ce515648.webp"
     },
     {
-      "id": "adn-bamcle-dublajli-tek-kursun",
+      "id": "adn-bamcle-gelecekten-gelen-mesaj",
       "type": "series",
-      "name": "(Dublajlı) Tek Kurşun",
+      "name": "Gelecekten Gelen Mesaj",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/cc4f977568ff963d97e294491097e2e6/vertical.webp"
+    },
+    {
+      "id": "adn-any-246058296",
+      "type": "series",
+      "name": "Uyuyan Adadaki Canlı Yayın Sunucusu",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246058296/tr/uyuyan-adadaki-canli-yayin-sunucusu-26d325ba.webp"
+    },
+    {
+      "id": "adn-bamcle-nik-hta-ihanet-ceo-yla-evlilik",
+      "type": "series",
+      "name": "Nikâhta İhanet, CEO'yla Evlilik",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gizem",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/22849f52dd67d381224b5f851a5e74a6/vertical.webp"
+    },
+    {
+      "id": "adn-any-246051803",
+      "type": "series",
+      "name": "CEO vekil gelini şımartıyor",
+      "genres": [
+        "AnyShort"
+      ],
+      "posterShape": "poster",
+      "poster": "https://media1.anyshort.net/246051803/tr/ceo-vekil-gelini-simartiyor-01044d57.webp"
+    },
+    {
+      "id": "adn-bamcle-dublajli-ailemde-kahraman-var",
+      "type": "series",
+      "name": "(Dublajlı) Ailemde Kahraman Var",
       "genres": [
         "Bamcle",
         "Türkçe Dublaj",
         "Turkish Dub",
         "Aksiyon",
+        "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/228e6bdd12ef74c0cefc81f9ca6312f6/vertical.webp"
-    },
-    {
-      "id": "adn-great-your-crown-was-my-gift-my-regret-my-revenge-31001891208",
-      "type": "series",
-      "name": "Your Crown Was My Gift, My Regret, My Revenge",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-IUa9LDZ4AV.jpg"
-    },
-    {
-      "id": "adn-any-203589617",
-      "type": "series",
-      "name": "Mafya amcanın üçüzlerine hamile",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/203589617/tr/mafya-amcanin-ucuzlerine-hamile-ff303aa7.webp"
-    },
-    {
-      "id": "adn-bamcle-milyarder-futbolcunun-gozdesi",
-      "type": "series",
-      "name": "Milyarder Futbolcunun Gözdesi",
-      "genres": [
-        "Bamcle",
-        "Eng Lang"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/515dc6df308f2bf989967f6e81381488/vertical.webp"
-    },
-    {
-      "id": "adn-great-caged-no-more-she-takes-it-all-31001891062",
-      "type": "series",
-      "name": "Caged No More: She Takes It All",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-d5tPZpzjQy.jpg"
-    },
-    {
-      "id": "adn-any-229068806",
-      "type": "series",
-      "name": "İki dünya arasında: Hayat kazananı oldum",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/229068806/tr/iki-dunya-arasinda-hayat-kazanani-oldum-d60aa968.webp"
-    },
-    {
-      "id": "adn-bamcle-kralicenin-yargisi",
-      "type": "series",
-      "name": "Kraliçenin Yargısı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/836cbed6eccfd614aebf26a6affc1d82/vertical.webp"
-    },
-    {
-      "id": "adn-great-when-the-throne-betrays-its-blade-dubbed-31001887314",
-      "type": "series",
-      "name": "When the Throne Betrays Its Blade(DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-aSS4cIDw4V.jpg"
-    },
-    {
-      "id": "adn-any-203589999",
-      "type": "series",
-      "name": "Arkadaşımı korurum, çok güçlüyüm",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/203589999/tr/arkadasimi-korurum-cok-gucluyum-aca9419f.webp"
-    },
-    {
-      "id": "adn-bamcle-kafesteki-melegi",
-      "type": "series",
-      "name": "KAFESTEKİ MELEĞİ",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/aa12b05d0311bcc3913279f439172c2f/vertical.webp"
-    },
-    {
-      "id": "adn-great-settle-the-score-love-no-more-31001890615",
-      "type": "series",
-      "name": "Settle the Score, Love No More",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Uts55vSrDv.jpg"
-    },
-    {
-      "id": "adn-any-36374",
-      "type": "series",
-      "name": "O Asıl Patron",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/36374/tr/baska-bedende-cok-sevilen-cb26989b.webp"
-    },
-    {
-      "id": "adn-bamcle-milyarderin-gizli-kizi",
-      "type": "series",
-      "name": "MİLYARDERİN GİZLİ KIZI",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/77301c8a828ebb63fd81759e3ce3bfe7/vertical.webp"
-    },
-    {
-      "id": "adn-great-my-baby-says-you-re-the-dad-dubbed-31001887038",
-      "type": "series",
-      "name": "My Baby Says You're the Dad (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-MvKwVt3Bnr.jpg"
-    },
-    {
-      "id": "adn-any-99499596",
-      "type": "series",
-      "name": "Dokuz Diyarın Fani Tanrısı",
-      "genres": [
-        "AnyShort"
-      ],
-      "posterShape": "poster",
-      "poster": "https://media1.anyshort.net/99499596/tr/dokuz-diyarin-fani-tanrisi-a827fc8c.webp"
-    },
-    {
-      "id": "adn-bamcle-kiyamet-oyunu-mutlak-oran",
-      "type": "series",
-      "name": "KIYAMET OYUNU: MUTLAK ORAN",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original",
-        "Romantik",
-        "İntikam",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e185bafa934f852d09f3bc25add96700/vertical.webp"
-    },
-    {
-      "id": "adn-great-abandoned-by-blood-pampered-by-love-31001884666",
-      "type": "series",
-      "name": "Abandoned by Blood, Pampered by Love",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Bq9JRpAlmu.jpg"
+      "poster": "https://api.bamcle.com/poster/97718149d79c815daca6008b53579b6a/vertical.webp"
     }
   ]
 }
