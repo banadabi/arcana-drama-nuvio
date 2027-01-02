@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-icimdeki-lanet",
+      "type": "series",
+      "name": "İçimdeki Lanet",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7446050989c1ac70c03e0f5d88db6b4e/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-biri-varisin-yerine-gecince-gercegi-cildirdi",
       "type": "series",
       "name": "Biri Varisin Yerine Geçince Gerçeği Çıldırdı",
@@ -335,23 +352,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/850a321878931d7a3ee6b0cf1266191f/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-on-yillik-sabrin-sonu-gidis",
-      "type": "series",
-      "name": "On Yıllık Sabrın Sonu: Gidiş",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Tarihi",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/62524217970c7c225be62ed0481fb34b/vertical.webp"
     }
   ]
 }

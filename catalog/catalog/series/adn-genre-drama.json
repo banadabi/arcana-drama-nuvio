@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-yasak-baglar",
+      "type": "series",
+      "name": "Yasak Bağlar",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Dram"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fdecc74fd3a2e333a484b8707439ecb6/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-essiz-sifaci",
       "type": "series",
       "name": "Eşsiz Şifacı",
@@ -331,20 +347,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://acfs1.goodreels.com/videobook/202606/cover-TYFunvCxFT.jpg"
-    },
-    {
-      "id": "adn-vakti-bicak-cekildi-altyazili-izle",
-      "type": "series",
-      "name": "Bıçak Çekildi",
-      "genres": [
-        "DramaVakti",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Dram",
-        "Gerilim"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acfs1.goodreels.com/videobook/202606/cover-pfCXExikwh.jpg"
     }
   ]
 }

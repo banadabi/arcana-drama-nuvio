@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-karsilikli-ask",
+      "type": "series",
+      "name": "Karşılıklı Aşk",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c130bf6b727bc14e301db5d09d377821/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-universite-gunlerim",
       "type": "series",
       "name": "Üniversite Günlerim",
@@ -367,20 +385,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d8d69205d86f2c7f0213072555c4dba5/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-gizli-kimlik",
-      "type": "series",
-      "name": "Gizli Kimlik",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Gizem",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/66966b92a1552297e1b63e4794605a3b/vertical.webp"
     }
   ]
 }

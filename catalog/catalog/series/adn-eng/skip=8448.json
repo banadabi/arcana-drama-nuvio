@@ -1,21 +1,83 @@
 {
   "metas": [
     {
-      "id": "adn-great-eng-dub-love-upon-silk-pillows-31001608588",
+      "id": "adn-bamcle-ceo-nun-anlasmali-esi",
       "type": "series",
-      "name": "[ENG DUB] Love Upon Silk Pillows",
+      "name": "CEO'nun Anlaşmalı Eşi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/6ffbd315c72d25c2ef142b51e5a674ba/vertical.webp"
+    },
+    {
+      "id": "adn-great-abandoned-dragon-ascendant-queen-31001744164",
+      "type": "series",
+      "name": "Abandoned Dragon, Ascendant Queen",
       "genres": [
         "GreatDrama",
         "Eng Lang",
-        "Tarihi"
+        "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202607/cover-g1dftwbX6p.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-6U6PraSku2.jpg"
     },
     {
-      "id": "adn-bamcle-prens-bir-kiz-canavarla-ask",
+      "id": "adn-bamcle-kimligimi-caldi",
       "type": "series",
-      "name": "Prens Bir Kız: Canavarla Aşk",
+      "name": "Kimliğimi Çaldı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e1c170db9bf4fd5786c6359b57cf1be1/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-girl-who-brought-satan-home-31002043770",
+      "type": "series",
+      "name": "The Girl Who Brought Satan Home",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-HDyctXOoP5.jpg"
+    },
+    {
+      "id": "adn-bamcle-ucurum-tahti-tanri-katili",
+      "type": "series",
+      "name": "Uçurum Tahtı: Tanrı Katili",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/32fec6e52c9a884788770dfced0d861c/vertical.webp"
+    },
+    {
+      "id": "adn-great-eng-dub-every-enemy-falls-i-take-i-crush-i-win-s2-31001415126",
+      "type": "series",
+      "name": "[ENG DUB] Every Enemy Falls: I Take, I Crush, I Win S2",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-SfvQUjKQkf.jpg"
+    },
+    {
+      "id": "adn-bamcle-surgunun-supermarketi",
+      "type": "series",
+      "name": "Sürgünün Süpermarketi",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -23,80 +85,101 @@
         "Eng Lang",
         "Original",
         "Romantik",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/ec787dc018893212c86b189b3f1cdb16/vertical.webp"
+    },
+    {
+      "id": "adn-great-i-woke-up-married-to-my-mafia-enemy-31001858151",
+      "type": "series",
+      "name": "I Woke Up Married to My Mafia Enemy",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Romantik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-oFpeCP1ukV.jpg"
+    },
+    {
+      "id": "adn-bamcle-isitme-yetenegim-imkansizi-yendi",
+      "type": "series",
+      "name": "İşitme Yeteneğim İmkansızı Yendi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Gerilim"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/0fb32a320865db01c34c8bb77616a669/vertical.webp"
+    },
+    {
+      "id": "adn-great-divorce-the-mafia-heir-but-i-m-married-to-the-don-31001534133",
+      "type": "series",
+      "name": "Divorce the Mafia Heir? But I'm Married to the Don",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-FWcDg4oax2.jpg"
+    },
+    {
+      "id": "adn-bamcle-terk-ettigi-kocasi-kis-ejderhasi",
+      "type": "series",
+      "name": "TERK ETTİĞİ KOCASI KIŞ EJDERHASI",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/206c8396f869dcfb35b559447fd27c94/vertical.webp"
+    },
+    {
+      "id": "adn-great-stitching-life-back-to-truth-31001223207",
+      "type": "series",
+      "name": "Stitching Life Back to Truth",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202512/cover-halS2vqAOu.jpg"
+    },
+    {
+      "id": "adn-bamcle-sterling-esinin-ayrilisi",
+      "type": "series",
+      "name": "Sterling Eşinin Ayrılışı",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
         "Aile",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/99e4ea08992fb086a00845e27095c6d3/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-zombie-queen-and-her-dad-boss-31001374647",
-      "type": "series",
-      "name": "The Zombie Queen and Her Dad Boss",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-UDVsFNuKjr.jpg"
+      "poster": "https://api.bamcle.com/poster/9c542056ffd08b19deba9237b862c325/vertical.webp"
     },
     {
-      "id": "adn-bamcle-parali-asker-krali",
+      "id": "adn-great-seven-stands-one-goodbye-31001788547",
       "type": "series",
-      "name": "Paralı Asker Kralı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aksiyon"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c2f01290e9c3ce2261724585585042f5/vertical.webp"
-    },
-    {
-      "id": "adn-great-ghost-ship-the-phantom-captain-falls-in-love-with-me-31001867676",
-      "type": "series",
-      "name": "Ghost Ship: The Phantom Captain Falls in Love with Me",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-okN4Nwr3Dw.jpg"
-    },
-    {
-      "id": "adn-bamcle-nefretle-baslayan-ask",
-      "type": "series",
-      "name": "Nefretle Başlayan Aşk",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/65bfba12bade4bb5fd5341007da94b81/vertical.webp"
-    },
-    {
-      "id": "adn-great-i-returned-to-the-track-on-my-wedding-day-31001833748",
-      "type": "series",
-      "name": "I Returned to the Track on My Wedding Day",
+      "name": "Seven Stands One Goodbye",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-taDDyaqL9l.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202609/cover-tQpFXfhRv6.jpg"
     },
     {
-      "id": "adn-bamcle-milyarderin-sessiz-oglu",
+      "id": "adn-bamcle-dugunden-yirmi-gun-once",
       "type": "series",
-      "name": "Milyarderin Sessiz Oğlu",
+      "name": "Düğünden Yirmi Gün Önce",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -106,158 +189,102 @@
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3642495fcbcdcfefa693f74da38575dc/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/1394faa571b852cdbb990af1b10c0445/vertical.webp"
     },
     {
-      "id": "adn-great-you-were-never-temporary-in-my-world-31001390882",
+      "id": "adn-great-new-life-new-mate-3-31001468338",
       "type": "series",
-      "name": "You Were Never Temporary in My World",
+      "name": "New Life, New Mate 3",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202606/cover-3RbsIYV3DC.png"
+    },
+    {
+      "id": "adn-bamcle-beni-isir-surgun-et-donmem-icin-yalvar",
+      "type": "series",
+      "name": "Beni Isır, Sürgün Et, Dönmem İçin Yalvar",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e6ceca71d3da7cb07e6f904894cf9856/vertical.webp"
+    },
+    {
+      "id": "adn-great-sun-knight-time-travels-to-slaughter-the-blood-demons-31001562457",
+      "type": "series",
+      "name": "Sun Knight Time-Travels to Slaughter the Blood Demons",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202607/cover-LJwaQQOjQA.jpg"
+    },
+    {
+      "id": "adn-bamcle-mafyanin-gercek-varisi",
+      "type": "series",
+      "name": "Mafyanın Gerçek Varisi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/64956ee2624986ba7b6e27ef4b9a6a9a/vertical.webp"
+    },
+    {
+      "id": "adn-great-where-loss-turned-into-life-31001397488",
+      "type": "series",
+      "name": "Where Loss Turned Into Life",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202605/cover-B85bDyqymH.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-y8sH86PF8a.jpg"
     },
     {
-      "id": "adn-bamcle-manyak",
+      "id": "adn-bamcle-lanetli-patronun-karisi",
       "type": "series",
-      "name": "Manyak",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/3fedfe09f4d67cb27c901791dd628fd2/vertical.webp"
-    },
-    {
-      "id": "adn-great-eng-dub-accidental-queen-of-the-beast-realm-31001363822",
-      "type": "series",
-      "name": "[ENG DUB] Accidental Queen of the Beast Realm",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-LwWZPjUcR9.jpg"
-    },
-    {
-      "id": "adn-bamcle-korlugum-bitti-oyunum-basladi",
-      "type": "series",
-      "name": "Körlüğüm Bitti, Oyunum Başladı",
+      "name": "Lanetli Patronun Karısı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
         "Original",
-        "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/02c567b6a8818838167082d0441f8a4f/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/a643fa633770203860f680cea17440ff/vertical.webp"
     },
     {
-      "id": "adn-great-star-queen-31001355961",
+      "id": "adn-great-the-king-who-played-househusband-31001322258",
       "type": "series",
-      "name": "Star Queen",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-GObiQ7BBQv.jpg"
-    },
-    {
-      "id": "adn-bamcle-kurtardigim-kadin-beni-sucladi",
-      "type": "series",
-      "name": "Kurtardığım Kadın Beni Suçladı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/d80ecb9fe8bfe64c5bda16644ab71bb9/vertical.webp"
-    },
-    {
-      "id": "adn-great-mom-save-me-31001991643",
-      "type": "series",
-      "name": "Mom, Save Me!",
+      "name": "The King Who Played Househusband",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-0MG9HZrns2.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202603/cover-ViFr2Dn3ui.jpg"
     },
     {
-      "id": "adn-bamcle-kurt-asker",
+      "id": "adn-bamcle-yilan-kardeslere-soz",
       "type": "series",
-      "name": "Kurt Asker",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aksiyon",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/14fcf64906cf0ed7114e9cfe68c4c87a/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-cold-man-who-heard-love-first-31001397408",
-      "type": "series",
-      "name": "The Cold Man Who Heard Love First",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Romantik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202605/cover-4RZu98WSSy.jpg"
-    },
-    {
-      "id": "adn-bamcle-kralicenin-durusu",
-      "type": "series",
-      "name": "Kraliçenin Duruşu",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0cd260cf2654b7668b835353326fcf8f/vertical.webp"
-    },
-    {
-      "id": "adn-great-not-the-spies-you-expected-31001366379",
-      "type": "series",
-      "name": "Not the Spies You Expected",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-cWvJxB7PW0.jpg"
-    },
-    {
-      "id": "adn-bamcle-kovulan-kadin-baskentin-kralicesi-oldu",
-      "type": "series",
-      "name": "Kovulan Kadın, Başkentin Kraliçesi Oldu",
+      "name": "Yılan Kardeşlere Söz",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -268,61 +295,19 @@
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0338df9f56432efcf66996b96dc2bb52/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/19a3267d258a6db50098d843139691ac/vertical.webp"
     },
     {
-      "id": "adn-great-eng-dub-one-sword-one-betrayal-one-empire-31001379222",
+      "id": "adn-great-eng-dub-an-unbeatable-bodyguard-stayed-for-love-31001387014",
       "type": "series",
-      "name": "[ENG DUB] One Sword, One Betrayal, One Empire",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202604/cover-L8oanOy7wx.jpg"
-    },
-    {
-      "id": "adn-bamcle-kovulan-baba",
-      "type": "series",
-      "name": "Kovulan Baba",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/de9a8fadf671872860d751c1a288b23a/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-ceo-s-little-girl-found-her-mafia-mom-31001998980",
-      "type": "series",
-      "name": "The CEO's Little Girl Found Her Mafia Mom",
+      "name": "[ENG DUB] An Unbeatable Bodyguard Stayed for Love",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-gYqpSnDREE.jpg"
-    },
-    {
-      "id": "adn-bamcle-kocamin-tasiyici-tuzagi",
-      "type": "series",
-      "name": "Kocamın Taşıyıcı Tuzağı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/9bf02aef7e68abfbd06ff8594d20573d/vertical.webp"
+      "poster": "https://acf.goodshort.com/videobook/202605/cover-72zy6WF9u0.jpg"
     }
   ]
 }

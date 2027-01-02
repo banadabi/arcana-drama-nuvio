@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-direksiyonun-bedeli",
+      "type": "series",
+      "name": "Direksiyonun Bedeli",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aksiyon",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/bde25630e9e00062faa4872a76579e7a/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-gozu-kara-koruma",
       "type": "series",
       "name": "Gözü Kara Koruma",
@@ -353,25 +370,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/6f8adc5cf3de80c427e015cbe3aef566/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-annem-ol-babamla-evlen",
-      "type": "series",
-      "name": "Annem Ol, Babamla Evlen!",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Aksiyon",
-        "Gizem",
-        "Aile",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Original"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/0be0d70785eafbf584720074f7b01995/vertical.webp"
     }
   ]
 }

@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-gizli-kimlik",
+      "type": "series",
+      "name": "Gizli Kimlik",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Gizem",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/66966b92a1552297e1b63e4794605a3b/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-eskiyi-biraktim-kaptani-kaptim",
       "type": "series",
       "name": "Eskiyi Bıraktım, Kaptanı Kaptım",
@@ -349,22 +363,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/9c1770dcef7cf15efff7fbaf31c64a31/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-servetle-gelen-genclik",
-      "type": "series",
-      "name": "Servetle Gelen Gençlik",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/c2d52661ea0dbe48b3d0e5b61db85419/vertical.webp"
     }
   ]
 }

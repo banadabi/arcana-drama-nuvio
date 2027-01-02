@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-kitap-kurdu-ve-capkin",
+      "type": "series",
+      "name": "Kitap Kurdu ve Çapkın",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f4f774c7fc9744bb557aaea2deba910c/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-bir-kez-oldu-simdi-kabuslari-oldu",
       "type": "series",
       "name": "Bir Kez Öldü, Şimdi Kabusları Oldu",
@@ -364,19 +378,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/eb83747a676a438d9bff43f83892d7b9/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-yarim-kalan-masal",
-      "type": "series",
-      "name": "Yarım Kalan Masal",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6d15d461aabba279295b7b3f2c016e03/vertical.webp"
     }
   ]
 }
