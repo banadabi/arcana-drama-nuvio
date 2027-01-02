@@ -1,293 +1,346 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-lanetli-alfa-yi-sahiplenmek-icin-yeniden-dogus",
+      "id": "adn-bamcle-kiyametten-once-siginagimi-kurdum",
       "type": "series",
-      "name": "Lanetli Alfa'yı Sahiplenmek İçin Yeniden Doğuş",
+      "name": "KIYAMETTEN ÖNCE SIĞINAĞIMI KURDUM",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/75ce456260a6c8b355a13121733b7953/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ters-giden-saka",
+      "type": "series",
+      "name": "Ters Giden Şaka",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/79ed8a46a5809c80907d277536b6b47b/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-mucize-kizin-donusu",
+      "type": "series",
+      "name": "Mucize Kızın Dönüşü",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7fee7f93516fc9c7337a5b50cae587f2/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-hor-gorulen-basbuyucu",
+      "type": "series",
+      "name": "Hor Görülen Başbüyücü",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b54001e37d26169841c7f8d497a57e65/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-aldatilan-kadinin-donusu",
+      "type": "series",
+      "name": "Aldatılan Kadının Dönüşü",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "İntikam",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/307ca94f25af5427d797df2dbff1598d/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-golge-kralinin-gizli-ikizleri",
+      "type": "series",
+      "name": "GÖLGE KRALININ GİZLİ İKİZLERİ",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a9666ab5ecd8cd71265489cebdee052d/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-gizli-deniz-tanrisinin-intikami",
+      "type": "series",
+      "name": "Gizli Deniz Tanrısının İntikamı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Eng Sub",
+        "Multi Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f305b4185fca9faaa4166a2ff1edbcee/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-bosandim-milyardere-gelin-oldum",
+      "type": "series",
+      "name": "Boşandım, Milyardere Gelin Oldum",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Romantik",
+        "Aile",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fae6615c093f672bf7b6e7dcc1345b85/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-terk-edilince-kotu-ejderha-ile-evlendim",
+      "type": "series",
+      "name": "Terk Edilince Kötü Ejderha ile Evlendim",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/fb31b8b0bf68f5e55e80d8ad3003704e/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-buz-ejderhasinin-kalbi",
+      "type": "series",
+      "name": "Buz Ejderhasının Kalbi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/7037619bc27235206d061c50e615dd03/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-terk-edilmis-ogul-ejderha-imparatoru",
+      "type": "series",
+      "name": "Terk Edilmiş Oğul, Ejderha İmparatoru",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/a0663e8f3a70de2504abd810551ab988/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ejderha-kral-in-bakire-gelini",
+      "type": "series",
+      "name": "Ejderha Kral'ın Bakire Gelini",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c1abbf24841442a1064255621f4385f2/vertical.webp"
+    },
+    {
+      "id": "adn-great-ruling-over-all-i-see-31001867670",
+      "type": "series",
+      "name": "Ruling Over All I See",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-9x4a6OGiFa.jpg"
+    },
+    {
+      "id": "adn-bamcle-prensin-gecesi",
+      "type": "series",
+      "name": "Prensin Gecesi",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/411b32a761ff280105d5f86eb7b17c60/vertical.webp"
+    },
+    {
+      "id": "adn-great-wild-dominion-she-commands-them-all-dubbed-31001861732",
+      "type": "series",
+      "name": "Wild Dominion: She Commands Them All (DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-QMbtADLhNC.jpg"
+    },
+    {
+      "id": "adn-great-the-mother-who-betrayed-her-daughter-31001840371",
+      "type": "series",
+      "name": "The Mother Who Betrayed Her Daughter",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-MbflWPWS0K.jpg"
+    },
+    {
+      "id": "adn-bamcle-alfa-uvey-abime-muhurlendim",
+      "type": "series",
+      "name": "Alfa Üvey Abime Mühürlendim",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Gerilim",
+        "Fantastik",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5751ed045fcad6f27f4fdba42ea03ccd/vertical.webp"
+    },
+    {
+      "id": "adn-great-rise-of-the-beastmaster-where-legends-roam-31001885026",
+      "type": "series",
+      "name": "Rise of the Beastmaster: Where Legends Roam",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-AM0G2TWtWy.jpg"
+    },
+    {
+      "id": "adn-bamcle-ruh-esimi-ejderha-kral-a-degistim",
+      "type": "series",
+      "name": "Ruh Eşimi Ejderha Kral'a Değiştim",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/60513131f07560c8505c5d50db910ac5/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-kurt-kralin-sifacisi",
+      "type": "series",
+      "name": "Kurt Kralın Şifacısı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/c28f27e408787c80b1cd6c0c9858ef30/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-mafya-alfasinin-bebegini-tasimak",
+      "type": "series",
+      "name": "Mafya Alfasının Bebeğini Taşımak",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Aile",
+        "Fantastik",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/b86634cc82d5ea9cc556e4d0425782e8/vertical.webp"
+    },
+    {
+      "id": "adn-bamcle-ay-isiginda-canavar-ve-gul",
+      "type": "series",
+      "name": "Ay Işığında Canavar ve Gül",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/3bd947a72924ab0bad516b90b3b0defa/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-monster-inn-my-disabled-employees-are-world-ending-demons-31001945576",
+      "type": "series",
+      "name": "The Monster Inn: My Disabled Employees Are World-Ending Demons",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Fantastik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202611/cover-DzmjOrx8Ww.jpg"
+    },
+    {
+      "id": "adn-bamcle-yaverden-kral-arthur-a",
+      "type": "series",
+      "name": "Yaverden Kral Arthur'a",
       "genres": [
         "Bamcle",
         "Eng Lang",
         "İntikam",
-        "Fantastik"
+        "Gizem",
+        "Fantastik",
+        "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/a7f8e5ff8d2fc761723fb37597fd3ec9/vertical.webp"
-    },
-    {
-      "id": "adn-great-the-tyrant-s-max-level-dragon-bride-31001707284",
-      "type": "series",
-      "name": "The Tyrant's Max-Level Dragon Bride",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202609/cover-Xg5TuryAg2.jpg"
-    },
-    {
-      "id": "adn-great-tombs-of-doom-paths-of-survival-31001890480",
-      "type": "series",
-      "name": "Tombs of Doom, Paths of Survival",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-TxLOvuhHXj.jpg"
-    },
-    {
-      "id": "adn-great-rise-of-the-beastmaster-where-legends-roam-dubbed-31001884061",
-      "type": "series",
-      "name": "Rise of the Beastmaster: Where Legends Roam(DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-rCd4Gfjhrm.jpg"
-    },
-    {
-      "id": "adn-great-don-t-you-dare-touch-my-daughter-31001890761",
-      "type": "series",
-      "name": "Don't You Dare Touch My Daughter",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-ZCch4ibxJs.jpg"
-    },
-    {
-      "id": "adn-great-reborn-from-the-abyss-back-for-revenge-31001889793",
-      "type": "series",
-      "name": "Reborn from the Abyss, Back for Revenge",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-hf6kRGI1wa.jpg"
-    },
-    {
-      "id": "adn-great-alpha-s-fated-surrogate-31001874143",
-      "type": "series",
-      "name": "Alpha's Fated Surrogate",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-vRkDKLncbi.jpg"
-    },
-    {
-      "id": "adn-great-fated-sparks-the-archmage-s-secret-baby-31002029674",
-      "type": "series",
-      "name": "Fated Sparks: The Archmage's Secret Baby",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-LyYGolWcXb.jpg"
-    },
-    {
-      "id": "adn-great-the-baby-dragon-chose-me-31002041312",
-      "type": "series",
-      "name": "The Baby Dragon Chose Me",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-dGJuV855j6.jpg"
-    },
-    {
-      "id": "adn-great-siren-s-revenge-oath-31001962966",
-      "type": "series",
-      "name": "Siren's Revenge Oath",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-XLQ313eRNc.jpg"
-    },
-    {
-      "id": "adn-great-i-didn-t-know-i-was-already-invincible-31001885613",
-      "type": "series",
-      "name": "I Didn't Know I Was Already Invincible",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-zJKueh4d2f.jpg"
-    },
-    {
-      "id": "adn-great-divorce-denied-caged-by-my-vampire-ex-31002056409",
-      "type": "series",
-      "name": "Divorce Denied: Caged by My Vampire Ex",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-AQQ5TqeW13.jpg"
-    },
-    {
-      "id": "adn-great-the-girl-with-five-overlords-31001991581",
-      "type": "series",
-      "name": "The Girl With Five Overlords",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-WsNr2bQ1Qy.jpg"
-    },
-    {
-      "id": "adn-great-i-married-my-sister-s-killer-31001963363",
-      "type": "series",
-      "name": "I Married My Sister's Killer",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-TgLWBecLf9.jpg"
-    },
-    {
-      "id": "adn-great-my-amnesiac-husband-is-the-alpha-king-31001982476",
-      "type": "series",
-      "name": "My Amnesiac Husband Is the Alpha King",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-mkxs9dves6.jpg"
-    },
-    {
-      "id": "adn-great-hidden-queen-of-chaos-secret-of-the-light-tribe-31001707398",
-      "type": "series",
-      "name": "Hidden Queen of Chaos: Secret of the Light Tribe",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-VsPXyvM3pg.jpg"
-    },
-    {
-      "id": "adn-great-undead-uprising-world-at-my-command-31001889242",
-      "type": "series",
-      "name": "Undead Uprising: World at My Command!",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-UPZ9ebzNDn.jpg"
-    },
-    {
-      "id": "adn-great-hurt-my-daughter-lose-your-crown-31002010405",
-      "type": "series",
-      "name": "Hurt My Daughter, Lose Your Crown",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-EkmbzTdCL6.jpg"
-    },
-    {
-      "id": "adn-great-the-alpha-s-regret-cannot-save-me-31001977642",
-      "type": "series",
-      "name": "The Alpha's Regret Cannot Save Me",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202611/cover-2wB9LFMNqd.jpg"
-    },
-    {
-      "id": "adn-great-the-rejected-luna-is-the-alpha-31001867503",
-      "type": "series",
-      "name": "The Rejected Luna is the Alpha",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-1ZtNYDeyjN.jpg"
-    },
-    {
-      "id": "adn-great-swapped-bodies-with-a-stray-cat-31001998933",
-      "type": "series",
-      "name": "Swapped Bodies with a Stray Cat",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-VyIeN00vFc.jpg"
-    },
-    {
-      "id": "adn-great-the-merman-king-s-max-level-nanny-31002005450",
-      "type": "series",
-      "name": "The Merman King's Max-Level Nanny",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202612/cover-xT5DUor914.jpg"
-    },
-    {
-      "id": "adn-great-the-husband-who-was-never-ordinary-31001888796",
-      "type": "series",
-      "name": "The Husband Who Was Never Ordinary",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-g03X2dV0GT.jpg"
-    },
-    {
-      "id": "adn-great-spoiling-my-sweet-wife-to-her-core-dubbed-31001876896",
-      "type": "series",
-      "name": "Spoiling My Sweet Wife to Her Core（DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Fantastik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-JBSgMZP9cL.jpg"
+      "poster": "https://api.bamcle.com/poster/a4a05d6e3b49f45f8f2a49ad857090c7/vertical.webp"
     }
   ]
 }

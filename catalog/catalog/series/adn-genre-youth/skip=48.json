@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-profesorume-teslimiyet",
+      "type": "series",
+      "name": "Profesörüme Teslimiyet",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Aile",
+        "Gençlik"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/d968873fcf3af53b6e9562b6b8e38efa/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-kurnaz-ogrenci-dublajli",
       "type": "series",
       "name": "Kurnaz Öğrenci(Dublajlı)",
@@ -356,24 +370,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/d0c46c3551410d156ce42e841255b3bb/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-hic-bitmeyen-ask",
-      "type": "series",
-      "name": "Hiç Bitmeyen Aşk",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Aile",
-        "Fantastik",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e56b05ecf31a00f3ccc2e76e9d6e92fb/vertical.webp"
     }
   ]
 }

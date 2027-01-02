@@ -1,63 +1,75 @@
 {
   "metas": [
     {
-      "id": "adn-bamcle-kaderimdeki-sayi",
+      "id": "adn-bamcle-muayene-tuzagi",
       "type": "series",
-      "name": "Kaderimdeki Sayı",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "Romantik",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/6c765c346119429961b4ec5ac0b084a8/vertical.webp"
-    },
-    {
-      "id": "adn-great-justice-kneels-to-no-one-31001883346",
-      "type": "series",
-      "name": "Justice Kneels to No One",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-ag0BUGL11Q.jpg"
-    },
-    {
-      "id": "adn-bamcle-ceo-ya-asik-olmak",
-      "type": "series",
-      "name": "CEO'ya Aşık Olmak",
+      "name": "Muayene Tuzağı",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
         "Original",
         "Romantik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/8e427458a48e7718d4e6956844cf86db/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/6ff794b01458dbcd7a038ca74e5cb98e/vertical.webp"
     },
     {
-      "id": "adn-great-his-ascension-to-greatness-31001879452",
+      "id": "adn-great-bucket-list-with-callboy-prince-31001875785",
       "type": "series",
-      "name": "His Ascension to Greatness",
+      "name": "Bucket List with Callboy Prince",
       "genres": [
         "GreatDrama",
         "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-X4R2IgBENp.jpg"
+    },
+    {
+      "id": "adn-bamcle-zeynep",
+      "type": "series",
+      "name": "Zeynep",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Gizem",
+        "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-kNT6GzuC4U.jpg"
+      "poster": "https://api.bamcle.com/poster/1c8a47adb9646d8daeecc211c9b34f5e/vertical.webp"
     },
     {
-      "id": "adn-bamcle-firavunun-kralicesi-geri-dondu",
+      "id": "adn-great-i-won-t-waste-my-love-on-you-again-31001887315",
       "type": "series",
-      "name": "FİRAVUNUN KRALİÇESİ GERİ DÖNDÜ",
+      "name": "I Won't Waste My Love on You Again",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-dPVjACznbF.jpg"
+    },
+    {
+      "id": "adn-great-home-within-reach-hearts-out-of-reach-31001891788",
+      "type": "series",
+      "name": "Home Within Reach, Hearts Out of Reach",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-aGYqDLKlAf.jpg"
+    },
+    {
+      "id": "adn-bamcle-soguk-adam-asik-oldu",
+      "type": "series",
+      "name": "Soğuk Adam Aşık Oldu",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
@@ -65,263 +77,261 @@
         "Eng Lang",
         "Eng Sub",
         "Multi Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/07aed1957a487dbf360b2c1390a806a7/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-love-she-let-go-dubbed-31001888823",
+      "type": "series",
+      "name": "The Love She Let Go(DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-Cfmg5uMhQz.jpg"
+    },
+    {
+      "id": "adn-bamcle-gokte-ararken-yerde-buldum",
+      "type": "series",
+      "name": "Gökte Ararken Yerde Buldum",
+      "genres": [
+        "Bamcle",
+        "Eng Lang",
+        "Romantik",
+        "Gerilim",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/81843743a86ad5f2b85fc9844bfa886f/vertical.webp"
+    },
+    {
+      "id": "adn-great-built-from-nothing-her-empire-begins-dubbed-31001890397",
+      "type": "series",
+      "name": "Built From Nothing: Her Empire Begins(DUBBED)",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-VzzCn77O3L.jpg"
+    },
+    {
+      "id": "adn-bamcle-prens-kizmis-canavar-kralin-tutsagi",
+      "type": "series",
+      "name": "Prens Kızmış: Canavar Kralın Tutsağı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile",
+        "Fantastik",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/cc322a94a008380905eddb89a57d81a8/vertical.webp"
+    },
+    {
+      "id": "adn-great-the-last-gambler-bloodbath-in-vegas-31002029764",
+      "type": "series",
+      "name": "The Last Gambler: Bloodbath in Vegas",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202612/cover-4P9JASeglB.jpg"
+    },
+    {
+      "id": "adn-great-through-his-divine-sight-31001881502",
+      "type": "series",
+      "name": "Through His Divine Sight",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-uCFkVGC3We.jpg"
+    },
+    {
+      "id": "adn-bamcle-gayrimesru-evlat-yeralti-krali",
+      "type": "series",
+      "name": "Gayrimeşru Evlat: Yeraltı Kralı",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Gerilim",
+        "Aile",
+        "Fantastik",
+        "Suç"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/f4e228b279e836c3dea8bb26c7070dc4/vertical.webp"
+    },
+    {
+      "id": "adn-great-journey-to-fortune-the-seer-s-odyssey-31001883375",
+      "type": "series",
+      "name": "Journey to Fortune: The Seer’s Odyssey",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-QjZ4rWPiS2.jpg"
+    },
+    {
+      "id": "adn-bamcle-market-kizi-ceo-kocamin-simarttigi-kadin",
+      "type": "series",
+      "name": "Market Kızı: CEO Kocamın Şımarttığı Kadın",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
+        "Original",
+        "Aile"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/e9a4b377faebf155f1acc62249dac2ed/vertical.webp"
+    },
+    {
+      "id": "adn-great-he-who-rises-from-ruin-31001880460",
+      "type": "series",
+      "name": "He Who Rises from Ruin",
+      "genres": [
+        "GreatDrama",
+        "Eng Lang",
+        "Şehir"
+      ],
+      "posterShape": "poster",
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-3abHrAKzwa.jpg"
+    },
+    {
+      "id": "adn-bamcle-erkek-arkadasimin-agabeyiyle-eslestim",
+      "type": "series",
+      "name": "Erkek Arkadaşımın Ağabeyiyle Eşleştim",
+      "genres": [
+        "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
+        "Eng Lang",
         "Original",
         "Romantik",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/1b0e69c34f0a4d91c3afe0d6b72a0004/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/99269c05938e22f3553e7c563867e4e5/vertical.webp"
     },
     {
-      "id": "adn-great-lost-and-never-found-31001879212",
+      "id": "adn-great-a-promise-to-another-a-divorce-to-us-31001877629",
       "type": "series",
-      "name": "Lost and Never Found",
+      "name": "A Promise to Another, A Divorce to Us",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-r76fNlwFOv.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-oYEz3w0ouI.jpg"
     },
     {
-      "id": "adn-bamcle-kurban-edilen-ogul",
+      "id": "adn-bamcle-dislanmis-agabey-omega-yi-ele-gecirdi",
       "type": "series",
-      "name": "Kurban Edilen Oğul",
+      "name": "Dışlanmış Ağabey Omega'yı Ele Geçirdi",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
         "Original",
-        "Gerilim",
+        "Romantik",
         "Aile"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/e73a41dc7785eb5d23d2b53f9b823af1/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/ca6038b04d93508cc15acde0229ffa63/vertical.webp"
     },
     {
-      "id": "adn-great-off-my-list-over-and-out-31001876585",
+      "id": "adn-great-love-me-right-or-not-at-all-31001880586",
       "type": "series",
-      "name": "Off My List: Over and Out",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-3h6RKx0CHu.jpg"
-    },
-    {
-      "id": "adn-bamcle-ikizlerle-gelen-baba-dublajli",
-      "type": "series",
-      "name": "İkizlerle Gelen Baba(Dublajlı)",
-      "genres": [
-        "Bamcle",
-        "Türkçe Dublaj",
-        "Türkçe Altyazı",
-        "Turkish Dub",
-        "Turkish Sub",
-        "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
-        "Aile"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/02da21b1a360c99b75614f60f96a8fcf/vertical.webp"
-    },
-    {
-      "id": "adn-great-unfading-flame-rising-to-greatness-31001874587",
-      "type": "series",
-      "name": "Unfading Flame: Rising to Greatness",
+      "name": "Love Me Right or Not at All",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-ju9YFZJVkh.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-dX6KpurWw5.jpg"
     },
     {
-      "id": "adn-great-steps-to-her-own-fall-31001882088",
+      "id": "adn-bamcle-surgunden-kuzey-imparatorluguna",
       "type": "series",
-      "name": "Steps to Her Own Fall",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-wvULg8igYM.jpg"
-    },
-    {
-      "id": "adn-bamcle-pacavrali-kahramanin-yukselisi-ii-savas-cagi",
-      "type": "series",
-      "name": "Paçavralı Kahramanın Yükselişi II: Savaş Çağı",
+      "name": "Surgunden Kuzey Imparatorluguna",
       "genres": [
         "Bamcle",
         "Türkçe Altyazı",
         "Turkish Sub",
         "Eng Lang",
-        "Eng Sub",
-        "Multi Lang",
         "Original",
         "İntikam",
-        "Aile",
+        "Fantastik",
         "Tarihi"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/55bae6d63cf810a136b04c8775a7d9e6/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/0fda707208876cf57a78f05c5514ee96/vertical.webp"
     },
     {
-      "id": "adn-great-torn-vows-caught-between-flames-31001890563",
+      "id": "adn-great-game-on-when-the-genius-strikes-back-31001877827",
       "type": "series",
-      "name": "Torn Vows: Caught Between Flames",
+      "name": "Game On: When the Genius Strikes Back",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Jcd4eerm2V.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-B8A6CMKoMD.jpg"
     },
     {
-      "id": "adn-bamcle-anlasmali-evlilik-cifte-mucize",
+      "id": "adn-bamcle-nefret-edilen-kiz-kurtulus-hik-yesi",
       "type": "series",
-      "name": "Anlaşmalı Evlilik: Çifte Mucize",
+      "name": "Nefret Edilen Kız: Kurtuluş Hikâyesi",
       "genres": [
         "Bamcle",
+        "Türkçe Altyazı",
+        "Turkish Sub",
         "Eng Lang",
+        "Original",
         "Aile",
         "Fantastik"
       ],
       "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/5564077e70329b7d59825f2872ab725b/vertical.webp"
+      "poster": "https://api.bamcle.com/poster/3d70a95a6e09d56ec57bd72c239f150b/vertical.webp"
     },
     {
-      "id": "adn-great-the-bride-you-lost-kneel-to-her-crown-31001888505",
+      "id": "adn-great-out-of-the-ring-into-the-name-of-justice-dubbed-31001890371",
       "type": "series",
-      "name": "The Bride You Lost, Kneel To Her Crown",
+      "name": "Out of the Ring, Into the Name of Justice(DUBBED)",
       "genres": [
         "GreatDrama",
         "Eng Lang",
         "Şehir"
       ],
       "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-IpwyqpQLqv.jpg"
-    },
-    {
-      "id": "adn-great-water-under-the-bridge-gold-against-the-tide-31001887801",
-      "type": "series",
-      "name": "Water Under the Bridge, Gold Against the Tide",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-3tOFNzlKsO.jpg"
-    },
-    {
-      "id": "adn-bamcle-chaebol-gelininin-intikam-gunlugu",
-      "type": "series",
-      "name": "Chaebol Gelininin İntikam Günlüğü",
-      "genres": [
-        "Bamcle",
-        "Eng Lang",
-        "İntikam",
-        "Aile",
-        "Gençlik"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/f9dafb123eaad8cd9484bf777b177f50/vertical.webp"
-    },
-    {
-      "id": "adn-great-when-forever-passed-us-by-31001879811",
-      "type": "series",
-      "name": "When Forever Passed Us By",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-4brNgS7B5c.jpg"
-    },
-    {
-      "id": "adn-great-fight-to-shine-her-journey-up-31001877750",
-      "type": "series",
-      "name": "Fight to Shine: Her Journey Up",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-Pi3xYQG2fK.jpg"
-    },
-    {
-      "id": "adn-great-you-signed-my-termination-i-signed-your-defeat-31001885125",
-      "type": "series",
-      "name": "You Signed My Termination, I Signed Your Defeat",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-iOxUlGjzIe.jpg"
-    },
-    {
-      "id": "adn-great-loving-you-was-my-mistake-31001876846",
-      "type": "series",
-      "name": "Loving You Was My Mistake",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-zqZEHNDKeB.jpg"
-    },
-    {
-      "id": "adn-great-the-last-time-i-loved-you-31001878824",
-      "type": "series",
-      "name": "The Last Time I Loved You",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-9nTBpsihoq.jpg"
-    },
-    {
-      "id": "adn-great-betrayal-was-your-choice-reckoning-is-mine-dubbed-31001888014",
-      "type": "series",
-      "name": "Betrayal Was Your Choice, Reckoning Is Mine (DUBBED)",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-HgOuTBsBVF.jpg"
-    },
-    {
-      "id": "adn-great-our-love-buried-in-regret-31001876726",
-      "type": "series",
-      "name": "Our Love, Buried in Regret",
-      "genres": [
-        "GreatDrama",
-        "Eng Lang",
-        "Şehir"
-      ],
-      "posterShape": "poster",
-      "poster": "https://acf.goodshort.com/videobook/202610/cover-aqIDPsrnPK.jpg"
+      "poster": "https://acf.goodshort.com/videobook/202610/cover-LRsquSzqfD.jpg"
     }
   ]
 }

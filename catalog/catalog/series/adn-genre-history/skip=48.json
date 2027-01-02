@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "adn-bamcle-dublajli-askin-kaderi",
+      "type": "series",
+      "name": "[Dublajlı]Aşkın Kaderi",
+      "genres": [
+        "Bamcle",
+        "Türkçe Dublaj",
+        "Turkish Dub",
+        "Eng Lang",
+        "Romantik",
+        "Gerilim",
+        "Aile",
+        "Tarihi"
+      ],
+      "posterShape": "poster",
+      "poster": "https://api.bamcle.com/poster/5c36f319425802798ccfbe5d8ad074ce/vertical.webp"
+    },
+    {
       "id": "adn-bamcle-dort-deniz-beyinin-kayip-aski",
       "type": "series",
       "name": "Dört Deniz Beyinin Kayıp Aşkı",
@@ -362,24 +379,6 @@
       ],
       "posterShape": "poster",
       "poster": "https://api.bamcle.com/poster/a1760683dc2d1e4775669eb529a36d72/vertical.webp"
-    },
-    {
-      "id": "adn-bamcle-surgunun-hesabi",
-      "type": "series",
-      "name": "Sürgünün Hesabı",
-      "genres": [
-        "Bamcle",
-        "Türkçe Altyazı",
-        "Turkish Sub",
-        "Eng Lang",
-        "Original",
-        "İntikam",
-        "Aile",
-        "Fantastik",
-        "Tarihi"
-      ],
-      "posterShape": "poster",
-      "poster": "https://api.bamcle.com/poster/997e5f7228b7c9d3b2d29c8006951bf2/vertical.webp"
     }
   ]
 }
